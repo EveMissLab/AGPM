@@ -1,0 +1,434 @@
+{
+  "cases": [
+    {
+      "name": "global_exclusion",
+      "receipt": {
+        "claim": "NO_SOURCE_POINT_MAPS_INTO_TARGET",
+        "mode": "GLOBAL_DISJOINT",
+        "proof": {
+          "nonnegative_multipliers": [
+            "1",
+            "1"
+          ]
+        },
+        "schema": "agpm-m13-geometry-proof-gateway-v1",
+        "scope_guards": {
+          "external_formalization_recompiled": false,
+          "grh_proved": false,
+          "rh_proved": false,
+          "unrestricted_geometric_theorem": false
+        },
+        "source_sha256": "ee69565947f5891979fde1aff5d680d33664f4e383574e213a30ca0877b1b868"
+      },
+      "source": {
+        "constraints": [
+          {
+            "bound": "-1",
+            "coeffs": [
+              "-1",
+              "0"
+            ]
+          }
+        ],
+        "dimension": 2,
+        "points": null,
+        "projection_chain": [
+          {
+            "matrix": [
+              [
+                "1",
+                "0"
+              ]
+            ],
+            "name": "stage_1"
+          }
+        ],
+        "schema": "agpm-m13-geometry-source-v1",
+        "scope": "ALL_REALS",
+        "source_id": "REAL_EXCLUSION",
+        "target": [
+          {
+            "bound": "0",
+            "coeffs": [
+              "1"
+            ]
+          }
+        ],
+        "theory": "REAL_AFFINE"
+      }
+    },
+    {
+      "name": "global_inclusion",
+      "receipt": {
+        "claim": "ALL_SOURCE_FEASIBLE_POINTS_MAP_INTO_TARGET",
+        "mode": "GLOBAL_INCLUDED",
+        "proof": {
+          "row_multipliers": [
+            [
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ]
+        },
+        "schema": "agpm-m13-geometry-proof-gateway-v1",
+        "scope_guards": {
+          "external_formalization_recompiled": false,
+          "grh_proved": false,
+          "rh_proved": false,
+          "unrestricted_geometric_theorem": false
+        },
+        "source_sha256": "2375dd7bcffe6fe4da74008ff961c6c7db98c43e9b792d1d8d5c7f03e9f4788e"
+      },
+      "source": {
+        "constraints": [
+          {
+            "bound": "0",
+            "coeffs": [
+              "-1",
+              "0"
+            ]
+          },
+          {
+            "bound": "2",
+            "coeffs": [
+              "1",
+              "0"
+            ]
+          }
+        ],
+        "dimension": 2,
+        "points": null,
+        "projection_chain": [
+          {
+            "matrix": [
+              [
+                "1",
+                "0"
+              ]
+            ],
+            "name": "stage_1"
+          }
+        ],
+        "schema": "agpm-m13-geometry-source-v1",
+        "scope": "ALL_REALS",
+        "source_id": "REAL_INCLUSION",
+        "target": [
+          {
+            "bound": "0",
+            "coeffs": [
+              "-1"
+            ]
+          },
+          {
+            "bound": "3",
+            "coeffs": [
+              "1"
+            ]
+          }
+        ],
+        "theory": "REAL_AFFINE"
+      }
+    },
+    {
+      "name": "global_witness",
+      "receipt": {
+        "claim": "ONE_EXPLICIT_RATIONAL_SOURCE_WITNESS",
+        "mode": "GLOBAL_WITNESS",
+        "proof": {
+          "source_point": [
+            "1",
+            "0"
+          ]
+        },
+        "schema": "agpm-m13-geometry-proof-gateway-v1",
+        "scope_guards": {
+          "external_formalization_recompiled": false,
+          "grh_proved": false,
+          "rh_proved": false,
+          "unrestricted_geometric_theorem": false
+        },
+        "source_sha256": "cf3f10423fa569bc33c29f68f8242b2cf6c7509c2290c21050e2522de6178d9c"
+      },
+      "source": {
+        "constraints": [
+          {
+            "bound": "0",
+            "coeffs": [
+              "-1",
+              "0"
+            ]
+          },
+          {
+            "bound": "5",
+            "coeffs": [
+              "1",
+              "0"
+            ]
+          }
+        ],
+        "dimension": 2,
+        "points": null,
+        "projection_chain": [
+          {
+            "matrix": [
+              [
+                "1",
+                "1"
+              ]
+            ],
+            "name": "stage_1"
+          }
+        ],
+        "schema": "agpm-m13-geometry-source-v1",
+        "scope": "ALL_REALS",
+        "source_id": "REAL_WITNESS",
+        "target": [
+          {
+            "bound": "3",
+            "coeffs": [
+              "1"
+            ]
+          }
+        ],
+        "theory": "REAL_AFFINE"
+      }
+    },
+    {
+      "name": "multistage_exclusion",
+      "receipt": {
+        "claim": "NO_SOURCE_POINT_MAPS_INTO_TARGET",
+        "mode": "GLOBAL_DISJOINT",
+        "proof": {
+          "nonnegative_multipliers": [
+            "2",
+            "1"
+          ]
+        },
+        "schema": "agpm-m13-geometry-proof-gateway-v1",
+        "scope_guards": {
+          "external_formalization_recompiled": false,
+          "grh_proved": false,
+          "rh_proved": false,
+          "unrestricted_geometric_theorem": false
+        },
+        "source_sha256": "97858bd3f422f6835de09c1411b16114fc122efb573f73acfe87748b2a4c48b0"
+      },
+      "source": {
+        "constraints": [
+          {
+            "bound": "-1",
+            "coeffs": [
+              "-1",
+              "0"
+            ]
+          }
+        ],
+        "dimension": 2,
+        "points": null,
+        "projection_chain": [
+          {
+            "matrix": [
+              [
+                "1",
+                "0"
+              ]
+            ],
+            "name": "stage_1"
+          },
+          {
+            "matrix": [
+              [
+                "2"
+              ]
+            ],
+            "name": "stage_2"
+          }
+        ],
+        "schema": "agpm-m13-geometry-source-v1",
+        "scope": "ALL_REALS",
+        "source_id": "MULTISTAGE_REAL_EXCLUSION",
+        "target": [
+          {
+            "bound": "0",
+            "coeffs": [
+              "1"
+            ]
+          }
+        ],
+        "theory": "REAL_AFFINE"
+      }
+    },
+    {
+      "name": "finite_information_loss",
+      "receipt": {
+        "claim": "EXACT_ON_DECLARED_FINITE_SOURCE_ONLY",
+        "mode": "FINITE_AUDIT",
+        "proof": {
+          "empty": false,
+          "fiber_collision": true,
+          "fiber_count": 1,
+          "image_full": true,
+          "matching_points": 1,
+          "saturated": false,
+          "source_full": false,
+          "target_address_count": 1,
+          "witness_index": 0
+        },
+        "schema": "agpm-m13-geometry-proof-gateway-v1",
+        "scope_guards": {
+          "external_formalization_recompiled": false,
+          "grh_proved": false,
+          "rh_proved": false,
+          "unrestricted_geometric_theorem": false
+        },
+        "source_sha256": "9b44dc78cb42cf76937c70696c8a84f6f75f86349aabac9725c59dfa1026d3e4"
+      },
+      "source": {
+        "constraints": [
+          {
+            "bound": "0",
+            "coeffs": [
+              "0",
+              "1"
+            ]
+          },
+          {
+            "bound": "0",
+            "coeffs": [
+              "0",
+              "-1"
+            ]
+          }
+        ],
+        "dimension": 2,
+        "points": [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "projection_chain": [
+          {
+            "matrix": [
+              [
+                "1",
+                "0"
+              ]
+            ],
+            "name": "stage_1"
+          }
+        ],
+        "schema": "agpm-m13-geometry-source-v1",
+        "scope": "DECLARED_FINITE_SET",
+        "source_id": "FINITE_NONINJECTIVE",
+        "target": [
+          {
+            "bound": "0",
+            "coeffs": [
+              "1"
+            ]
+          },
+          {
+            "bound": "0",
+            "coeffs": [
+              "-1"
+            ]
+          }
+        ],
+        "theory": "FINITE_RATIONAL"
+      }
+    },
+    {
+      "name": "finite_injective",
+      "receipt": {
+        "claim": "EXACT_ON_DECLARED_FINITE_SOURCE_ONLY",
+        "mode": "FINITE_AUDIT",
+        "proof": {
+          "empty": false,
+          "fiber_collision": false,
+          "fiber_count": 2,
+          "image_full": true,
+          "matching_points": 2,
+          "saturated": true,
+          "source_full": true,
+          "target_address_count": 2,
+          "witness_index": 0
+        },
+        "schema": "agpm-m13-geometry-proof-gateway-v1",
+        "scope_guards": {
+          "external_formalization_recompiled": false,
+          "grh_proved": false,
+          "rh_proved": false,
+          "unrestricted_geometric_theorem": false
+        },
+        "source_sha256": "3109217e1be88c52b37b5e3462ee8f807f1a3a318a50fd5b291c39cbbcc5107d"
+      },
+      "source": {
+        "constraints": [
+          {
+            "bound": "1",
+            "coeffs": [
+              "1",
+              "0"
+            ]
+          },
+          {
+            "bound": "0",
+            "coeffs": [
+              "-1",
+              "0"
+            ]
+          }
+        ],
+        "dimension": 2,
+        "points": [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "0"
+          ]
+        ],
+        "projection_chain": [
+          {
+            "matrix": [
+              [
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "1"
+              ]
+            ],
+            "name": "stage_1"
+          }
+        ],
+        "schema": "agpm-m13-geometry-source-v1",
+        "scope": "DECLARED_FINITE_SET",
+        "source_id": "FINITE_INJECTIVE",
+        "target": [
+          {
+            "bound": "1",
+            "coeffs": [
+              "1",
+              "0"
+            ]
+          }
+        ],
+        "theory": "FINITE_RATIONAL"
+      }
+    }
+  ],
+  "schema": "agpm-m13-reference-receipts-v1"
+}

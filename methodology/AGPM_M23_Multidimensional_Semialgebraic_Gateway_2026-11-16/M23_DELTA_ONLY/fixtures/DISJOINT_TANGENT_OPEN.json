@@ -1,0 +1,1 @@
+{"mode":"GLOBAL_DISJOINT","source":{"base_atoms":[],"base_axes":[["0","2"],["0","2"]],"grid_axes":[["0","1","2"],["0","1","2"]],"schema":"agpm-m23-parametric-fiber-source-v1","source_id":"DISJOINT_TANGENT_OPEN","z_atoms":[{"a":[[0,0,"-1"]],"b":[[0,0,"1"]],"op":"lt"},{"a":[[0,0,"1"]],"b":[[0,0,"-1"]],"op":"le"}],"z_interval":["0","3"]},"witness":null}

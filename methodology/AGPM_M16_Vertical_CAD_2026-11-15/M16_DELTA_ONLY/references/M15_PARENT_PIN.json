@@ -1,0 +1,20 @@
+{
+  "forbidden_lineages": {
+    "MOSER_W4": "1223e802e18687463ba71b98fca960d49a69f537",
+    "RH_R20": "c2405e8fbdbc041ccfcf04f88d9ddd3d4fe6f2ce"
+  },
+  "known_m15_ps1_parser_issue": "ORIGINAL_UPSTREAM_UNMODIFIED; M16 DOES_NOT_EXECUTE_M15_PS1",
+  "parent_branch": "feat/agpm-m15-sturm-univariate-quantifier",
+  "parent_commit": "cc696fda121b3dd6aa5a0e0fcb7b703eebb1908c",
+  "pinned_files_sha256": {
+    "AGPM_M15_Sturm_RealClosed_Univariate_2026-11-15/M15_DELTA_ONLY/docs/M15_EXECUTABLE_CONTRACT.md": "e95cf5dcded7636ecec269fb2403441524c6a2435134f66d1f932998af8bd804",
+    "AGPM_M15_Sturm_RealClosed_Univariate_2026-11-15/M15_DELTA_ONLY/evidence/M15_REFERENCE_RECEIPTS.json": "bf52c89951f10c17b2a23d98f0908163eca5e0b809ba221a1a309b15a7df0ee5",
+    "AGPM_M15_Sturm_RealClosed_Univariate_2026-11-15/M15_DELTA_ONLY/scripts/run_local_validation.ps1": "4ac84ceb0b5b9fdafdbae79c1b985f288a8d33c64649eb50169205294ef53db1",
+    "AGPM_M15_Sturm_RealClosed_Univariate_2026-11-15/M15_DELTA_ONLY/src/agpm_m15/independent_checker.py": "94d17b034b5a7658f801ce761949d97060f3b8e77e122b1e3b7db24fef845b04",
+    "AGPM_M15_Sturm_RealClosed_Univariate_2026-11-15/M15_DELTA_ONLY/src/agpm_m15/producer.py": "f361c947b499a8b1770cda834afe80e4fe991be4df2d86b02783a9fc8fe63c00",
+    "AGPM_M15_Sturm_RealClosed_Univariate_2026-11-15/SHA256_MANIFEST.json": "8260d77dba3fd2a6a87ce1c95f7ad07ab3dce34c3118a7aaffc6396c0bcf39a7",
+    "AGPM_M15_Sturm_RealClosed_Univariate_2026-11-15/verify_release.py": "ba054403adc6ee321240ca9814d45b1c56ebb92e734ad4bd7bd90c09b44a82c1"
+  },
+  "schema": "agpm-m16-parent-m15-sha256-v1",
+  "upstream_repository": "kakon77777-commits/AGPM"
+}

@@ -1,0 +1,124 @@
+{
+  "receipt": {
+    "claim": "NO_SOURCE_FEASIBLE_POINT_PROJECTS_INTO_TARGET",
+    "mode": "GLOBAL_DISJOINT",
+    "proof": {
+      "terms": [
+        {
+          "squares": [
+            {
+              "poly": [
+                {
+                  "coeff": "1",
+                  "exp": [
+                    0,
+                    0
+                  ]
+                }
+              ],
+              "weight": "1/3"
+            }
+          ],
+          "subset": [
+            0
+          ]
+        },
+        {
+          "squares": [
+            {
+              "poly": [
+                {
+                  "coeff": "1",
+                  "exp": [
+                    0,
+                    0
+                  ]
+                }
+              ],
+              "weight": "1/3"
+            }
+          ],
+          "subset": [
+            1
+          ]
+        }
+      ]
+    },
+    "schema": "agpm-m14-semi-proof-receipt-v1",
+    "scope_guards": {
+      "bsd_proved": false,
+      "complete_quantifier_elimination": false,
+      "general_nonlinear_theorem": false,
+      "grh_proved": false,
+      "lean_coq_checked": false,
+      "rh_proved": false
+    },
+    "source_sha256": "0afc6d1bfbd50e14c9e1c3601efa376a3daf7b7632c7cdc8a41d4c3a34b94af4"
+  },
+  "source": {
+    "dimension": 2,
+    "projection": [
+      [
+        {
+          "coeff": "1",
+          "exp": [
+            0,
+            2
+          ]
+        },
+        {
+          "coeff": "1",
+          "exp": [
+            2,
+            0
+          ]
+        }
+      ]
+    ],
+    "schema": "agpm-m14-semi-source-v1",
+    "scope": "ALL_REAL_VECTORS",
+    "source_constraints": [
+      [
+        {
+          "coeff": "-4",
+          "exp": [
+            0,
+            0
+          ]
+        },
+        {
+          "coeff": "1",
+          "exp": [
+            0,
+            2
+          ]
+        },
+        {
+          "coeff": "1",
+          "exp": [
+            2,
+            0
+          ]
+        }
+      ]
+    ],
+    "source_id": "ANNULUS_DISJOINT",
+    "target_constraints": [
+      [
+        {
+          "coeff": "1",
+          "exp": [
+            0
+          ]
+        },
+        {
+          "coeff": "-1",
+          "exp": [
+            1
+          ]
+        }
+      ]
+    ],
+    "theory": "REAL_SEMIALGEBRAIC"
+  }
+}

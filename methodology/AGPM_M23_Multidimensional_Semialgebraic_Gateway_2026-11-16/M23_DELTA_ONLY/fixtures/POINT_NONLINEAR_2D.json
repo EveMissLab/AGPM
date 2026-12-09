@@ -1,0 +1,1 @@
+{"mode":"SOURCE_WITNESS","source":{"base_atoms":[],"base_axes":[["-1","1"],["-1","1"]],"grid_axes":[["-1","0","1"],["-1","0","1"]],"schema":"agpm-m23-parametric-fiber-source-v1","source_id":"POINT_NONLINEAR_2D","z_atoms":[{"a":[[0,0,"-1"]],"b":[[0,0,"-4"],[0,2,"1"],[2,0,"1"]],"op":"lt"}],"z_interval":["-2","3"]},"witness":["1/2","1/2","1"]}

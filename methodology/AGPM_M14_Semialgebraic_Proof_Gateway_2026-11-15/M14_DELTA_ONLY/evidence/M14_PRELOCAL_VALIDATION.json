@@ -1,0 +1,22 @@
+{
+  "claim_flags": {
+    "bsd_proved": false,
+    "general_semialgebraic_qe": false,
+    "grh_proved": false,
+    "rh_proved": false
+  },
+  "deterministic_replay": "PASS_IN_MODEL_CONTAINER",
+  "fixtures": 12,
+  "formalization": "NOT_LEAN_OR_COQ",
+  "independent_checker": "PASS_IN_MODEL_CONTAINER",
+  "m13_originals_pinned_but_not_run_in_this_package": true,
+  "m13_windows_originals_replayed_here": false,
+  "m14_windows_python_3145": "PENDING_USER_LOCAL_CHECKOUT",
+  "os": "Linux",
+  "parent_m13_commit": "13e8dbbe6e1483a26d220d7ed5fcb748988b4c67",
+  "python_version": "3.13.5",
+  "schema": "agpm-m14-prelocal-validation-v1",
+  "tests_log_sha256": "516a8ac477e533dd75c313ade3d970d2991033099ec385518dc5621c714815e0",
+  "unit_tests": 205,
+  "unit_tests_pass": true
+}

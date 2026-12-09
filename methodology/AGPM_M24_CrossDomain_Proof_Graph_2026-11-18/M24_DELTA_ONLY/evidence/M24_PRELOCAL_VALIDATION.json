@@ -1,0 +1,21 @@
+{
+  "execution_status": "MODEL_CONTAINER_PRELOCAL_ONLY",
+  "forged_rehashed_rejected": 100,
+  "full_history_python_3_14_5_tested": false,
+  "general_cad": false,
+  "github_commit_or_push_done": false,
+  "independent_closed_graphs": 20,
+  "independent_multisource_graphs": 1,
+  "lean_checked": false,
+  "mathematical_proof_by_finite_sampling": false,
+  "new_unittest_count": 321,
+  "parent_m22_certificate_replay_cases": 54,
+  "parent_m23_certificate_replay_cases": 34,
+  "parent_m23_unittest_replayed": 261,
+  "python": "3.13.5",
+  "rational_falsification_points": 1800,
+  "rh_proved": false,
+  "schema": "agpm-m24-prelocal-validation-v1",
+  "vendored_source_byte_pins": 19,
+  "windows_python_3_14_5_tested": false
+}

@@ -1,0 +1,896 @@
+{
+  "cross_audit_worm_cayley_turns": [
+    "1/1",
+    "1/4",
+    "1/8"
+  ],
+  "cross_audit_worm_id": "CrossAudit4_9_20",
+  "cross_audit_worm_lengths": [
+    "9/20",
+    "1/6",
+    "1/24",
+    "41/120"
+  ],
+  "cross_audit_worm_vertices_exact": [
+    [
+      "0/1",
+      "0/1"
+    ],
+    [
+      "9/20",
+      "0/1"
+    ],
+    [
+      "9/20",
+      "1/6"
+    ],
+    [
+      "439/1020",
+      "83/408"
+    ],
+    [
+      "13283/66300",
+      "7559/16575"
+    ]
+  ],
+  "fbe_r00_float_keq_max_euclidean_overhang_outside_ksnap": 3.9991e-05,
+  "fbe_r00_ksnap_verification": {
+    "global_l1_robust_eps_exact": "1157285912851/2530447741486080",
+    "hull_area_exact": "50485813/200000000",
+    "hull_vertices_exact": [
+      [
+        "-1/2",
+        "0/1"
+      ],
+      [
+        "-903/2500",
+        "-29/400"
+      ],
+      [
+        "-1167/5000",
+        "-87/625"
+      ],
+      [
+        "-743/5000",
+        "-141/1000"
+      ],
+      [
+        "-57/1000",
+        "-713/5000"
+      ],
+      [
+        "197/10000",
+        "-143/1000"
+      ],
+      [
+        "533/2000",
+        "-661/5000"
+      ],
+      [
+        "4997/10000",
+        "-1/5000"
+      ],
+      [
+        "1/2",
+        "0/1"
+      ],
+      [
+        "13/1250",
+        "2973/10000"
+      ],
+      [
+        "-4497/10000",
+        "293/10000"
+      ]
+    ],
+    "leaf_count": 27,
+    "leaves": [
+      {
+        "binary_path": "00",
+        "chart": 1,
+        "curve_vertices": [
+          1,
+          4,
+          0
+        ],
+        "facets": [
+          5,
+          8,
+          9
+        ],
+        "mirror": 1
+      },
+      {
+        "binary_path": "01",
+        "chart": 1,
+        "curve_vertices": [
+          1,
+          4,
+          4
+        ],
+        "facets": [
+          5,
+          8,
+          9
+        ],
+        "mirror": 1
+      },
+      {
+        "binary_path": "100",
+        "chart": 1,
+        "curve_vertices": [
+          0,
+          4,
+          4
+        ],
+        "facets": [
+          5,
+          8,
+          9
+        ],
+        "mirror": 1
+      },
+      {
+        "binary_path": "101",
+        "chart": 1,
+        "curve_vertices": [
+          0,
+          2,
+          4
+        ],
+        "facets": [
+          5,
+          8,
+          9
+        ],
+        "mirror": 1
+      },
+      {
+        "binary_path": "11",
+        "chart": 1,
+        "curve_vertices": [
+          0,
+          1,
+          4
+        ],
+        "facets": [
+          5,
+          8,
+          9
+        ],
+        "mirror": 1
+      },
+      {
+        "binary_path": "000",
+        "chart": -1,
+        "curve_vertices": [
+          0,
+          1,
+          2
+        ],
+        "facets": [
+          5,
+          8,
+          9
+        ],
+        "mirror": 1
+      },
+      {
+        "binary_path": "00100",
+        "chart": -1,
+        "curve_vertices": [
+          0,
+          1,
+          2
+        ],
+        "facets": [
+          5,
+          8,
+          9
+        ],
+        "mirror": 1
+      },
+      {
+        "binary_path": "00101",
+        "chart": -1,
+        "curve_vertices": [
+          4,
+          1,
+          2
+        ],
+        "facets": [
+          0,
+          8,
+          9
+        ],
+        "mirror": 1
+      },
+      {
+        "binary_path": "0011",
+        "chart": -1,
+        "curve_vertices": [
+          4,
+          1,
+          1
+        ],
+        "facets": [
+          0,
+          8,
+          9
+        ],
+        "mirror": 1
+      },
+      {
+        "binary_path": "010",
+        "chart": -1,
+        "curve_vertices": [
+          4,
+          1,
+          1
+        ],
+        "facets": [
+          5,
+          8,
+          9
+        ],
+        "mirror": 1
+      },
+      {
+        "binary_path": "011",
+        "chart": -1,
+        "curve_vertices": [
+          4,
+          0,
+          1
+        ],
+        "facets": [
+          5,
+          8,
+          9
+        ],
+        "mirror": 1
+      },
+      {
+        "binary_path": "100",
+        "chart": -1,
+        "curve_vertices": [
+          4,
+          0,
+          1
+        ],
+        "facets": [
+          5,
+          8,
+          9
+        ],
+        "mirror": 1
+      },
+      {
+        "binary_path": "101",
+        "chart": -1,
+        "curve_vertices": [
+          4,
+          0,
+          0
+        ],
+        "facets": [
+          5,
+          8,
+          9
+        ],
+        "mirror": 1
+      },
+      {
+        "binary_path": "11",
+        "chart": -1,
+        "curve_vertices": [
+          2,
+          0,
+          0
+        ],
+        "facets": [
+          5,
+          8,
+          9
+        ],
+        "mirror": 1
+      },
+      {
+        "binary_path": "00",
+        "chart": 1,
+        "curve_vertices": [
+          2,
+          0,
+          0
+        ],
+        "facets": [
+          5,
+          8,
+          9
+        ],
+        "mirror": -1
+      },
+      {
+        "binary_path": "0100",
+        "chart": 1,
+        "curve_vertices": [
+          3,
+          0,
+          0
+        ],
+        "facets": [
+          5,
+          8,
+          9
+        ],
+        "mirror": -1
+      },
+      {
+        "binary_path": "0101",
+        "chart": 1,
+        "curve_vertices": [
+          4,
+          0,
+          0
+        ],
+        "facets": [
+          5,
+          8,
+          9
+        ],
+        "mirror": -1
+      },
+      {
+        "binary_path": "011",
+        "chart": 1,
+        "curve_vertices": [
+          4,
+          1,
+          0
+        ],
+        "facets": [
+          5,
+          8,
+          9
+        ],
+        "mirror": -1
+      },
+      {
+        "binary_path": "100",
+        "chart": 1,
+        "curve_vertices": [
+          4,
+          1,
+          0
+        ],
+        "facets": [
+          5,
+          8,
+          9
+        ],
+        "mirror": -1
+      },
+      {
+        "binary_path": "101",
+        "chart": 1,
+        "curve_vertices": [
+          4,
+          1,
+          1
+        ],
+        "facets": [
+          5,
+          8,
+          9
+        ],
+        "mirror": -1
+      },
+      {
+        "binary_path": "110",
+        "chart": 1,
+        "curve_vertices": [
+          4,
+          2,
+          1
+        ],
+        "facets": [
+          6,
+          8,
+          9
+        ],
+        "mirror": -1
+      },
+      {
+        "binary_path": "111",
+        "chart": 1,
+        "curve_vertices": [
+          0,
+          2,
+          1
+        ],
+        "facets": [
+          5,
+          8,
+          9
+        ],
+        "mirror": -1
+      },
+      {
+        "binary_path": "00",
+        "chart": -1,
+        "curve_vertices": [
+          0,
+          4,
+          1
+        ],
+        "facets": [
+          5,
+          8,
+          9
+        ],
+        "mirror": -1
+      },
+      {
+        "binary_path": "010",
+        "chart": -1,
+        "curve_vertices": [
+          0,
+          4,
+          2
+        ],
+        "facets": [
+          5,
+          8,
+          9
+        ],
+        "mirror": -1
+      },
+      {
+        "binary_path": "011",
+        "chart": -1,
+        "curve_vertices": [
+          0,
+          4,
+          4
+        ],
+        "facets": [
+          5,
+          8,
+          9
+        ],
+        "mirror": -1
+      },
+      {
+        "binary_path": "10",
+        "chart": -1,
+        "curve_vertices": [
+          1,
+          4,
+          4
+        ],
+        "facets": [
+          5,
+          8,
+          9
+        ],
+        "mirror": -1
+      },
+      {
+        "binary_path": "11",
+        "chart": -1,
+        "curve_vertices": [
+          1,
+          0,
+          4
+        ],
+        "facets": [
+          5,
+          8,
+          9
+        ],
+        "mirror": -1
+      }
+    ],
+    "max_dyadic_depth": 5,
+    "strictly_above_1_over_3000": true,
+    "target_hull_id": "FBE_R00_K_snap_52e6856"
+  },
+  "fbe_r00_rounding_bridge_within_1_over_3000": true,
+  "fbe_r01_kfbe_verification": {
+    "global_l1_robust_eps_exact": "66915279273138819051542927/156209326528565799472097642112",
+    "hull_area_exact": "15878231055723816501/62808072891371210000",
+    "hull_vertices_exact": [
+      [
+        "-1/2",
+        "0/1"
+      ],
+      [
+        "-233/1000",
+        "-141/1000"
+      ],
+      [
+        "809/41780",
+        "-299419/2089000"
+      ],
+      [
+        "71/1000",
+        "-141/1000"
+      ],
+      [
+        "2669267/10001000",
+        "-1310141/10001000"
+      ],
+      [
+        "93/250",
+        "-9/125"
+      ],
+      [
+        "1/2",
+        "0/1"
+      ],
+      [
+        "6434067/599105000",
+        "177936579/599105000"
+      ],
+      [
+        "207538203/25092509000",
+        "7450309831/25092509000"
+      ]
+    ],
+    "leaf_count": 23,
+    "leaves": [
+      {
+        "binary_path": "00",
+        "chart": 1,
+        "curve_vertices": [
+          1,
+          4,
+          0
+        ],
+        "facets": [
+          1,
+          6,
+          8
+        ],
+        "mirror": 1
+      },
+      {
+        "binary_path": "01",
+        "chart": 1,
+        "curve_vertices": [
+          1,
+          4,
+          4
+        ],
+        "facets": [
+          2,
+          7,
+          8
+        ],
+        "mirror": 1
+      },
+      {
+        "binary_path": "10",
+        "chart": 1,
+        "curve_vertices": [
+          0,
+          4,
+          4
+        ],
+        "facets": [
+          2,
+          7,
+          8
+        ],
+        "mirror": 1
+      },
+      {
+        "binary_path": "11",
+        "chart": 1,
+        "curve_vertices": [
+          0,
+          2,
+          4
+        ],
+        "facets": [
+          2,
+          7,
+          8
+        ],
+        "mirror": 1
+      },
+      {
+        "binary_path": "000",
+        "chart": -1,
+        "curve_vertices": [
+          0,
+          1,
+          2
+        ],
+        "facets": [
+          2,
+          6,
+          8
+        ],
+        "mirror": 1
+      },
+      {
+        "binary_path": "00100",
+        "chart": -1,
+        "curve_vertices": [
+          0,
+          1,
+          2
+        ],
+        "facets": [
+          3,
+          6,
+          8
+        ],
+        "mirror": 1
+      },
+      {
+        "binary_path": "00101",
+        "chart": -1,
+        "curve_vertices": [
+          4,
+          1,
+          2
+        ],
+        "facets": [
+          0,
+          6,
+          8
+        ],
+        "mirror": 1
+      },
+      {
+        "binary_path": "0011",
+        "chart": -1,
+        "curve_vertices": [
+          4,
+          1,
+          1
+        ],
+        "facets": [
+          0,
+          6,
+          8
+        ],
+        "mirror": 1
+      },
+      {
+        "binary_path": "01",
+        "chart": -1,
+        "curve_vertices": [
+          4,
+          1,
+          1
+        ],
+        "facets": [
+          2,
+          7,
+          8
+        ],
+        "mirror": 1
+      },
+      {
+        "binary_path": "10",
+        "chart": -1,
+        "curve_vertices": [
+          4,
+          4,
+          0
+        ],
+        "facets": [
+          1,
+          2,
+          7
+        ],
+        "mirror": 1
+      },
+      {
+        "binary_path": "11",
+        "chart": -1,
+        "curve_vertices": [
+          2,
+          0,
+          0
+        ],
+        "facets": [
+          2,
+          7,
+          8
+        ],
+        "mirror": 1
+      },
+      {
+        "binary_path": "00",
+        "chart": 1,
+        "curve_vertices": [
+          2,
+          0,
+          0
+        ],
+        "facets": [
+          2,
+          7,
+          8
+        ],
+        "mirror": -1
+      },
+      {
+        "binary_path": "0100",
+        "chart": 1,
+        "curve_vertices": [
+          3,
+          0,
+          0
+        ],
+        "facets": [
+          2,
+          7,
+          8
+        ],
+        "mirror": -1
+      },
+      {
+        "binary_path": "0101",
+        "chart": 1,
+        "curve_vertices": [
+          4,
+          0,
+          0
+        ],
+        "facets": [
+          2,
+          7,
+          8
+        ],
+        "mirror": -1
+      },
+      {
+        "binary_path": "011",
+        "chart": 1,
+        "curve_vertices": [
+          4,
+          0,
+          0
+        ],
+        "facets": [
+          2,
+          7,
+          8
+        ],
+        "mirror": -1
+      },
+      {
+        "binary_path": "10",
+        "chart": 1,
+        "curve_vertices": [
+          4,
+          1,
+          0
+        ],
+        "facets": [
+          2,
+          7,
+          8
+        ],
+        "mirror": -1
+      },
+      {
+        "binary_path": "110",
+        "chart": 1,
+        "curve_vertices": [
+          4,
+          2,
+          1
+        ],
+        "facets": [
+          4,
+          6,
+          8
+        ],
+        "mirror": -1
+      },
+      {
+        "binary_path": "111",
+        "chart": 1,
+        "curve_vertices": [
+          0,
+          2,
+          1
+        ],
+        "facets": [
+          1,
+          6,
+          8
+        ],
+        "mirror": -1
+      },
+      {
+        "binary_path": "00",
+        "chart": -1,
+        "curve_vertices": [
+          0,
+          2,
+          1
+        ],
+        "facets": [
+          2,
+          7,
+          8
+        ],
+        "mirror": -1
+      },
+      {
+        "binary_path": "010",
+        "chart": -1,
+        "curve_vertices": [
+          0,
+          4,
+          2
+        ],
+        "facets": [
+          1,
+          6,
+          8
+        ],
+        "mirror": -1
+      },
+      {
+        "binary_path": "011",
+        "chart": -1,
+        "curve_vertices": [
+          0,
+          4,
+          4
+        ],
+        "facets": [
+          2,
+          7,
+          8
+        ],
+        "mirror": -1
+      },
+      {
+        "binary_path": "10",
+        "chart": -1,
+        "curve_vertices": [
+          1,
+          4,
+          4
+        ],
+        "facets": [
+          2,
+          7,
+          8
+        ],
+        "mirror": -1
+      },
+      {
+        "binary_path": "11",
+        "chart": -1,
+        "curve_vertices": [
+          1,
+          0,
+          4
+        ],
+        "facets": [
+          1,
+          6,
+          8
+        ],
+        "mirror": -1
+      }
+    ],
+    "max_dyadic_depth": 5,
+    "strictly_above_1_over_3000": true,
+    "target_hull_id": "FBE_R01_K_fbe_ddc0995"
+  },
+  "schema": "agpm-moser-cross-audit-r01-gemini-recheck-v1",
+  "source_commit_fbe_r00": "52e685637cc859ca5f9f4efd7ba26aca8807b7d4",
+  "source_commit_fbe_r01": "ddc0995",
+  "target_audit_id": "AGPM-MOSER-FBE-CROSS-AUDIT-R01"
+}

@@ -1,0 +1,1 @@
+{"atoms":[{"a":["0"],"b":["0","0","1"],"c":["1"],"relation":">="}],"domain":{"x":{"lower":"-2","lower_closed":true,"upper":"2","upper_closed":false},"y":{"lower":"-1","lower_closed":true,"upper":"1","upper_closed":true}},"formula":{"atom":0},"quantifier":"FORALL","schema":"agpm-m18-quadratic-fiber-source-v1","source_id":"SQUARE_NONNEG_ON_STRIP","variables":["x","y"]}

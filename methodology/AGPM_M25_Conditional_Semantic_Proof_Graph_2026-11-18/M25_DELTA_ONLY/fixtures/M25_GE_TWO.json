@@ -1,0 +1,40 @@
+{
+  "case_id": "M25_GE_TWO",
+  "expected_status": "CERTIFIED",
+  "hypothesis_value": null,
+  "m13_mode": "GLOBAL_DISJOINT",
+  "m13_proof": {
+    "nonnegative_multipliers": [
+      "0",
+      "1",
+      "1"
+    ]
+  },
+  "m24_mode": "GLOBAL_DISJOINT",
+  "m24_witness": null,
+  "source": {
+    "atoms": [
+      {
+        "coeffs": [
+          "2",
+          "-1"
+        ],
+        "relation": "<="
+      }
+    ],
+    "domain": {
+      "lower": "0",
+      "lower_closed": true,
+      "upper": "1",
+      "upper_closed": true
+    },
+    "formula": {
+      "atom": 0
+    },
+    "quantifier": "EXISTS",
+    "schema": "agpm-m15-univariate-source-v1",
+    "source_id": "M25_GE_TWO",
+    "variable": "x"
+  },
+  "style": "CLOSED"
+}

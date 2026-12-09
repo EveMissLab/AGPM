@@ -1,0 +1,1 @@
+{"expected_truth":false,"source":{"atoms":[{"coeffs":["0","0","1","0","1"],"relation":">"}],"domain":{"lower":null,"lower_closed":false,"upper":null,"upper_closed":false},"formula":{"atom":0},"quantifier":"FORALL","schema":"agpm-m15-univariate-source-v1","source_id":"QUARTIC_TOUCHING_ZERO","variable":"x"}}

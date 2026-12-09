@@ -1,0 +1,8 @@
+M27 container Python 3.13.5
+Ran 363 tests in 20.871s — OK
+M26 original regression: Ran 326 tests in 10.027s — OK
+M27 full-after-M26 oracle: 63/63 PASS
+M27 deterministic clean-temp replay: PASS
+M27 hostile rehashed receipts: 96/96 rejected
+M27 scale graphs: 14/14 PASS; max_new_nodes=207
+M27 Windows Python 3.14.5 full-history: NOT EXECUTED IN MODEL CONTAINER

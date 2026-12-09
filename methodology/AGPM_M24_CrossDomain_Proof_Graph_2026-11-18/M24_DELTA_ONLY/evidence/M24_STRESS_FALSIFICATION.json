@@ -1,0 +1,15 @@
+{
+  "certified_graphs": 20,
+  "forged_rehashed_graphs_rejected": 100,
+  "forgery_profiles": {
+    "fake_rule": 20,
+    "forged_root": 20,
+    "old_leaf": 20,
+    "promoted_scope": 20,
+    "reversed_premise": 20
+  },
+  "general_cad": false,
+  "sampled_rational_points": 1800,
+  "samples_are_not_proof": true,
+  "schema": "agpm-m24-finite-falsification-v1"
+}

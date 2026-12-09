@@ -1,0 +1,24 @@
+test_01_parent_hash_exact (test_r04.R04Tests.test_01_parent_hash_exact) ... ok
+test_02_all_old_shapes_and_hull (test_r04.R04Tests.test_02_all_old_shapes_and_hull) ... ok
+test_03_four_rotation_charts_and_full_intervals (test_r04.R04Tests.test_03_four_rotation_charts_and_full_intervals) ... ok
+test_04_new_21_curve_exact_hull (test_r04.R04Tests.test_04_new_21_curve_exact_hull) ... ok
+test_05_total_replay (test_r04.R04Tests.test_05_total_replay) ... ok
+test_06_unsafe_original_length_rejected (test_r04.R04Tests.test_06_unsafe_original_length_rejected) ... ok
+test_07_witness_vertex_corruption_rejected (test_r04.R04Tests.test_07_witness_vertex_corruption_rejected) ... ok
+test_08_fake_lambda_rejected (test_r04.R04Tests.test_08_fake_lambda_rejected) ... ok
+test_09_unsafe_quadratic_coeff_rejected (test_r04.R04Tests.test_09_unsafe_quadratic_coeff_rejected) ... ok
+test_10_gapped_quadtree_rejected (test_r04.R04Tests.test_10_gapped_quadtree_rejected) ... ok
+test_11_wrong_mirror_rejected (test_r04.R04Tests.test_11_wrong_mirror_rejected) ... ok
+test_12_unjustified_robustness_rejected (test_r04.R04Tests.test_12_unjustified_robustness_rejected) ... ok
+test_13_shape_uniqueness_overclaim_rejected (test_r04.R04Tests.test_13_shape_uniqueness_overclaim_rejected) ... ok
+test_14_placement_tamper_rejected (test_r04.R04Tests.test_14_placement_tamper_rejected) ... ok
+test_15_placement_area_inflation_rejected (test_r04.R04Tests.test_15_placement_area_inflation_rejected) ... ok
+test_16_wrong_count_rejected (test_r04.R04Tests.test_16_wrong_count_rejected) ... ok
+test_17_foil_reflect_rule_rejected (test_r04.R04Tests.test_17_foil_reflect_rule_rejected) ... ok
+test_18_farkas_exact_polynomial_min (test_r04.R04Tests.test_18_farkas_exact_polynomial_min) ... ok
+test_19_source_has_zero_floats_or_external_math_imports (test_r04.R04Tests.test_19_source_has_zero_floats_or_external_math_imports) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.088s
+
+OK

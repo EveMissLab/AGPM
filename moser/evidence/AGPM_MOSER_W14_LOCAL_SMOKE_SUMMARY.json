@@ -1,0 +1,19 @@
+{
+  "schema": "agpm-moser-w14-local-linux-smoke-summary-v1",
+  "date": "2026-11-16",
+  "environment": "Linux Python 3.13.5; W13 exact local reference modules present",
+  "parent_w13_commit": "a353d35ab13e9291b42d47f71c6a8689de27991d",
+  "parent_w13_replay_sha256": "a5552cd15b766227d9bf88776a9ed113e9c4b46b42086c9b91661ea6dfb498c1",
+  "original_dictionary_paths": 1089,
+  "paths_exactly_excluded_by_lipschitz_box_separation": 364,
+  "paths_not_excluded": 725,
+  "full_retained_paths_with_rational_motion_certificates": 725,
+  "dynamic_four_segment_certificate_paths": 16,
+  "new_area_exact": "1046316511577887729223579/284191889832819619266560",
+  "full_receipt_sha256": "227683b464a98f2d64a6c18a5d1e12d10e7b79230fa6828296af24e9946c004f",
+  "w3_interpolation_lemma_mechanized": false,
+  "general_moser_optimum_proved": false,
+  "competitive_new_moser_bound_proved": false,
+  "github_modified": false,
+  "windows_python_3145_verified": false
+}

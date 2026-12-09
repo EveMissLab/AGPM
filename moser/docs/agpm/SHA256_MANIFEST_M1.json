@@ -1,0 +1,80 @@
+{
+  "date": "2026-11-11",
+  "files": {
+    "README.md": {
+      "sha256": "ad63ae8c5ce0565d3c0afca9be1549a1cefa5c72724a7287bd204420129d1908",
+      "size_bytes": 4588
+    },
+    "docs/agpm/AGPM_M0_EXECUTABLE_CONTRACT.md": {
+      "sha256": "c5ee6ac303b0f1713ab5b6b7cb4970a579acbf858fddfd26608f0178f093abb8",
+      "size_bytes": 4343
+    },
+    "docs/agpm/AGPM_M1_EXECUTABLE_CONTRACT.md": {
+      "sha256": "68dc69f4fda8a9683d03d9668a91b99ad318e499470e72a80dc5bbc729ce14a3",
+      "size_bytes": 8970
+    },
+    "docs/agpm/AGPM_M1_VALIDATION_REPORT.md": {
+      "sha256": "a7910a9c12566489c448f45464c28d95add82bd229ceb46a03faaeadf6ef14b7",
+      "size_bytes": 2967
+    },
+    "evidence/AGPM_M0_REFERENCE_REPLAY.json": {
+      "sha256": "ac515e953faf95ba0b5c2302ef0422226c6214ca8b03fb3292990888f8bb9463",
+      "size_bytes": 1930
+    },
+    "evidence/AGPM_M1_REFERENCE_REPLAY.json": {
+      "sha256": "a8257987fb5ca82d8f089904166c6e5c981d03f42466f34bc54656adc6dbb433",
+      "size_bytes": 10384
+    },
+    "run_posix_local.sh": {
+      "sha256": "2cb693df29f6505d2d7cb00b3bd2bec8ce00c07555098903724a1587390c2484",
+      "size_bytes": 214
+    },
+    "run_windows_local.bat": {
+      "sha256": "48427b92631a402586f465b614e611da94c378c12d6482f8dc0f13904a6a4fda",
+      "size_bytes": 648
+    },
+    "scripts/run_agpm_m0.py": {
+      "sha256": "a8a24b3283da250cedaf9754aa2fc17a821cd06b9f3980a89cdfe1a55f923cf7",
+      "size_bytes": 1527
+    },
+    "scripts/run_agpm_m1.py": {
+      "sha256": "5cbfe365d3d24a50aa2ac31a611d5b3b4336e4a51645f252a293186674495b6d",
+      "size_bytes": 2634
+    },
+    "scripts/verify_agpm_m1_bundle.py": {
+      "sha256": "91899166e07968a0e873e6db0d1750275642954e059388b934f4e8a113e0d144",
+      "size_bytes": 1155
+    },
+    "src/eml_t2a/agpm/__init__.py": {
+      "sha256": "809b1eb6d2cefc747ece973630272153a30daa38e314799bb758053323638e15",
+      "size_bytes": 490
+    },
+    "src/eml_t2a/agpm/core.py": {
+      "sha256": "2724848bba16118b33c59156076888cf257ba3b4f2e068fa20b7490eb81c60c1",
+      "size_bytes": 7804
+    },
+    "src/eml_t2a/agpm/m1_checker.py": {
+      "sha256": "351ef236e2e64904236d6079c6164393e39764727b7758a533b90e80e8667f4a",
+      "size_bytes": 9768
+    },
+    "src/eml_t2a/agpm/m1_formula.py": {
+      "sha256": "a542a716bb2d478f4a6121a9ae73c93faa1878f0e82e47dd702d9b5f8d0a8bf9",
+      "size_bytes": 7020
+    },
+    "src/eml_t2a/agpm/m1_prover.py": {
+      "sha256": "7d0a7da6dbc122c8bf2294498246191e80841f5e3df0783ba2fd4a016070a780",
+      "size_bytes": 8244
+    },
+    "tests/test_agpm_m0.py": {
+      "sha256": "86248c681b8afde61617d2b1e2ad87b61e650af4bfa044dca7cfc1d78f38958a",
+      "size_bytes": 4253
+    },
+    "tests/test_agpm_m1.py": {
+      "sha256": "960478f258a999a04f93cbd105fcea72391a260592f901734b01098abe6719a4",
+      "size_bytes": 7985
+    }
+  },
+  "format": "AGPM_OFFLINE_ZIP_MANIFEST_v1",
+  "github_written": false,
+  "source": "EveMissLab-Theory-to-Algorithm"
+}

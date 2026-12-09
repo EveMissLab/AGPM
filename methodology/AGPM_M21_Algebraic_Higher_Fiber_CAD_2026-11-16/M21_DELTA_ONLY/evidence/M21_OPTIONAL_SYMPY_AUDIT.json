@@ -1,0 +1,150 @@
+{
+  "all_match": true,
+  "claims": [
+    {
+      "case": "Y4",
+      "consistent": true,
+      "m21_distinct_real_roots": 1,
+      "negative_root": false,
+      "sympy_distinct_real_roots": 1
+    },
+    {
+      "case": "Y4",
+      "consistent": true,
+      "m21_distinct_real_roots": 1,
+      "negative_root": true,
+      "sympy_distinct_real_roots": 1
+    },
+    {
+      "case": "Y4_MINUS_TWO",
+      "consistent": true,
+      "m21_distinct_real_roots": 2,
+      "negative_root": false,
+      "sympy_distinct_real_roots": 2
+    },
+    {
+      "case": "Y4_MINUS_TWO",
+      "consistent": true,
+      "m21_distinct_real_roots": 2,
+      "negative_root": true,
+      "sympy_distinct_real_roots": 2
+    },
+    {
+      "case": "Y3_MINUS_X",
+      "consistent": true,
+      "m21_distinct_real_roots": 1,
+      "negative_root": false,
+      "sympy_distinct_real_roots": 1
+    },
+    {
+      "case": "Y3_MINUS_X",
+      "consistent": true,
+      "m21_distinct_real_roots": 1,
+      "negative_root": true,
+      "sympy_distinct_real_roots": 1
+    },
+    {
+      "case": "Y2_MINUS_X",
+      "consistent": true,
+      "m21_distinct_real_roots": 2,
+      "negative_root": false,
+      "sympy_distinct_real_roots": 2
+    },
+    {
+      "case": "Y2_MINUS_X",
+      "consistent": true,
+      "m21_distinct_real_roots": 0,
+      "negative_root": true,
+      "sympy_distinct_real_roots": 0
+    },
+    {
+      "case": "Y4_PLUS_XY_PLUS_ONE",
+      "consistent": true,
+      "m21_distinct_real_roots": 0,
+      "negative_root": false,
+      "sympy_distinct_real_roots": 0
+    },
+    {
+      "case": "Y4_PLUS_XY_PLUS_ONE",
+      "consistent": true,
+      "m21_distinct_real_roots": 0,
+      "negative_root": true,
+      "sympy_distinct_real_roots": 0
+    },
+    {
+      "case": "Y3_MINUS_THREEY_PLUS_ONE",
+      "consistent": true,
+      "m21_distinct_real_roots": 3,
+      "negative_root": false,
+      "sympy_distinct_real_roots": 3
+    },
+    {
+      "case": "Y3_MINUS_THREEY_PLUS_ONE",
+      "consistent": true,
+      "m21_distinct_real_roots": 3,
+      "negative_root": true,
+      "sympy_distinct_real_roots": 3
+    },
+    {
+      "case": "Y2_MINUS_TWO",
+      "consistent": true,
+      "m21_distinct_real_roots": 2,
+      "negative_root": false,
+      "sympy_distinct_real_roots": 2
+    },
+    {
+      "case": "Y2_MINUS_TWO",
+      "consistent": true,
+      "m21_distinct_real_roots": 2,
+      "negative_root": true,
+      "sympy_distinct_real_roots": 2
+    },
+    {
+      "case": "Y4_MINUS_X2_PLUS_TWO",
+      "consistent": true,
+      "m21_distinct_real_roots": 1,
+      "negative_root": false,
+      "sympy_distinct_real_roots": 1
+    },
+    {
+      "case": "Y4_MINUS_X2_PLUS_TWO",
+      "consistent": true,
+      "m21_distinct_real_roots": 1,
+      "negative_root": true,
+      "sympy_distinct_real_roots": 1
+    },
+    {
+      "case": "Y3_MINUS_XY",
+      "consistent": true,
+      "m21_distinct_real_roots": 3,
+      "negative_root": false,
+      "sympy_distinct_real_roots": 3
+    },
+    {
+      "case": "Y3_MINUS_XY",
+      "consistent": true,
+      "m21_distinct_real_roots": 1,
+      "negative_root": true,
+      "sympy_distinct_real_roots": 1
+    },
+    {
+      "case": "Y4_PLUS_X2",
+      "consistent": true,
+      "m21_distinct_real_roots": 0,
+      "negative_root": false,
+      "sympy_distinct_real_roots": 0
+    },
+    {
+      "case": "Y4_PLUS_X2",
+      "consistent": true,
+      "m21_distinct_real_roots": 0,
+      "negative_root": true,
+      "sympy_distinct_real_roots": 0
+    }
+  ],
+  "general_cad": false,
+  "rh_proved": false,
+  "schema": "agpm-m21-optional-external-audit-v1",
+  "sympy_version": "1.14.0",
+  "trusted_core": false
+}

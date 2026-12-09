@@ -1,0 +1,29 @@
+{
+  "circle": {
+    "center_area_over_pi": "1/4",
+    "frustum_volume_over_pi_per_unit_height": "7/12",
+    "length": "1",
+    "middle_slice_area_over_pi": "9/16",
+    "outer_area_over_pi": "1",
+    "pivot_at_endpoint_r": "1",
+    "pivot_at_midpoint_r": "1/2",
+    "pivot_at_quarter_r": "3/4"
+  },
+  "identity": "AGPM-MOSER-ADS-R01/FINITE-EXACT-EXAMPLES",
+  "interval_helly_toy": {
+    "common_intersection": [
+      "1/2",
+      "7/10"
+    ],
+    "pairwise_closed_sets_not_enough": true,
+    "pairwise_intersect": true
+  },
+  "nested_square_slices": {
+    "cs_lower_bound": "841/252",
+    "moment2": "63/4",
+    "overcount": "13/4",
+    "sum_area": "29/4",
+    "union": "4"
+  },
+  "status": "FINITE-EXAMPLE-ONLY_NOT-FORMAL-PROOF"
+}

@@ -1,0 +1,272 @@
+{
+  "cached_core_excludes_cert_generation_and_checking": true,
+  "end_to_end_includes_producer_checker_serializer": true,
+  "environment": {
+    "implementation": "CPython",
+    "machine": "AMD64",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "python": "3.14.5"
+  },
+  "no_universal_speedup_inference": true,
+  "repetitions": 7,
+  "rh_proved": false,
+  "schema": "agpm-m12-noncanonical-observation-v1",
+  "scope": "ONE_SYNTHETIC_RATIONAL_AFFINE_TASK_NOT_GENERAL_PERFORMANCE",
+  "source_digest_sha256": "fa23103efc85bd700f75caa1fc925579c80d9274e7c241443b5eeac53e64450b",
+  "status": "ENVIRONMENT_SPECIFIC_EXPLORATORY_TIMING_NO_PROOF",
+  "time_units": "nanoseconds",
+  "timings": {
+    "BUDGETED": {
+      "all_independent_certificates_valid": true,
+      "cached_core_without_certificate": {
+        "max_ns": 4103700,
+        "median_ns": 4000000,
+        "min_ns": 3811600,
+        "p95_nearest_rank_ns": 4103700,
+        "samples_ns": [
+          3994600,
+          4000000,
+          4103700,
+          3811600,
+          4006800,
+          3833700,
+          4021700
+        ]
+      },
+      "certificate_bytes": 11323,
+      "checker": {
+        "max_ns": 26096800,
+        "median_ns": 24578100,
+        "min_ns": 23745400,
+        "p95_nearest_rank_ns": 26096800,
+        "samples_ns": [
+          24578100,
+          26096800,
+          24662300,
+          24038700,
+          24853100,
+          23745400,
+          24523100
+        ]
+      },
+      "end_to_end": {
+        "max_ns": 50978400,
+        "median_ns": 50300600,
+        "min_ns": 49386000,
+        "p95_nearest_rank_ns": 50978400,
+        "samples_ns": [
+          49966800,
+          50681700,
+          50978400,
+          50803400,
+          49841700,
+          49386000,
+          50300600
+        ]
+      },
+      "producer": {
+        "max_ns": 25582700,
+        "median_ns": 25027000,
+        "min_ns": 24492700,
+        "p95_nearest_rank_ns": 25582700,
+        "samples_ns": [
+          25035100,
+          24978900,
+          25469600,
+          25582700,
+          24893000,
+          24492700,
+          25027000
+        ]
+      },
+      "selected_order": [
+        1,
+        2,
+        0
+      ],
+      "serializer": {
+        "max_ns": 312300,
+        "median_ns": 298100,
+        "min_ns": 287100,
+        "p95_nearest_rank_ns": 312300,
+        "samples_ns": [
+          300300,
+          312300,
+          298000,
+          287100,
+          298100,
+          290100,
+          300000
+        ]
+      }
+    },
+    "DIRECT": {
+      "all_independent_certificates_valid": true,
+      "cached_core_without_certificate": {
+        "max_ns": 7458400,
+        "median_ns": 7424400,
+        "min_ns": 7101500,
+        "p95_nearest_rank_ns": 7458400,
+        "samples_ns": [
+          7457500,
+          7424400,
+          7458400,
+          7426500,
+          7235900,
+          7101500,
+          7385000
+        ]
+      },
+      "certificate_bytes": 18728,
+      "checker": {
+        "max_ns": 8325800,
+        "median_ns": 8258500,
+        "min_ns": 7980800,
+        "p95_nearest_rank_ns": 8325800,
+        "samples_ns": [
+          8245000,
+          8278900,
+          8258500,
+          8325800,
+          8277100,
+          7980800,
+          8144100
+        ]
+      },
+      "end_to_end": {
+        "max_ns": 17291200,
+        "median_ns": 16981300,
+        "min_ns": 16251500,
+        "p95_nearest_rank_ns": 17291200,
+        "samples_ns": [
+          17291200,
+          17127200,
+          17090900,
+          16981300,
+          16251500,
+          16642100,
+          16804300
+        ]
+      },
+      "producer": {
+        "max_ns": 8532400,
+        "median_ns": 8195700,
+        "min_ns": 7773500,
+        "p95_nearest_rank_ns": 8532400,
+        "samples_ns": [
+          8532400,
+          8195700,
+          8163600,
+          8201100,
+          8441900,
+          7773500,
+          8048900
+        ]
+      },
+      "selected_order": [
+        0,
+        1,
+        2
+      ],
+      "serializer": {
+        "max_ns": 468800,
+        "median_ns": 449800,
+        "min_ns": 446100,
+        "p95_nearest_rank_ns": 468800,
+        "samples_ns": [
+          455400,
+          467200,
+          448000,
+          468800,
+          449800,
+          449000,
+          446100
+        ]
+      }
+    },
+    "EXHAUSTIVE": {
+      "all_independent_certificates_valid": true,
+      "cached_core_without_certificate": {
+        "max_ns": 4211600,
+        "median_ns": 4129700,
+        "min_ns": 4090400,
+        "p95_nearest_rank_ns": 4211600,
+        "samples_ns": [
+          4090400,
+          4202800,
+          4124100,
+          4129700,
+          4140200,
+          4211600,
+          4113000
+        ]
+      },
+      "certificate_bytes": 11040,
+      "checker": {
+        "max_ns": 35459200,
+        "median_ns": 34803400,
+        "min_ns": 34460500,
+        "p95_nearest_rank_ns": 35459200,
+        "samples_ns": [
+          34460500,
+          34633500,
+          34803400,
+          34541500,
+          35033600,
+          35459200,
+          34886800
+        ]
+      },
+      "end_to_end": {
+        "max_ns": 85181500,
+        "median_ns": 70515400,
+        "min_ns": 67812300,
+        "p95_nearest_rank_ns": 85181500,
+        "samples_ns": [
+          69744000,
+          70515400,
+          70567400,
+          70492500,
+          85181500,
+          71031300,
+          67812300
+        ]
+      },
+      "producer": {
+        "max_ns": 36157800,
+        "median_ns": 35449300,
+        "min_ns": 35363900,
+        "p95_nearest_rank_ns": 36157800,
+        "samples_ns": [
+          35411000,
+          35363900,
+          35439400,
+          35449300,
+          35476700,
+          36157800,
+          35465200
+        ]
+      },
+      "selected_order": [
+        1,
+        2,
+        0
+      ],
+      "serializer": {
+        "max_ns": 315500,
+        "median_ns": 305000,
+        "min_ns": 299500,
+        "p95_nearest_rank_ns": 315500,
+        "samples_ns": [
+          315500,
+          303900,
+          299500,
+          302700,
+          307700,
+          305000,
+          310200
+        ]
+      }
+    }
+  }
+}

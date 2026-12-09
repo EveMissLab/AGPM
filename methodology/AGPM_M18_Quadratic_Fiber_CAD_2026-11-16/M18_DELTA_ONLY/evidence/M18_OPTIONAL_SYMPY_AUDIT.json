@@ -1,0 +1,200 @@
+{
+  "not_a_formal_proof": true,
+  "rows": [
+    {
+      "m18_real_roots": 2,
+      "source_id": "CIRCLE_EQUAL",
+      "sympy_real_roots": 2
+    },
+    {
+      "m18_real_roots": 2,
+      "source_id": "CIRCLE_FORALL",
+      "sympy_real_roots": 2
+    },
+    {
+      "m18_real_roots": 2,
+      "source_id": "DISK_EXISTS",
+      "sympy_real_roots": 2
+    },
+    {
+      "m18_real_roots": 1,
+      "source_id": "SUM_SQUARES_FORALL",
+      "sympy_real_roots": 1
+    },
+    {
+      "m18_real_roots": 1,
+      "source_id": "SUM_SQUARES_NEGATIVE",
+      "sympy_real_roots": 1
+    },
+    {
+      "m18_real_roots": 2,
+      "source_id": "ELLIPSE_EQUAL",
+      "sympy_real_roots": 2
+    },
+    {
+      "m18_real_roots": 1,
+      "source_id": "PARABOLA_Y2_X",
+      "sympy_real_roots": 1
+    },
+    {
+      "m18_real_roots": 0,
+      "source_id": "NONREAL_QUADRATIC",
+      "sympy_real_roots": 0
+    },
+    {
+      "m18_real_roots": 0,
+      "source_id": "PURE_Y_IRRATIONAL",
+      "sympy_real_roots": 0
+    },
+    {
+      "m18_real_roots": 0,
+      "source_id": "PURE_Y_IRRATIONAL_FORALL",
+      "sympy_real_roots": 0
+    },
+    {
+      "m18_real_roots": 3,
+      "source_id": "CIRCLE_X_BOUND_CLOSED",
+      "sympy_real_roots": 3
+    },
+    {
+      "m18_real_roots": 3,
+      "source_id": "CIRCLE_X_BOUND_OPEN",
+      "sympy_real_roots": 3
+    },
+    {
+      "m18_real_roots": 3,
+      "source_id": "CIRCLE_Y_BOUND_CLOSED",
+      "sympy_real_roots": 3
+    },
+    {
+      "m18_real_roots": 3,
+      "source_id": "CIRCLE_Y_BOUND_OPEN",
+      "sympy_real_roots": 3
+    },
+    {
+      "m18_real_roots": 4,
+      "source_id": "CIRCLE_X_OUTSIDE",
+      "sympy_real_roots": 4
+    },
+    {
+      "m18_real_roots": 2,
+      "source_id": "DEGREE_DROP_TO_LINEAR",
+      "sympy_real_roots": 2
+    },
+    {
+      "m18_real_roots": 1,
+      "source_id": "DEGREE_DROP_TO_ZERO",
+      "sympy_real_roots": 1
+    },
+    {
+      "m18_real_roots": 2,
+      "source_id": "NULLIFIED_AT_IRRATIONAL_X",
+      "sympy_real_roots": 2
+    },
+    {
+      "m18_real_roots": 1,
+      "source_id": "Y2_X_TWO_SIDES",
+      "sympy_real_roots": 1
+    },
+    {
+      "m18_real_roots": 2,
+      "source_id": "Y2_X_Y_STRICT",
+      "sympy_real_roots": 2
+    },
+    {
+      "m18_real_roots": 3,
+      "source_id": "Y2_X_NONNEG_Y",
+      "sympy_real_roots": 3
+    },
+    {
+      "m18_real_roots": 1,
+      "source_id": "Y2_X_FORALL_NONNEG",
+      "sympy_real_roots": 1
+    },
+    {
+      "m18_real_roots": 1,
+      "source_id": "DUPLICATE_SIGNED_CURVES",
+      "sympy_real_roots": 1
+    },
+    {
+      "m18_real_roots": 2,
+      "source_id": "PARABOLAS_DISJOINT",
+      "sympy_real_roots": 2
+    },
+    {
+      "m18_real_roots": 3,
+      "source_id": "TANGENT_QUADRATICS",
+      "sympy_real_roots": 3
+    },
+    {
+      "m18_real_roots": 2,
+      "source_id": "CIRCLE_AND_Y_ZERO",
+      "sympy_real_roots": 2
+    },
+    {
+      "m18_real_roots": 5,
+      "source_id": "CIRCLE_AND_DIAGONAL",
+      "sympy_real_roots": 5
+    },
+    {
+      "m18_real_roots": 5,
+      "source_id": "CIRCLE_PARABOLA_INTERSECTION",
+      "sympy_real_roots": 5
+    },
+    {
+      "m18_real_roots": 4,
+      "source_id": "CIRCLE_PARABOLA_DISJOINT",
+      "sympy_real_roots": 4
+    },
+    {
+      "m18_real_roots": 3,
+      "source_id": "X_ONLY_BOUNDARY_AT_IRR",
+      "sympy_real_roots": 3
+    },
+    {
+      "m18_real_roots": 3,
+      "source_id": "X_ONLY_FALSE_FORALL",
+      "sympy_real_roots": 3
+    },
+    {
+      "m18_real_roots": 2,
+      "source_id": "IRRATIONAL_X_ZERO_ATOM",
+      "sympy_real_roots": 2
+    },
+    {
+      "m18_real_roots": 4,
+      "source_id": "INNER_RING",
+      "sympy_real_roots": 4
+    },
+    {
+      "m18_real_roots": 4,
+      "source_id": "POSITIVE_CAP",
+      "sympy_real_roots": 4
+    },
+    {
+      "m18_real_roots": 1,
+      "source_id": "NONZERO_PARABOLA",
+      "sympy_real_roots": 1
+    },
+    {
+      "m18_real_roots": 5,
+      "source_id": "PARTITION_WITH_OR",
+      "sympy_real_roots": 5
+    },
+    {
+      "m18_real_roots": 2,
+      "source_id": "PARTITION_WITH_NOT",
+      "sympy_real_roots": 2
+    },
+    {
+      "m18_real_roots": 3,
+      "source_id": "SQUARE_NONNEG_ON_STRIP",
+      "sympy_real_roots": 3
+    }
+  ],
+  "schema": "agpm-m18-optional-sympy-audit-v1",
+  "sources": 38,
+  "status": "ALL_ROOT_COUNTS_MATCH",
+  "sympy_version": "1.14.0",
+  "total_real_roots": 88
+}

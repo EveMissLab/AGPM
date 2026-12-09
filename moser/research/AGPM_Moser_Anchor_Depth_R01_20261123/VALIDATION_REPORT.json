@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-23",
+  "exact_fraction_computation": "PASS",
+  "finite_regression_test_count": 31,
+  "finite_regression_test_status": "PASS",
+  "historical_sources_included": 7,
+  "math_delimiters": "$...$ and $$...$$ only",
+  "parent_status": "KT-R00 historical source preserved but no all-parent revalidation asserted",
+  "project": "EML-AGPM-MOSER-ADS-R01",
+  "proof_status": {
+    "Lean_kernel_verified": false,
+    "Moser_optimum_solved": "NOT_ESTABLISHED",
+    "R01_1_pivot_disk": "self-contained-analytic-proof",
+    "R01_2_frustum": "self-contained-analytic-proof",
+    "R01_3_multiplicity": "self-contained-analytic-proof",
+    "R01_4_closed_feasible_height": "self-contained-compactness-proof",
+    "R01_5_finite_intersection_bridge": "conditional-theorem-proved",
+    "R01_6_minimum_section": "conditional-theorem-proved",
+    "R01_7_zero_area_curve": "self-contained-analytic-proof",
+    "noncircular_universal_section_exists": "NOT_ESTABLISHED"
+  },
+  "source_paper_sha256": "404ca9f0bf68ad539b8afc6e0801237865c4455206a5324bc7885892d67c3603",
+  "source_validation": "PASS"
+}

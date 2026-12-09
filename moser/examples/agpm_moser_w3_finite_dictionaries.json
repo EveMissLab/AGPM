@@ -1,0 +1,35 @@
+{
+  "schema": "agpm-moser-w3-examples-v1",
+  "cases": [
+    {
+      "id": "coarse_complete_square",
+      "container_polygon": [["-3/2","-3/2"],["3/2","-3/2"],["3/2","3/2"],["-3/2","3/2"]],
+      "mesh_intervals": 2,
+      "grid_step": "1/4",
+      "path_budget": 2000,
+      "curve_class": "NORMALIZED_ARCLENGTH_ONE_LIPSCHITZ",
+      "placement": "IDENTITY_IN_SE2_TRANSLATION_OF_START_TO_ORIGIN",
+      "tube_metric": "EUCLIDEAN_SUP_BOUNDED_BY_LINF_HALFSPACE_MARGIN"
+    },
+    {
+      "id": "limited_budget_square",
+      "container_polygon": [["-3/2","-3/2"],["3/2","-3/2"],["3/2","3/2"],["-3/2","3/2"]],
+      "mesh_intervals": 2,
+      "grid_step": "1/4",
+      "path_budget": 40,
+      "curve_class": "NORMALIZED_ARCLENGTH_ONE_LIPSCHITZ",
+      "placement": "IDENTITY_IN_SE2_TRANSLATION_OF_START_TO_ORIGIN",
+      "tube_metric": "EUCLIDEAN_SUP_BOUNDED_BY_LINF_HALFSPACE_MARGIN"
+    },
+    {
+      "id": "narrow_identity_failure",
+      "container_polygon": [["-1/2","-1/2"],["1/2","-1/2"],["1/2","1/2"],["-1/2","1/2"]],
+      "mesh_intervals": 2,
+      "grid_step": "1/4",
+      "path_budget": 2000,
+      "curve_class": "NORMALIZED_ARCLENGTH_ONE_LIPSCHITZ",
+      "placement": "IDENTITY_IN_SE2_TRANSLATION_OF_START_TO_ORIGIN",
+      "tube_metric": "EUCLIDEAN_SUP_BOUNDED_BY_LINF_HALFSPACE_MARGIN"
+    }
+  ]
+}

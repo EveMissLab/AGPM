@@ -1,0 +1,25 @@
+{
+  "schema": "agpm-moser-w10-source-cases-v1",
+  "cases": [
+    {
+      "id": "complete_32_subcell_uniform_erosion",
+      "parent_w9_replay_sha256": "2d85398cb90ecde912188fa1c7eaa079c1d74fd42a7f8a1601974f52e9db488f",
+      "angle_subdivision_factor": 8,
+      "uniform_support_erosion_denominator": 65536,
+      "uniform_support_erosion_steps": 57,
+      "max_paths": 1089,
+      "probe_next_grid_step": true,
+      "search_policy": "EXACT_EIGHT_WAY_CAYLEY_REFINEMENT_FIRST_FEASIBLE_RATIONAL_TRANSLATION"
+    },
+    {
+      "id": "budget_40_refined_angular_prefix",
+      "parent_w9_replay_sha256": "2d85398cb90ecde912188fa1c7eaa079c1d74fd42a7f8a1601974f52e9db488f",
+      "angle_subdivision_factor": 8,
+      "uniform_support_erosion_denominator": 65536,
+      "uniform_support_erosion_steps": 57,
+      "max_paths": 40,
+      "probe_next_grid_step": false,
+      "search_policy": "EXACT_EIGHT_WAY_CAYLEY_REFINEMENT_FIRST_FEASIBLE_RATIONAL_TRANSLATION"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "m22_native_checker_reexecution": "REQUIRES_USER_WORKTREE",
+  "original_m22_manifest_file_count": 95,
+  "parent_branch": "feat/agpm-m22-algebraic-factor-normalization",
+  "parent_commit": "a7f959297973b8638e5ee7103ab8c5cf80b42b4d",
+  "parent_files": [
+    {
+      "bytes": 5562,
+      "path": "M22_DELTA_ONLY/docs/M22_EXECUTABLE_CONTRACT.md",
+      "sha256": "71fa2d2892965a108ad3643150c75765b90ebb6905a00face052ff393b533ec6"
+    },
+    {
+      "bytes": 377636,
+      "path": "M22_DELTA_ONLY/evidence/M22_REFERENCE_RECEIPTS.json",
+      "sha256": "732955e61263b75e1aaf7a17cc97b2e41c88afab2dfbd2b82afd68ad5ff2e0fb"
+    },
+    {
+      "bytes": 1457,
+      "path": "M22_DELTA_ONLY/scripts/check_independent.py",
+      "sha256": "1af8b75e145f06484a7112bd7c4a88fad4400c20f93a4a1cea75ba8c14472b28"
+    },
+    {
+      "bytes": 5124,
+      "path": "M22_DELTA_ONLY/scripts/run_local_validation.ps1",
+      "sha256": "3ce204fd249dab8c3e0becd589023d200bd7973b76d0e00ac34a47d7946b4e58"
+    },
+    {
+      "bytes": 0,
+      "path": "M22_DELTA_ONLY/src/agpm_m22/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 3861,
+      "path": "M22_DELTA_ONLY/src/agpm_m22/factors.py",
+      "sha256": "0366d62a8def0ac0b7407fa39b4c8c067a5d9ea01b6e0fe8b787c7456ccb505b"
+    },
+    {
+      "bytes": 9266,
+      "path": "M22_DELTA_ONLY/src/agpm_m22/field.py",
+      "sha256": "04e9325afdf165f351a15adf7bed9b5bb85236b71c7e85c59d882d96c2fc8018"
+    },
+    {
+      "bytes": 10800,
+      "path": "M22_DELTA_ONLY/src/agpm_m22/independent_checker.py",
+      "sha256": "6fa0096c91212e8761495bd9971af02db3514741ae6f1e46719d0288f5e28704"
+    },
+    {
+      "bytes": 8635,
+      "path": "M22_DELTA_ONLY/src/agpm_m22/producer.py",
+      "sha256": "dad0ff321d935298a1e4320fd583031d9c88762ac9c97a66f44d3c89af51cea9"
+    },
+    {
+      "bytes": 8146,
+      "path": "M22_DELTA_ONLY/tests/test_m22.py",
+      "sha256": "e60912e1738fe18175e28d0df78a85476238177341594ecdcb0d54a311586e9e"
+    },
+    {
+      "bytes": 2419,
+      "path": "verify_release.py",
+      "sha256": "ddf78a525757e26fd4d211dfbd42f088236be6adfa00398014b7990ab561a727"
+    }
+  ],
+  "parent_manifest_schema": "agpm-m22-validated-additive-release-v1",
+  "parent_package": "AGPM_M22_Algebraic_Factor_Normalized_CAD_2026-11-16",
+  "repo": "kakon77777-commits/AGPM",
+  "schema": "agpm-m23-parent-sha256-pin-v1"
+}

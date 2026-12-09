@@ -1,0 +1,42 @@
+{
+  "case_id": "M25_LE_ZERO",
+  "expected_status": "CERTIFIED",
+  "hypothesis_value": null,
+  "m13_mode": "GLOBAL_WITNESS",
+  "m13_proof": {
+    "source_point": [
+      "0"
+    ]
+  },
+  "m24_mode": "SOURCE_WITNESS",
+  "m24_witness": [
+    "0",
+    "0",
+    "1/2"
+  ],
+  "source": {
+    "atoms": [
+      {
+        "coeffs": [
+          "0",
+          "1"
+        ],
+        "relation": "<="
+      }
+    ],
+    "domain": {
+      "lower": "0",
+      "lower_closed": true,
+      "upper": "1",
+      "upper_closed": true
+    },
+    "formula": {
+      "atom": 0
+    },
+    "quantifier": "EXISTS",
+    "schema": "agpm-m15-univariate-source-v1",
+    "source_id": "M25_LE_ZERO",
+    "variable": "x"
+  },
+  "style": "CLOSED"
+}

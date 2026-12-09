@@ -1,0 +1,186 @@
+{
+  "schema": "agpm-moser-w4-examples-v1",
+  "cases": [
+    {
+      "id": "complete_pathwise_se2_rectangle",
+      "container_polygon": [
+        [
+          "-9/8",
+          "-7/8"
+        ],
+        [
+          "9/8",
+          "-7/8"
+        ],
+        [
+          "9/8",
+          "7/8"
+        ],
+        [
+          "-9/8",
+          "7/8"
+        ]
+      ],
+      "mesh_intervals": 2,
+      "grid_step": "1/4",
+      "path_budget": 2000,
+      "curve_class": "NORMALIZED_ARCLENGTH_ONE_LIPSCHITZ",
+      "tube_metric": "EUCLIDEAN_SUP_BOUNDED_BY_LINF_HALFSPACE_MARGIN",
+      "orientation_policy": "SE2_ONLY",
+      "rotations": [
+        {
+          "cos": "1",
+          "sin": "0",
+          "handedness": 1
+        },
+        {
+          "cos": "0",
+          "sin": "1",
+          "handedness": 1
+        },
+        {
+          "cos": "7/25",
+          "sin": "-24/25",
+          "handedness": 1
+        },
+        {
+          "cos": "7/25",
+          "sin": "24/25",
+          "handedness": 1
+        }
+      ]
+    },
+    {
+      "id": "partial_40_pathwise_se2",
+      "container_polygon": [
+        [
+          "-9/8",
+          "-7/8"
+        ],
+        [
+          "9/8",
+          "-7/8"
+        ],
+        [
+          "9/8",
+          "7/8"
+        ],
+        [
+          "-9/8",
+          "7/8"
+        ]
+      ],
+      "mesh_intervals": 2,
+      "grid_step": "1/4",
+      "path_budget": 40,
+      "curve_class": "NORMALIZED_ARCLENGTH_ONE_LIPSCHITZ",
+      "tube_metric": "EUCLIDEAN_SUP_BOUNDED_BY_LINF_HALFSPACE_MARGIN",
+      "orientation_policy": "SE2_ONLY",
+      "rotations": [
+        {
+          "cos": "1",
+          "sin": "0",
+          "handedness": 1
+        },
+        {
+          "cos": "0",
+          "sin": "1",
+          "handedness": 1
+        },
+        {
+          "cos": "7/25",
+          "sin": "-24/25",
+          "handedness": 1
+        },
+        {
+          "cos": "7/25",
+          "sin": "24/25",
+          "handedness": 1
+        }
+      ]
+    },
+    {
+      "id": "thin_catalog_insufficient",
+      "container_polygon": [
+        [
+          "-3/4",
+          "-3/4"
+        ],
+        [
+          "3/4",
+          "-3/4"
+        ],
+        [
+          "3/4",
+          "3/4"
+        ],
+        [
+          "-3/4",
+          "3/4"
+        ]
+      ],
+      "mesh_intervals": 2,
+      "grid_step": "1/4",
+      "path_budget": 2000,
+      "curve_class": "NORMALIZED_ARCLENGTH_ONE_LIPSCHITZ",
+      "tube_metric": "EUCLIDEAN_SUP_BOUNDED_BY_LINF_HALFSPACE_MARGIN",
+      "orientation_policy": "SE2_ONLY",
+      "rotations": [
+        {
+          "cos": "1",
+          "sin": "0",
+          "handedness": 1
+        },
+        {
+          "cos": "0",
+          "sin": "1",
+          "handedness": 1
+        },
+        {
+          "cos": "7/25",
+          "sin": "-24/25",
+          "handedness": 1
+        },
+        {
+          "cos": "7/25",
+          "sin": "24/25",
+          "handedness": 1
+        }
+      ]
+    },
+    {
+      "id": "complete_reflection_only_e2",
+      "container_polygon": [
+        [
+          "-1",
+          "-1"
+        ],
+        [
+          "1",
+          "-1"
+        ],
+        [
+          "1",
+          "1"
+        ],
+        [
+          "-1",
+          "1"
+        ]
+      ],
+      "mesh_intervals": 2,
+      "grid_step": "1/4",
+      "path_budget": 2000,
+      "curve_class": "NORMALIZED_ARCLENGTH_ONE_LIPSCHITZ",
+      "tube_metric": "EUCLIDEAN_SUP_BOUNDED_BY_LINF_HALFSPACE_MARGIN",
+      "orientation_policy": "E2_ALLOWED",
+      "rotations": [
+        {
+          "cos": "1",
+          "sin": "0",
+          "handedness": -1
+        }
+      ]
+    }
+  ]
+}

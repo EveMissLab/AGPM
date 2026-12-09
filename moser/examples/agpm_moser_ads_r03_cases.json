@@ -1,0 +1,26 @@
+{
+  "schema": "agpm-moser-ads-r03-cases-v1",
+  "cases": [
+    {
+      "case_id": "r_univ_narrow_delta_1_16",
+      "family_preset": "r_univ_5_12_13_narrow",
+      "delta": "1/16",
+      "rho": "1/8",
+      "samples_per_segment": 4
+    },
+    {
+      "case_id": "r_univ_narrow_delta_1_32",
+      "family_preset": "r_univ_5_12_13_narrow",
+      "delta": "1/32",
+      "rho": "1/8",
+      "samples_per_segment": 6
+    },
+    {
+      "case_id": "r_univ_sleek_delta_1_16",
+      "family_preset": "r_univ_5_12_13_sleek",
+      "delta": "1/16",
+      "rho": "1/8",
+      "samples_per_segment": 4
+    }
+  ]
+}

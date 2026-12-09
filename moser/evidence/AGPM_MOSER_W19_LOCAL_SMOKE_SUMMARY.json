@@ -1,0 +1,21 @@
+{
+  "angle_cells_used_full": 4,
+  "budget_paths": 40,
+  "date": "2026-11-18",
+  "excluded_source_paths": 412,
+  "facet_cell_grid_proofs": 32,
+  "full_profile_paths": 677,
+  "host": "assistant container Linux Python 3.13.5",
+  "new_area_certified": false,
+  "new_moser_optimum_proved": false,
+  "no_cpu_runtime_speedup_claim": true,
+  "original_w15_windows_parent_gate_run_here": false,
+  "parent_w18_replay_sha256": "17b860511a18ae45370631fa04d7f45adb00b7cb43056ea28f6aa0883f65c62d",
+  "path_facet_lookups_full": 5416,
+  "positive_what_if_actions_full": 23,
+  "quadratic_sign_obligations": 128,
+  "schema": "agpm-moser-w19-linux-smoke-v1",
+  "source_dictionary": 1089,
+  "w19_conditional_producer_free_replay": "PASS",
+  "w19_windows_full_history_run_here": false
+}

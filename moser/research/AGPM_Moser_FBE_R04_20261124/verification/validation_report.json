@@ -1,0 +1,46 @@
+{
+  "canonical_paper_sha256": "3b9275e1cabfc58598dd67b5a4f8dda697a66622273a6cae4e5eb31e8512621a",
+  "date": "2026-11-24",
+  "exact_finite_placement_sha256": "70d29a2c5f137c3734f0a4e35fc280097e2bc7e3d4b8b38613f88422c43b77f8",
+  "exact_rational_certificate_sha256": "b06f1ecfd6f4f00cf6de6809a6b7d3393534842af0feb217397d7f3b4457a4e7",
+  "important_boundaries": {
+    "global_optimum_proved": false,
+    "shape_uniqueness_proved": false,
+    "universal_cover_proved": false
+  },
+  "independent_verifier": {
+    "all_o2_farkas_leaves": 39,
+    "guards": {
+      "global_optimum": false,
+      "global_universality": false,
+      "shape_uniqueness": false
+    },
+    "max_dyadic_depth": 7,
+    "new_area_below_wetzel_sector_pi_12": "via Archimedes 223/71 < pi",
+    "new_area_exact": "3337784934343214232034725512865640723422676340924437377946478078136901/12959339689442681123590492900374033675401533641887119659888013650000000",
+    "new_chiral_curves": 2,
+    "new_hull_vertices": 11,
+    "old_area": "683777701234285800934293925240678499273711/2664284851193263661576861493297783890000000",
+    "parent_curves": 19,
+    "parent_zip_sha256": "4e62c487732074177de4c3b7c06e355e4dc4a8c71ff933487abd61c19f51f9bb",
+    "robust_linf_eps_exact": "2254930652852491574955376757957583343388891934617/12374076618149505532376893672195021759409213354240000",
+    "robust_linf_eps_exceeds": "1/6000",
+    "total_curves": 21,
+    "verdict": "PASS"
+  },
+  "parent_zip_sha256": "4e62c487732074177de4c3b7c06e355e4dc4a8c71ff933487abd61c19f51f9bb",
+  "schema": "EML-AGPM-MOSER-FBE-R04-VALIDATION-v1",
+  "status": "PASS",
+  "tests": {
+    "parent_r03": {
+      "pass": 3,
+      "source": "verification/parent_r03_tests.txt",
+      "total": 3
+    },
+    "r04_independent": {
+      "pass": 19,
+      "source": "verification/r04_tests.txt",
+      "total": 19
+    }
+  }
+}

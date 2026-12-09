@@ -1,0 +1,70 @@
+{
+  "files": [
+    {
+      "bytes": 3138,
+      "path": "M19_DELTA_ONLY/docs/M19_EXECUTABLE_CONTRACT.md",
+      "sha256": "ae102e7c9e8c57e6b902a16d664cd90abd32411e2929f6df2ba31ab745becaf2"
+    },
+    {
+      "bytes": 15974,
+      "path": "M19_DELTA_ONLY/evidence/M19_CASE_INDEX.json",
+      "sha256": "bfe218080ef0c18a5bb42e093bd37ef35e16b26fffdbeb86b9de0bebe1f0a38c"
+    },
+    {
+      "bytes": 336413,
+      "path": "M19_DELTA_ONLY/evidence/M19_REFERENCE_RECEIPTS.json",
+      "sha256": "273a7ec2924aa9d232572bb46cac55fe10faee2d3177f9508c5c1bb2092af175"
+    },
+    {
+      "bytes": 2668,
+      "path": "M19_DELTA_ONLY/scripts/build_reference.py",
+      "sha256": "79b9ec1fe47aaa1bd95d06cc48fc3a958060553ad5b1ce3714ce4a2e501aeeee"
+    },
+    {
+      "bytes": 2558,
+      "path": "M19_DELTA_ONLY/scripts/check_independent.py",
+      "sha256": "e4bd39bcd1dbfaf23c3fc435014629338e40d25c8898559d6814eaf0a701f19d"
+    },
+    {
+      "bytes": 5824,
+      "path": "M19_DELTA_ONLY/scripts/run_local_validation.ps1",
+      "sha256": "4563abb6a2e0a1b3c3b247b54f39dc060abd854f0b3e0f11caa66d537d2cb22a"
+    },
+    {
+      "bytes": 13074,
+      "path": "M19_DELTA_ONLY/src/agpm_m18/_m16_checker_ref.py",
+      "sha256": "d30b6812edbb11781a843c26c26a0f6c27edf09e4e75f685dcf062d6d589e435"
+    },
+    {
+      "bytes": 4529,
+      "path": "M19_DELTA_ONLY/src/agpm_m18/algebra.py",
+      "sha256": "6f4ae573a28649059d46e4aebc7ee46f960e192dcd7332d8014e4cc313519489"
+    },
+    {
+      "bytes": 15273,
+      "path": "M19_DELTA_ONLY/src/agpm_m18/engine.py",
+      "sha256": "6fbf8ea8114b3cecdf22a97a2c22f2b4d403bca9026e35bc1dd8306338bf03f2"
+    },
+    {
+      "bytes": 10763,
+      "path": "M19_DELTA_ONLY/src/agpm_m18/independent_checker.py",
+      "sha256": "e7c7e370dc75aad57562941110d6fd00af61fb827c1a06c59e7f91fecb0c9ed9"
+    },
+    {
+      "bytes": 8027,
+      "path": "M19_DELTA_ONLY/src/agpm_m19/independent_checker.py",
+      "sha256": "33b411366ea8e042df8021bd06e87b5ec72001cb95d9ad0d4f1849fd6b664ba9"
+    },
+    {
+      "bytes": 6502,
+      "path": "M19_DELTA_ONLY/src/agpm_m19/producer.py",
+      "sha256": "9476ac85faa78450cdfdf720974e3c023f1a2f34c1c5fe9fb4a21fe19028b685"
+    }
+  ],
+  "local_windows_acceptance": "USER_REPORTED_2026_11_16_NOT_REEXECUTED_BY_M20",
+  "parent_commit": "e38901a5b547b27e3724bf1da5de27d0a27f4ad1",
+  "parent_subdir": "AGPM_M19_Degenerate_CAD_2026-11-16",
+  "preserve_historical_files": true,
+  "repository": "kakon77777-commits/AGPM",
+  "schema": "agpm-m20-m19-original-source-pin-v1"
+}

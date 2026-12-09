@@ -1,0 +1,1446 @@
+{
+  "cases": {
+    "affine_empty": {
+      "certificate": {
+        "m1_certificate": {
+          "box": [
+            [
+              "4",
+              "5"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "claim": "EMPTY_PROVED",
+          "formula": {
+            "left": {
+              "bias": "-1",
+              "coeffs": [
+                "1",
+                "0"
+              ],
+              "relation": "le",
+              "tag": "affine"
+            },
+            "right": {
+              "center": [
+                "0",
+                "0"
+              ],
+              "shell": 1,
+              "tag": "outer_pi"
+            },
+            "tag": "and"
+          },
+          "pi_terms": 12,
+          "proof": {
+            "child": {
+              "rule": "ATOM"
+            },
+            "rule": "AND_EMPTY_LEFT"
+          },
+          "schema": "agpm-m1-cert-v1",
+          "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+          "witness": null
+        },
+        "rule": "RADIAL_HOMEOMORPHISM_H_MAPS_OUTER_PI_SHELL_TO_INNER_PI_SHELL",
+        "schema": "agpm-m2-symbolic-h-bridge-v1",
+        "scope": "R2_IDENTITY_SOURCE_EXACT_GRID_SYMBOLIC_H_OPEN_DISC",
+        "source": {
+          "base_formula": {
+            "bias": "-1",
+            "coeffs": [
+              "1",
+              "0"
+            ],
+            "relation": "le",
+            "tag": "affine"
+          },
+          "center": [
+            "0",
+            "0"
+          ],
+          "grid": {
+            "base": [
+              "0",
+              "0"
+            ],
+            "key": [
+              4,
+              0
+            ],
+            "level": 0,
+            "step": [
+              "1",
+              "1"
+            ]
+          },
+          "shell": 1,
+          "target_radius": "10"
+        },
+        "transport": {
+          "boundary_added_as_witness": false,
+          "claim": "EMPTY_PROVED",
+          "meaning": "H(Q) intersect H(S) intersect B_n is empty",
+          "target_cell": "H(Q)",
+          "target_condition": "H(S)",
+          "target_micro_index": "NOT_CERTIFIED",
+          "target_point": null,
+          "target_shell": 1,
+          "target_space": "OPEN_DISC_ONLY"
+        }
+      },
+      "checker_verdict": "ACCEPTED_SYMBOLIC_EMPTY_PROVED"
+    },
+    "affine_full": {
+      "certificate": {
+        "m1_certificate": {
+          "box": [
+            [
+              "4",
+              "5"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "claim": "FULL_PROVED",
+          "formula": {
+            "left": {
+              "bias": "-6",
+              "coeffs": [
+                "1",
+                "0"
+              ],
+              "relation": "lt",
+              "tag": "affine"
+            },
+            "right": {
+              "center": [
+                "0",
+                "0"
+              ],
+              "shell": 1,
+              "tag": "outer_pi"
+            },
+            "tag": "and"
+          },
+          "pi_terms": 12,
+          "proof": {
+            "left": {
+              "rule": "ATOM"
+            },
+            "right": {
+              "rule": "ATOM"
+            },
+            "rule": "AND_FULL"
+          },
+          "schema": "agpm-m1-cert-v1",
+          "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+          "witness": null
+        },
+        "rule": "RADIAL_HOMEOMORPHISM_H_MAPS_OUTER_PI_SHELL_TO_INNER_PI_SHELL",
+        "schema": "agpm-m2-symbolic-h-bridge-v1",
+        "scope": "R2_IDENTITY_SOURCE_EXACT_GRID_SYMBOLIC_H_OPEN_DISC",
+        "source": {
+          "base_formula": {
+            "bias": "-6",
+            "coeffs": [
+              "1",
+              "0"
+            ],
+            "relation": "lt",
+            "tag": "affine"
+          },
+          "center": [
+            "0",
+            "0"
+          ],
+          "grid": {
+            "base": [
+              "0",
+              "0"
+            ],
+            "key": [
+              4,
+              0
+            ],
+            "level": 0,
+            "step": [
+              "1",
+              "1"
+            ]
+          },
+          "shell": 1,
+          "target_radius": "10"
+        },
+        "transport": {
+          "boundary_added_as_witness": false,
+          "claim": "FULL_PROVED",
+          "meaning": "H(Q) is contained in H(S) intersect B_n",
+          "target_cell": "H(Q)",
+          "target_condition": "H(S)",
+          "target_micro_index": "NOT_CERTIFIED",
+          "target_point": null,
+          "target_shell": 1,
+          "target_space": "OPEN_DISC_ONLY"
+        }
+      },
+      "checker_verdict": "ACCEPTED_SYMBOLIC_FULL_PROVED"
+    },
+    "candidate_unresolved_other_shell": {
+      "certificate": {
+        "m1_certificate": {
+          "box": [
+            [
+              "2",
+              "3"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "claim": "UNKNOWN",
+          "formula": {
+            "left": {
+              "axis": 0,
+              "lower": "2",
+              "tag": "band",
+              "upper": "4"
+            },
+            "right": {
+              "center": [
+                "0",
+                "0"
+              ],
+              "shell": 1,
+              "tag": "outer_pi"
+            },
+            "tag": "and"
+          },
+          "pi_terms": 12,
+          "proof": null,
+          "schema": "agpm-m1-cert-v1",
+          "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+          "witness": null
+        },
+        "rule": "RADIAL_HOMEOMORPHISM_H_MAPS_OUTER_PI_SHELL_TO_INNER_PI_SHELL",
+        "schema": "agpm-m2-symbolic-h-bridge-v1",
+        "scope": "R2_IDENTITY_SOURCE_EXACT_GRID_SYMBOLIC_H_OPEN_DISC",
+        "source": {
+          "base_formula": {
+            "axis": 0,
+            "lower": "2",
+            "tag": "band",
+            "upper": "4"
+          },
+          "center": [
+            "0",
+            "0"
+          ],
+          "grid": {
+            "base": [
+              "0",
+              "0"
+            ],
+            "key": [
+              2,
+              0
+            ],
+            "level": 0,
+            "step": [
+              "1",
+              "1"
+            ]
+          },
+          "shell": 1,
+          "target_radius": "10"
+        },
+        "transport": {
+          "boundary_added_as_witness": false,
+          "claim": "UNKNOWN",
+          "meaning": "No target proposition certified",
+          "target_cell": "H(Q)",
+          "target_condition": "H(S)",
+          "target_micro_index": "NOT_CERTIFIED",
+          "target_point": null,
+          "target_shell": 1,
+          "target_space": "OPEN_DISC_ONLY"
+        }
+      },
+      "checker_verdict": "UNRESOLVED_ONLY"
+    },
+    "center_shell_0": {
+      "certificate": {
+        "m1_certificate": {
+          "box": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "claim": "FULL_PROVED",
+          "formula": {
+            "left": {
+              "axis": 0,
+              "lower": "0",
+              "tag": "band",
+              "upper": "1"
+            },
+            "right": {
+              "center": [
+                "0",
+                "0"
+              ],
+              "shell": 0,
+              "tag": "outer_pi"
+            },
+            "tag": "and"
+          },
+          "pi_terms": 12,
+          "proof": {
+            "left": {
+              "rule": "ATOM"
+            },
+            "right": {
+              "rule": "ATOM"
+            },
+            "rule": "AND_FULL"
+          },
+          "schema": "agpm-m1-cert-v1",
+          "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+          "witness": null
+        },
+        "rule": "RADIAL_HOMEOMORPHISM_H_MAPS_OUTER_PI_SHELL_TO_INNER_PI_SHELL",
+        "schema": "agpm-m2-symbolic-h-bridge-v1",
+        "scope": "R2_IDENTITY_SOURCE_EXACT_GRID_SYMBOLIC_H_OPEN_DISC",
+        "source": {
+          "base_formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "1"
+          },
+          "center": [
+            "0",
+            "0"
+          ],
+          "grid": {
+            "base": [
+              "0",
+              "0"
+            ],
+            "key": [
+              0,
+              0
+            ],
+            "level": 0,
+            "step": [
+              "1",
+              "1"
+            ]
+          },
+          "shell": 0,
+          "target_radius": "10"
+        },
+        "transport": {
+          "boundary_added_as_witness": false,
+          "claim": "FULL_PROVED",
+          "meaning": "H(Q) is contained in H(S) intersect B_n",
+          "target_cell": "H(Q)",
+          "target_condition": "H(S)",
+          "target_micro_index": "NOT_CERTIFIED",
+          "target_point": null,
+          "target_shell": 0,
+          "target_space": "OPEN_DISC_ONLY"
+        }
+      },
+      "checker_verdict": "ACCEPTED_SYMBOLIC_FULL_PROVED"
+    },
+    "complement_full": {
+      "certificate": {
+        "m1_certificate": {
+          "box": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "claim": "FULL_PROVED",
+          "formula": {
+            "left": {
+              "left": {
+                "axis": 0,
+                "lower": "0",
+                "tag": "band",
+                "upper": "1"
+              },
+              "right": {
+                "child": {
+                  "axis": 0,
+                  "lower": "0",
+                  "tag": "band",
+                  "upper": "1"
+                },
+                "tag": "not"
+              },
+              "tag": "or"
+            },
+            "right": {
+              "center": [
+                "0",
+                "0"
+              ],
+              "shell": 0,
+              "tag": "outer_pi"
+            },
+            "tag": "and"
+          },
+          "pi_terms": 12,
+          "proof": {
+            "left": {
+              "rule": "TAUTOLOGY_COMPLEMENT"
+            },
+            "right": {
+              "rule": "ATOM"
+            },
+            "rule": "AND_FULL"
+          },
+          "schema": "agpm-m1-cert-v1",
+          "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+          "witness": null
+        },
+        "rule": "RADIAL_HOMEOMORPHISM_H_MAPS_OUTER_PI_SHELL_TO_INNER_PI_SHELL",
+        "schema": "agpm-m2-symbolic-h-bridge-v1",
+        "scope": "R2_IDENTITY_SOURCE_EXACT_GRID_SYMBOLIC_H_OPEN_DISC",
+        "source": {
+          "base_formula": {
+            "left": {
+              "axis": 0,
+              "lower": "0",
+              "tag": "band",
+              "upper": "1"
+            },
+            "right": {
+              "child": {
+                "axis": 0,
+                "lower": "0",
+                "tag": "band",
+                "upper": "1"
+              },
+              "tag": "not"
+            },
+            "tag": "or"
+          },
+          "center": [
+            "0",
+            "0"
+          ],
+          "grid": {
+            "base": [
+              "0",
+              "0"
+            ],
+            "key": [
+              0,
+              0
+            ],
+            "level": 0,
+            "step": [
+              "1",
+              "1"
+            ]
+          },
+          "shell": 0,
+          "target_radius": "10"
+        },
+        "transport": {
+          "boundary_added_as_witness": false,
+          "claim": "FULL_PROVED",
+          "meaning": "H(Q) is contained in H(S) intersect B_n",
+          "target_cell": "H(Q)",
+          "target_condition": "H(S)",
+          "target_micro_index": "NOT_CERTIFIED",
+          "target_point": null,
+          "target_shell": 0,
+          "target_space": "OPEN_DISC_ONLY"
+        }
+      },
+      "checker_verdict": "ACCEPTED_SYMBOLIC_FULL_PROVED"
+    },
+    "level1_full": {
+      "certificate": {
+        "m1_certificate": {
+          "box": [
+            [
+              "4",
+              "9/2"
+            ],
+            [
+              "0",
+              "1/2"
+            ]
+          ],
+          "claim": "FULL_PROVED",
+          "formula": {
+            "left": {
+              "axis": 0,
+              "lower": "4",
+              "tag": "band",
+              "upper": "5"
+            },
+            "right": {
+              "center": [
+                "0",
+                "0"
+              ],
+              "shell": 1,
+              "tag": "outer_pi"
+            },
+            "tag": "and"
+          },
+          "pi_terms": 12,
+          "proof": {
+            "left": {
+              "rule": "ATOM"
+            },
+            "right": {
+              "rule": "ATOM"
+            },
+            "rule": "AND_FULL"
+          },
+          "schema": "agpm-m1-cert-v1",
+          "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+          "witness": null
+        },
+        "rule": "RADIAL_HOMEOMORPHISM_H_MAPS_OUTER_PI_SHELL_TO_INNER_PI_SHELL",
+        "schema": "agpm-m2-symbolic-h-bridge-v1",
+        "scope": "R2_IDENTITY_SOURCE_EXACT_GRID_SYMBOLIC_H_OPEN_DISC",
+        "source": {
+          "base_formula": {
+            "axis": 0,
+            "lower": "4",
+            "tag": "band",
+            "upper": "5"
+          },
+          "center": [
+            "0",
+            "0"
+          ],
+          "grid": {
+            "base": [
+              "0",
+              "0"
+            ],
+            "key": [
+              8,
+              0
+            ],
+            "level": 1,
+            "step": [
+              "1",
+              "1"
+            ]
+          },
+          "shell": 1,
+          "target_radius": "10"
+        },
+        "transport": {
+          "boundary_added_as_witness": false,
+          "claim": "FULL_PROVED",
+          "meaning": "H(Q) is contained in H(S) intersect B_n",
+          "target_cell": "H(Q)",
+          "target_condition": "H(S)",
+          "target_micro_index": "NOT_CERTIFIED",
+          "target_point": null,
+          "target_shell": 1,
+          "target_space": "OPEN_DISC_ONLY"
+        }
+      },
+      "checker_verdict": "ACCEPTED_SYMBOLIC_FULL_PROVED"
+    },
+    "negative_index_shell0": {
+      "certificate": {
+        "m1_certificate": {
+          "box": [
+            [
+              "-1",
+              "0"
+            ],
+            [
+              "-1",
+              "0"
+            ]
+          ],
+          "claim": "FULL_PROVED",
+          "formula": {
+            "left": {
+              "axis": 0,
+              "lower": "-1",
+              "tag": "band",
+              "upper": "0"
+            },
+            "right": {
+              "center": [
+                "0",
+                "0"
+              ],
+              "shell": 0,
+              "tag": "outer_pi"
+            },
+            "tag": "and"
+          },
+          "pi_terms": 12,
+          "proof": {
+            "left": {
+              "rule": "ATOM"
+            },
+            "right": {
+              "rule": "ATOM"
+            },
+            "rule": "AND_FULL"
+          },
+          "schema": "agpm-m1-cert-v1",
+          "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+          "witness": null
+        },
+        "rule": "RADIAL_HOMEOMORPHISM_H_MAPS_OUTER_PI_SHELL_TO_INNER_PI_SHELL",
+        "schema": "agpm-m2-symbolic-h-bridge-v1",
+        "scope": "R2_IDENTITY_SOURCE_EXACT_GRID_SYMBOLIC_H_OPEN_DISC",
+        "source": {
+          "base_formula": {
+            "axis": 0,
+            "lower": "-1",
+            "tag": "band",
+            "upper": "0"
+          },
+          "center": [
+            "0",
+            "0"
+          ],
+          "grid": {
+            "base": [
+              "0",
+              "0"
+            ],
+            "key": [
+              -1,
+              -1
+            ],
+            "level": 0,
+            "step": [
+              "1",
+              "1"
+            ]
+          },
+          "shell": 0,
+          "target_radius": "10"
+        },
+        "transport": {
+          "boundary_added_as_witness": false,
+          "claim": "FULL_PROVED",
+          "meaning": "H(Q) is contained in H(S) intersect B_n",
+          "target_cell": "H(Q)",
+          "target_condition": "H(S)",
+          "target_micro_index": "NOT_CERTIFIED",
+          "target_point": null,
+          "target_shell": 0,
+          "target_space": "OPEN_DISC_ONLY"
+        }
+      },
+      "checker_verdict": "ACCEPTED_SYMBOLIC_FULL_PROVED"
+    },
+    "outer_empty": {
+      "certificate": {
+        "m1_certificate": {
+          "box": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "claim": "EMPTY_PROVED",
+          "formula": {
+            "left": {
+              "axis": 0,
+              "lower": "0",
+              "tag": "band",
+              "upper": "1"
+            },
+            "right": {
+              "center": [
+                "0",
+                "0"
+              ],
+              "shell": 1,
+              "tag": "outer_pi"
+            },
+            "tag": "and"
+          },
+          "pi_terms": 12,
+          "proof": {
+            "child": {
+              "rule": "ATOM"
+            },
+            "rule": "AND_EMPTY_RIGHT"
+          },
+          "schema": "agpm-m1-cert-v1",
+          "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+          "witness": null
+        },
+        "rule": "RADIAL_HOMEOMORPHISM_H_MAPS_OUTER_PI_SHELL_TO_INNER_PI_SHELL",
+        "schema": "agpm-m2-symbolic-h-bridge-v1",
+        "scope": "R2_IDENTITY_SOURCE_EXACT_GRID_SYMBOLIC_H_OPEN_DISC",
+        "source": {
+          "base_formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "1"
+          },
+          "center": [
+            "0",
+            "0"
+          ],
+          "grid": {
+            "base": [
+              "0",
+              "0"
+            ],
+            "key": [
+              0,
+              0
+            ],
+            "level": 0,
+            "step": [
+              "1",
+              "1"
+            ]
+          },
+          "shell": 1,
+          "target_radius": "10"
+        },
+        "transport": {
+          "boundary_added_as_witness": false,
+          "claim": "EMPTY_PROVED",
+          "meaning": "H(Q) intersect H(S) intersect B_n is empty",
+          "target_cell": "H(Q)",
+          "target_condition": "H(S)",
+          "target_micro_index": "NOT_CERTIFIED",
+          "target_point": null,
+          "target_shell": 1,
+          "target_space": "OPEN_DISC_ONLY"
+        }
+      },
+      "checker_verdict": "ACCEPTED_SYMBOLIC_EMPTY_PROVED"
+    },
+    "outer_full": {
+      "certificate": {
+        "m1_certificate": {
+          "box": [
+            [
+              "4",
+              "5"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "claim": "FULL_PROVED",
+          "formula": {
+            "left": {
+              "axis": 0,
+              "lower": "4",
+              "tag": "band",
+              "upper": "5"
+            },
+            "right": {
+              "center": [
+                "0",
+                "0"
+              ],
+              "shell": 1,
+              "tag": "outer_pi"
+            },
+            "tag": "and"
+          },
+          "pi_terms": 12,
+          "proof": {
+            "left": {
+              "rule": "ATOM"
+            },
+            "right": {
+              "rule": "ATOM"
+            },
+            "rule": "AND_FULL"
+          },
+          "schema": "agpm-m1-cert-v1",
+          "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+          "witness": null
+        },
+        "rule": "RADIAL_HOMEOMORPHISM_H_MAPS_OUTER_PI_SHELL_TO_INNER_PI_SHELL",
+        "schema": "agpm-m2-symbolic-h-bridge-v1",
+        "scope": "R2_IDENTITY_SOURCE_EXACT_GRID_SYMBOLIC_H_OPEN_DISC",
+        "source": {
+          "base_formula": {
+            "axis": 0,
+            "lower": "4",
+            "tag": "band",
+            "upper": "5"
+          },
+          "center": [
+            "0",
+            "0"
+          ],
+          "grid": {
+            "base": [
+              "0",
+              "0"
+            ],
+            "key": [
+              4,
+              0
+            ],
+            "level": 0,
+            "step": [
+              "1",
+              "1"
+            ]
+          },
+          "shell": 1,
+          "target_radius": "10"
+        },
+        "transport": {
+          "boundary_added_as_witness": false,
+          "claim": "FULL_PROVED",
+          "meaning": "H(Q) is contained in H(S) intersect B_n",
+          "target_cell": "H(Q)",
+          "target_condition": "H(S)",
+          "target_micro_index": "NOT_CERTIFIED",
+          "target_point": null,
+          "target_shell": 1,
+          "target_space": "OPEN_DISC_ONLY"
+        }
+      },
+      "checker_verdict": "ACCEPTED_SYMBOLIC_FULL_PROVED"
+    },
+    "radial_any_target_radius": {
+      "certificate": {
+        "m1_certificate": {
+          "box": [
+            [
+              "4",
+              "5"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "claim": "FULL_PROVED",
+          "formula": {
+            "left": {
+              "axis": 0,
+              "lower": "4",
+              "tag": "band",
+              "upper": "5"
+            },
+            "right": {
+              "center": [
+                "0",
+                "0"
+              ],
+              "shell": 1,
+              "tag": "outer_pi"
+            },
+            "tag": "and"
+          },
+          "pi_terms": 12,
+          "proof": {
+            "left": {
+              "rule": "ATOM"
+            },
+            "right": {
+              "rule": "ATOM"
+            },
+            "rule": "AND_FULL"
+          },
+          "schema": "agpm-m1-cert-v1",
+          "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+          "witness": null
+        },
+        "rule": "RADIAL_HOMEOMORPHISM_H_MAPS_OUTER_PI_SHELL_TO_INNER_PI_SHELL",
+        "schema": "agpm-m2-symbolic-h-bridge-v1",
+        "scope": "R2_IDENTITY_SOURCE_EXACT_GRID_SYMBOLIC_H_OPEN_DISC",
+        "source": {
+          "base_formula": {
+            "axis": 0,
+            "lower": "4",
+            "tag": "band",
+            "upper": "5"
+          },
+          "center": [
+            "0",
+            "0"
+          ],
+          "grid": {
+            "base": [
+              "0",
+              "0"
+            ],
+            "key": [
+              4,
+              0
+            ],
+            "level": 0,
+            "step": [
+              "1",
+              "1"
+            ]
+          },
+          "shell": 1,
+          "target_radius": "1/100"
+        },
+        "transport": {
+          "boundary_added_as_witness": false,
+          "claim": "FULL_PROVED",
+          "meaning": "H(Q) is contained in H(S) intersect B_n",
+          "target_cell": "H(Q)",
+          "target_condition": "H(S)",
+          "target_micro_index": "NOT_CERTIFIED",
+          "target_point": null,
+          "target_shell": 1,
+          "target_space": "OPEN_DISC_ONLY"
+        }
+      },
+      "checker_verdict": "ACCEPTED_SYMBOLIC_FULL_PROVED"
+    },
+    "same_cell_false_overlap": {
+      "certificate": {
+        "m1_certificate": {
+          "box": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "claim": "EMPTY_PROVED",
+          "formula": {
+            "left": {
+              "left": {
+                "axis": 0,
+                "lower": "0",
+                "tag": "band",
+                "upper": "1/2"
+              },
+              "right": {
+                "axis": 0,
+                "lower": "1/2",
+                "tag": "band",
+                "upper": "1"
+              },
+              "tag": "and"
+            },
+            "right": {
+              "center": [
+                "0",
+                "0"
+              ],
+              "shell": 0,
+              "tag": "outer_pi"
+            },
+            "tag": "and"
+          },
+          "pi_terms": 12,
+          "proof": {
+            "child": {
+              "rule": "BAND_DISJOINT"
+            },
+            "rule": "AND_EMPTY_LEFT"
+          },
+          "schema": "agpm-m1-cert-v1",
+          "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+          "witness": null
+        },
+        "rule": "RADIAL_HOMEOMORPHISM_H_MAPS_OUTER_PI_SHELL_TO_INNER_PI_SHELL",
+        "schema": "agpm-m2-symbolic-h-bridge-v1",
+        "scope": "R2_IDENTITY_SOURCE_EXACT_GRID_SYMBOLIC_H_OPEN_DISC",
+        "source": {
+          "base_formula": {
+            "left": {
+              "axis": 0,
+              "lower": "0",
+              "tag": "band",
+              "upper": "1/2"
+            },
+            "right": {
+              "axis": 0,
+              "lower": "1/2",
+              "tag": "band",
+              "upper": "1"
+            },
+            "tag": "and"
+          },
+          "center": [
+            "0",
+            "0"
+          ],
+          "grid": {
+            "base": [
+              "0",
+              "0"
+            ],
+            "key": [
+              0,
+              0
+            ],
+            "level": 0,
+            "step": [
+              "1",
+              "1"
+            ]
+          },
+          "shell": 0,
+          "target_radius": "10"
+        },
+        "transport": {
+          "boundary_added_as_witness": false,
+          "claim": "EMPTY_PROVED",
+          "meaning": "H(Q) intersect H(S) intersect B_n is empty",
+          "target_cell": "H(Q)",
+          "target_condition": "H(S)",
+          "target_micro_index": "NOT_CERTIFIED",
+          "target_point": null,
+          "target_shell": 0,
+          "target_space": "OPEN_DISC_ONLY"
+        }
+      },
+      "checker_verdict": "ACCEPTED_SYMBOLIC_EMPTY_PROVED"
+    },
+    "shifted_center_full": {
+      "certificate": {
+        "m1_certificate": {
+          "box": [
+            [
+              "10",
+              "11"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "claim": "FULL_PROVED",
+          "formula": {
+            "left": {
+              "axis": 0,
+              "lower": "10",
+              "tag": "band",
+              "upper": "11"
+            },
+            "right": {
+              "center": [
+                "6",
+                "0"
+              ],
+              "shell": 1,
+              "tag": "outer_pi"
+            },
+            "tag": "and"
+          },
+          "pi_terms": 12,
+          "proof": {
+            "left": {
+              "rule": "ATOM"
+            },
+            "right": {
+              "rule": "ATOM"
+            },
+            "rule": "AND_FULL"
+          },
+          "schema": "agpm-m1-cert-v1",
+          "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+          "witness": null
+        },
+        "rule": "RADIAL_HOMEOMORPHISM_H_MAPS_OUTER_PI_SHELL_TO_INNER_PI_SHELL",
+        "schema": "agpm-m2-symbolic-h-bridge-v1",
+        "scope": "R2_IDENTITY_SOURCE_EXACT_GRID_SYMBOLIC_H_OPEN_DISC",
+        "source": {
+          "base_formula": {
+            "axis": 0,
+            "lower": "10",
+            "tag": "band",
+            "upper": "11"
+          },
+          "center": [
+            "6",
+            "0"
+          ],
+          "grid": {
+            "base": [
+              "0",
+              "0"
+            ],
+            "key": [
+              10,
+              0
+            ],
+            "level": 0,
+            "step": [
+              "1",
+              "1"
+            ]
+          },
+          "shell": 1,
+          "target_radius": "10"
+        },
+        "transport": {
+          "boundary_added_as_witness": false,
+          "claim": "FULL_PROVED",
+          "meaning": "H(Q) is contained in H(S) intersect B_n",
+          "target_cell": "H(Q)",
+          "target_condition": "H(S)",
+          "target_micro_index": "NOT_CERTIFIED",
+          "target_point": null,
+          "target_shell": 1,
+          "target_space": "OPEN_DISC_ONLY"
+        }
+      },
+      "checker_verdict": "ACCEPTED_SYMBOLIC_FULL_PROVED"
+    },
+    "split_full": {
+      "certificate": {
+        "m1_certificate": {
+          "box": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "claim": "FULL_PROVED",
+          "formula": {
+            "left": {
+              "left": {
+                "axis": 0,
+                "lower": "0",
+                "tag": "band",
+                "upper": "1/2"
+              },
+              "right": {
+                "axis": 0,
+                "lower": "1/2",
+                "tag": "band",
+                "upper": "1"
+              },
+              "tag": "or"
+            },
+            "right": {
+              "center": [
+                "0",
+                "0"
+              ],
+              "shell": 0,
+              "tag": "outer_pi"
+            },
+            "tag": "and"
+          },
+          "pi_terms": 12,
+          "proof": {
+            "axis": 0,
+            "cut": "1/2",
+            "left": {
+              "left": {
+                "child": {
+                  "rule": "ATOM"
+                },
+                "rule": "OR_FULL_LEFT"
+              },
+              "right": {
+                "rule": "ATOM"
+              },
+              "rule": "AND_FULL"
+            },
+            "right": {
+              "left": {
+                "child": {
+                  "rule": "ATOM"
+                },
+                "rule": "OR_FULL_RIGHT"
+              },
+              "right": {
+                "rule": "ATOM"
+              },
+              "rule": "AND_FULL"
+            },
+            "rule": "SPLIT_FULL"
+          },
+          "schema": "agpm-m1-cert-v1",
+          "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+          "witness": null
+        },
+        "rule": "RADIAL_HOMEOMORPHISM_H_MAPS_OUTER_PI_SHELL_TO_INNER_PI_SHELL",
+        "schema": "agpm-m2-symbolic-h-bridge-v1",
+        "scope": "R2_IDENTITY_SOURCE_EXACT_GRID_SYMBOLIC_H_OPEN_DISC",
+        "source": {
+          "base_formula": {
+            "left": {
+              "axis": 0,
+              "lower": "0",
+              "tag": "band",
+              "upper": "1/2"
+            },
+            "right": {
+              "axis": 0,
+              "lower": "1/2",
+              "tag": "band",
+              "upper": "1"
+            },
+            "tag": "or"
+          },
+          "center": [
+            "0",
+            "0"
+          ],
+          "grid": {
+            "base": [
+              "0",
+              "0"
+            ],
+            "key": [
+              0,
+              0
+            ],
+            "level": 0,
+            "step": [
+              "1",
+              "1"
+            ]
+          },
+          "shell": 0,
+          "target_radius": "10"
+        },
+        "transport": {
+          "boundary_added_as_witness": false,
+          "claim": "FULL_PROVED",
+          "meaning": "H(Q) is contained in H(S) intersect B_n",
+          "target_cell": "H(Q)",
+          "target_condition": "H(S)",
+          "target_micro_index": "NOT_CERTIFIED",
+          "target_point": null,
+          "target_shell": 0,
+          "target_space": "OPEN_DISC_ONLY"
+        }
+      },
+      "checker_verdict": "ACCEPTED_SYMBOLIC_FULL_PROVED"
+    },
+    "unknown_coarse_pi_boundary": {
+      "certificate": {
+        "m1_certificate": {
+          "box": [
+            [
+              "3",
+              "4"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "claim": "UNKNOWN",
+          "formula": {
+            "left": {
+              "axis": 0,
+              "lower": "3",
+              "tag": "band",
+              "upper": "4"
+            },
+            "right": {
+              "center": [
+                "0",
+                "0"
+              ],
+              "shell": 1,
+              "tag": "outer_pi"
+            },
+            "tag": "and"
+          },
+          "pi_terms": 12,
+          "proof": null,
+          "schema": "agpm-m1-cert-v1",
+          "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+          "witness": null
+        },
+        "rule": "RADIAL_HOMEOMORPHISM_H_MAPS_OUTER_PI_SHELL_TO_INNER_PI_SHELL",
+        "schema": "agpm-m2-symbolic-h-bridge-v1",
+        "scope": "R2_IDENTITY_SOURCE_EXACT_GRID_SYMBOLIC_H_OPEN_DISC",
+        "source": {
+          "base_formula": {
+            "axis": 0,
+            "lower": "3",
+            "tag": "band",
+            "upper": "4"
+          },
+          "center": [
+            "0",
+            "0"
+          ],
+          "grid": {
+            "base": [
+              "0",
+              "0"
+            ],
+            "key": [
+              3,
+              0
+            ],
+            "level": 0,
+            "step": [
+              "1",
+              "1"
+            ]
+          },
+          "shell": 1,
+          "target_radius": "10"
+        },
+        "transport": {
+          "boundary_added_as_witness": false,
+          "claim": "UNKNOWN",
+          "meaning": "No target proposition certified",
+          "target_cell": "H(Q)",
+          "target_condition": "H(S)",
+          "target_micro_index": "NOT_CERTIFIED",
+          "target_point": null,
+          "target_shell": 1,
+          "target_space": "OPEN_DISC_ONLY"
+        }
+      },
+      "checker_verdict": "UNRESOLVED_ONLY"
+    },
+    "witness_joint": {
+      "certificate": {
+        "m1_certificate": {
+          "box": [
+            [
+              "4",
+              "8"
+            ],
+            [
+              "0",
+              "4"
+            ]
+          ],
+          "claim": "WITNESS_PROVED",
+          "formula": {
+            "left": {
+              "axis": 0,
+              "lower": "4",
+              "tag": "band",
+              "upper": "8"
+            },
+            "right": {
+              "center": [
+                "0",
+                "0"
+              ],
+              "shell": 1,
+              "tag": "outer_pi"
+            },
+            "tag": "and"
+          },
+          "pi_terms": 12,
+          "proof": null,
+          "schema": "agpm-m1-cert-v1",
+          "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+          "witness": [
+            "4",
+            "1"
+          ]
+        },
+        "rule": "RADIAL_HOMEOMORPHISM_H_MAPS_OUTER_PI_SHELL_TO_INNER_PI_SHELL",
+        "schema": "agpm-m2-symbolic-h-bridge-v1",
+        "scope": "R2_IDENTITY_SOURCE_EXACT_GRID_SYMBOLIC_H_OPEN_DISC",
+        "source": {
+          "base_formula": {
+            "axis": 0,
+            "lower": "4",
+            "tag": "band",
+            "upper": "8"
+          },
+          "center": [
+            "0",
+            "0"
+          ],
+          "grid": {
+            "base": [
+              "0",
+              "0"
+            ],
+            "key": [
+              1,
+              0
+            ],
+            "level": 0,
+            "step": [
+              "4",
+              "4"
+            ]
+          },
+          "shell": 1,
+          "target_radius": "10"
+        },
+        "transport": {
+          "boundary_added_as_witness": false,
+          "claim": "WITNESS_PROVED",
+          "meaning": "H(w) lies in H(Q) intersect H(S) intersect B_n",
+          "target_cell": "H(Q)",
+          "target_condition": "H(S)",
+          "target_micro_index": "NOT_CERTIFIED",
+          "target_point": {
+            "kind": "SYMBOLIC_H_OF_SOURCE_WITNESS",
+            "source": [
+              "4",
+              "1"
+            ]
+          },
+          "target_shell": 1,
+          "target_space": "OPEN_DISC_ONLY"
+        }
+      },
+      "checker_verdict": "ACCEPTED_SYMBOLIC_WITNESS_PROVED"
+    }
+  },
+  "count": 15,
+  "full_formal_lean_proof": false,
+  "no_rh_or_grh_claim": true,
+  "offline_only": true,
+  "pi_transcendental_coordinate_evaluation": false,
+  "project": "AGPM / EveMissLab",
+  "source_scope": "2D_RATIONAL_GRID_M1_CONDITIONAL_REGION",
+  "target_scope": "BOUNDED_OPEN_DISC_SYMBOLIC_H_IMAGE",
+  "version": "2026-11-11-m2-symbolic-h"
+}

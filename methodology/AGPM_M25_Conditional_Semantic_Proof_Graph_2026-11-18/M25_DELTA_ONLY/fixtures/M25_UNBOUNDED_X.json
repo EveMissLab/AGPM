@@ -1,0 +1,34 @@
+{
+  "case_id": "M25_UNBOUNDED_X",
+  "expected_status": "UNKNOWN",
+  "hypothesis_value": null,
+  "m13_mode": null,
+  "m13_proof": null,
+  "m24_mode": null,
+  "m24_witness": null,
+  "source": {
+    "atoms": [
+      {
+        "coeffs": [
+          "-1",
+          "1"
+        ],
+        "relation": "<="
+      }
+    ],
+    "domain": {
+      "lower": null,
+      "lower_closed": false,
+      "upper": "1",
+      "upper_closed": true
+    },
+    "formula": {
+      "atom": 0
+    },
+    "quantifier": "EXISTS",
+    "schema": "agpm-m15-univariate-source-v1",
+    "source_id": "M25_UNBOUNDED_X",
+    "variable": "x"
+  },
+  "style": "CLOSED"
+}

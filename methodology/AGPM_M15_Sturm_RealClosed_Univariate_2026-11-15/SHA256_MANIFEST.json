@@ -1,0 +1,298 @@
+{
+  "entries": [
+    {
+      "bytes": 2043,
+      "path": "M15_DELTA_ONLY/docs/GEOMETRIC_DOMAIN_INTEGRATION.md",
+      "sha256": "b219adb196cf6bfadb08a7f78ac5cfe7bc8a39572e4411bcf8c0fcdca7e06ca6"
+    },
+    {
+      "bytes": 7174,
+      "path": "M15_DELTA_ONLY/docs/M15_EXECUTABLE_CONTRACT.md",
+      "sha256": "9700f70afd70ed0cb9eb7a6eaca92c0269c3b9ebdd9a0d3665348be12a3f6892"
+    },
+    {
+      "bytes": 2627,
+      "path": "M15_DELTA_ONLY/evidence/M15_CASE_INDEX.json",
+      "sha256": "c67688440a33143f94fdf7796b7e05a4791571e2720ae74bd74af1cdfca86716"
+    },
+    {
+      "bytes": 16330,
+      "path": "M15_DELTA_ONLY/evidence/M15_M14_ADAPTER_RECEIPTS.json",
+      "sha256": "b304fa865e665c48dafcaf91dae042defac87e2d13e3e18dfa6b848a6d52ca9a"
+    },
+    {
+      "bytes": 847,
+      "path": "M15_DELTA_ONLY/evidence/M15_PRELOCAL_VALIDATION.json",
+      "sha256": "c3f8c74a5ff2bb1f05c56c3c79fa6abd07eda215add92fbcb90dd9caecdab739"
+    },
+    {
+      "bytes": 41658,
+      "path": "M15_DELTA_ONLY/evidence/M15_REFERENCE_RECEIPTS.json",
+      "sha256": "bf52c89951f10c17b2a23d98f0908163eca5e0b809ba221a1a309b15a7df0ee5"
+    },
+    {
+      "bytes": 2947,
+      "path": "M15_DELTA_ONLY/evidence/M15_SYMPY_OPTIONAL_CROSSCHECK.json",
+      "sha256": "4ae34ac4a62414b1c24b5e8decac70663d2da986ae29e196458578fb66f44f4a"
+    },
+    {
+      "bytes": 17846,
+      "path": "M15_DELTA_ONLY/evidence/M15_UNIT_TEST_LOG.txt",
+      "sha256": "e2d5c25d866cb7aae8c836c313721959d5a8a2f4e7408fcf98f8e1b269c7a815"
+    },
+    {
+      "bytes": 290,
+      "path": "M15_DELTA_ONLY/fixtures/closed_includes_left.json",
+      "sha256": "b1d89f836eb04e5e6686e3308d98bfee2cddda678ea93da3253d4f286726446f"
+    },
+    {
+      "bytes": 292,
+      "path": "M15_DELTA_ONLY/fixtures/closed_includes_right.json",
+      "sha256": "83cdf5c3ec3916bdc07480ba354c8181ec5d56a4504601a08997cd8a95c7a149"
+    },
+    {
+      "bytes": 355,
+      "path": "M15_DELTA_ONLY/fixtures/common_root_disjoint.json",
+      "sha256": "a05aa3081af4fb9e47d904a8c9df22d59bd1e586d47e8dc24df5faf156aa2e67"
+    },
+    {
+      "bytes": 352,
+      "path": "M15_DELTA_ONLY/fixtures/common_root_gcd.json",
+      "sha256": "d80e7880c73595f224f3f0e65dfa38b3d94c7e1ccdcc6ece909aa926a5666ba6"
+    },
+    {
+      "bytes": 300,
+      "path": "M15_DELTA_ONLY/fixtures/cubic_three_roots.json",
+      "sha256": "d77d93296a2c4a72ac6b45bfd66af0e149e2248dd8f35944810ccecb50507e5b"
+    },
+    {
+      "bytes": 298,
+      "path": "M15_DELTA_ONLY/fixtures/empty_semialgebraic.json",
+      "sha256": "d2cca833e2e92b63cba77d1bb6bc4e20932676123875a4ff0b6ff64b66f0da5c"
+    },
+    {
+      "bytes": 297,
+      "path": "M15_DELTA_ONLY/fixtures/halfline_nonnegative.json",
+      "sha256": "2c4ca030c6d2a7bbf6d3947ecc7dec1dca47ef583e2e443271395d53d432f56a"
+    },
+    {
+      "bytes": 296,
+      "path": "M15_DELTA_ONLY/fixtures/halfopen_excludes_right.json",
+      "sha256": "30e5b36f11f2d56fe72d7ef48baf1b38dc29eb2304922d4ddc27a10510bb8a71"
+    },
+    {
+      "bytes": 296,
+      "path": "M15_DELTA_ONLY/fixtures/irrational_exists.json",
+      "sha256": "7b9cd70607514dad27a55d2fd8425a23de55def5521f0d5eaf7045b984853d90"
+    },
+    {
+      "bytes": 297,
+      "path": "M15_DELTA_ONLY/fixtures/irrational_forall.json",
+      "sha256": "8a3a0cabdd704aeb8d005b58d0267a26846293d0be9a73ad67f2f13e36b83157"
+    },
+    {
+      "bytes": 361,
+      "path": "M15_DELTA_ONLY/fixtures/irrational_negative_block.json",
+      "sha256": "b3aa40a967fda86fb1e0cbe467f1610d81051c44d4315c221afff7e24369d3df"
+    },
+    {
+      "bytes": 355,
+      "path": "M15_DELTA_ONLY/fixtures/irrational_positive.json",
+      "sha256": "4a3d3adfddb4c9cdf37320d5d8e538858f7f032bc25893b706d682c3b3317c08"
+    },
+    {
+      "bytes": 303,
+      "path": "M15_DELTA_ONLY/fixtures/irrational_root_interval.json",
+      "sha256": "eabb14463b7dd02fa22ae615b9da1ec5255f57c2c27d59dd7533b306f2279860"
+    },
+    {
+      "bytes": 291,
+      "path": "M15_DELTA_ONLY/fixtures/no_real_root.json",
+      "sha256": "cf111029b593a4e107d0d3afe007437f06b9e54099a9f35bf9247e7177a8b867"
+    },
+    {
+      "bytes": 300,
+      "path": "M15_DELTA_ONLY/fixtures/no_real_root_universal.json",
+      "sha256": "936e6f8eb316d64e14d0f2d005513aa0c64efd3fb9952594acde26e3abbcdc05"
+    },
+    {
+      "bytes": 296,
+      "path": "M15_DELTA_ONLY/fixtures/no_unbounded_escape.json",
+      "sha256": "7b42952d539eb2ce2a56e3810dd3a82377da6f20b16fee902fd7435eb55a770c"
+    },
+    {
+      "bytes": 310,
+      "path": "M15_DELTA_ONLY/fixtures/nonlinear_cubic_positive_tail.json",
+      "sha256": "a07be948435f1836102d8ceb092305be92281228576e438d770e145a7f7002a5"
+    },
+    {
+      "bytes": 297,
+      "path": "M15_DELTA_ONLY/fixtures/nonstrict_end_cross.json",
+      "sha256": "308093a15ea0c9336cb75849f384640e8dc9345cc640f8478c7b789d0c52d374"
+    },
+    {
+      "bytes": 287,
+      "path": "M15_DELTA_ONLY/fixtures/nonzero_constant.json",
+      "sha256": "43ff693eebec33553f3c97ca77bd3d3dd3b9f30fddc641ab24ac41828c4a2e8b"
+    },
+    {
+      "bytes": 290,
+      "path": "M15_DELTA_ONLY/fixtures/open_excludes_left.json",
+      "sha256": "ddf9081dd3869f8b0e379a5a1679452322f7749695356091b09335ca0386da01"
+    },
+    {
+      "bytes": 363,
+      "path": "M15_DELTA_ONLY/fixtures/or_negation.json",
+      "sha256": "4b41effbdd899322e1aee4d9f63c15e8c96ce4d1827f9961c599a22d4c44537c"
+    },
+    {
+      "bytes": 309,
+      "path": "M15_DELTA_ONLY/fixtures/quartic_always_positive.json",
+      "sha256": "2b7b205931cf472790f7f7c9b3d529b387adc81ec4c2fd014b79ab4dfcb14325"
+    },
+    {
+      "bytes": 308,
+      "path": "M15_DELTA_ONLY/fixtures/quartic_touching_zero.json",
+      "sha256": "126d8bf19ec1ab53fb9facd48029689a19677917ed07a4b47fd180c19ae37058"
+    },
+    {
+      "bytes": 302,
+      "path": "M15_DELTA_ONLY/fixtures/rational_zero_in_interval.json",
+      "sha256": "680754340fc9018350f6a4641f3784049e97dec7d915bc46fa556b3cd6687065"
+    },
+    {
+      "bytes": 303,
+      "path": "M15_DELTA_ONLY/fixtures/repeated_quartic.json",
+      "sha256": "a6faa9afc777ca613499267116e1c9eaef208f0a3d5b12f51e9647c913da14a3"
+    },
+    {
+      "bytes": 292,
+      "path": "M15_DELTA_ONLY/fixtures/repeated_root.json",
+      "sha256": "c4f0af21ed64540fc704dab86e023075ad2d3561ffc212069e5674e2d5edca90"
+    },
+    {
+      "bytes": 294,
+      "path": "M15_DELTA_ONLY/fixtures/strict_end_cross.json",
+      "sha256": "9b9411366153199f6a48a7e6384432a963cb98f03e0060d3304fab3ee546c568"
+    },
+    {
+      "bytes": 286,
+      "path": "M15_DELTA_ONLY/fixtures/strict_gap.json",
+      "sha256": "35c5e8cd5fcb692c67d5222361741f5b799dcec3b32593af4f5dce6a000420f5"
+    },
+    {
+      "bytes": 297,
+      "path": "M15_DELTA_ONLY/fixtures/two_separated_ranges.json",
+      "sha256": "6b638d590a96967a705c66f4acccd71403e0569813ac0c393e1b4372ceb62061"
+    },
+    {
+      "bytes": 283,
+      "path": "M15_DELTA_ONLY/fixtures/zero_constant.json",
+      "sha256": "77982c88a2f6a6dc5ce838e4110967fa2e957ae14aee05c15eb5eb0969dfaba8"
+    },
+    {
+      "bytes": 24709,
+      "path": "M15_DELTA_ONLY/paper/AGPM_M15_代數實根隔離與一維實閉域精確量詞證書_正式UTF8.md",
+      "sha256": "e6b94e50f2f52a73f1d6e551456f631936d28b69ba8e3dfd95124912d4d14925"
+    },
+    {
+      "bytes": 3702,
+      "path": "M15_DELTA_ONLY/references/M14_SOURCE_SNAPSHOTS.json",
+      "sha256": "aa514f89ee039a8033d4c76b42b5d1d7bf7697ba579d0cc4b4febfb33e5158d0"
+    },
+    {
+      "bytes": 3323,
+      "path": "M15_DELTA_ONLY/references/M14_UPSTREAM_PIN.json",
+      "sha256": "dbaf5ce5c8c831b56676dfea063c9e6c990f75d7ff084d129f7cc7a74ec2dad1"
+    },
+    {
+      "bytes": 2282,
+      "path": "M15_DELTA_ONLY/scripts/build_m14_bridge.py",
+      "sha256": "ec473ab16aa31cd94f6d24f866cdfbf6b6169d06ec3e3ad2da8e28bc98360979"
+    },
+    {
+      "bytes": 4202,
+      "path": "M15_DELTA_ONLY/scripts/build_reference.py",
+      "sha256": "4bae5d6ae42febc1f60193738ea5f8a8f84b458909eacb9497921886e2e6d66d"
+    },
+    {
+      "bytes": 748,
+      "path": "M15_DELTA_ONLY/scripts/check_determinism.py",
+      "sha256": "ca0f47db3831d21e3cd2006078ba55d696e11621504634e8fd32681c81361a08"
+    },
+    {
+      "bytes": 1413,
+      "path": "M15_DELTA_ONLY/scripts/check_independent.py",
+      "sha256": "96d3d056f3503aa3907fa92cd97f5899d5e99499ae636ede96acf0b13956568b"
+    },
+    {
+      "bytes": 943,
+      "path": "M15_DELTA_ONLY/scripts/check_m14_bridge.py",
+      "sha256": "1bf13ab8112276dc69f2a9b14640e34720c3f893157c103422261e85d9e06c8b"
+    },
+    {
+      "bytes": 2131,
+      "path": "M15_DELTA_ONLY/scripts/m15_cli.py",
+      "sha256": "4b2518c4ad2eb9751b3e0e11a87ef3cfd8a12ee3b9a6fd095ee2952e2678ece5"
+    },
+    {
+      "bytes": 3258,
+      "path": "M15_DELTA_ONLY/scripts/run_local_validation.ps1",
+      "sha256": "4ac84ceb0b5b9fdafdbae79c1b985f288a8d33c64649eb50169205294ef53db1"
+    },
+    {
+      "bytes": 2047,
+      "path": "M15_DELTA_ONLY/scripts/verify_parent.py",
+      "sha256": "84383d276f4c20ff38f2a365232e7e4d8b70537e03051a2389c8b2f341dcf8ce"
+    },
+    {
+      "bytes": 86,
+      "path": "M15_DELTA_ONLY/src/agpm_m15/__init__.py",
+      "sha256": "6c00d9b9279c4fb3a4cceb61fcc8001f3858267ca5e7904f38b1262bb35cac8b"
+    },
+    {
+      "bytes": 3874,
+      "path": "M15_DELTA_ONLY/src/agpm_m15/adapter_checker.py",
+      "sha256": "f7961d594f57d1a4fd30650306ba48dbb44ec8f963f05130891b11e3b345cce9"
+    },
+    {
+      "bytes": 3060,
+      "path": "M15_DELTA_ONLY/src/agpm_m15/adapter_m14.py",
+      "sha256": "ba70198acf658b6a75651d93d3e24055c4ebbecfac3ac156a29035cc34d7d447"
+    },
+    {
+      "bytes": 12248,
+      "path": "M15_DELTA_ONLY/src/agpm_m15/independent_checker.py",
+      "sha256": "94d17b034b5a7658f801ce761949d97060f3b8e77e122b1e3b7db24fef845b04"
+    },
+    {
+      "bytes": 9445,
+      "path": "M15_DELTA_ONLY/src/agpm_m15/producer.py",
+      "sha256": "f361c947b499a8b1770cda834afe80e4fe991be4df2d86b02783a9fc8fe63c00"
+    },
+    {
+      "bytes": 12897,
+      "path": "M15_DELTA_ONLY/tests/test_m15_sturm.py",
+      "sha256": "c317b2b4b5c696e4dcdb7390078f3d831d0aa161507dcca2801b2e988a9a473f"
+    },
+    {
+      "bytes": 3113,
+      "path": "README.md",
+      "sha256": "3f534474c1e89f33268500611d6386be2797561d0077ca3cecd3783eb4bbcebb"
+    },
+    {
+      "bytes": 3423,
+      "path": "verify_release.py",
+      "sha256": "ba054403adc6ee321240ca9814d45b1c56ebb92e734ad4bd7bd90c09b44a82c1"
+    }
+  ],
+  "parent_commit": "7a62526c8a4f621ca07e3a66f3a2dceaedb71290",
+  "schema": "agpm-m15-add-only-release-sha256-v1",
+  "scope_guards": {
+    "bsd_proved": false,
+    "complete_multivariate_qe": false,
+    "grh_proved": false,
+    "lean_coq_checked": false,
+    "rh_proved": false
+  }
+}

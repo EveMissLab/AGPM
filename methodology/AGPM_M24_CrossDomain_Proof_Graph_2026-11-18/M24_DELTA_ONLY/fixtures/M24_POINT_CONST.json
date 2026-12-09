@@ -1,0 +1,53 @@
+{
+  "grid_x": null,
+  "m22_source": {
+    "atoms": [
+      {
+        "coeffs": [
+          [
+            "1"
+          ],
+          [
+            "-1"
+          ]
+        ],
+        "relation": "<="
+      }
+    ],
+    "domain": {
+      "x": {
+        "lower": "-1",
+        "lower_closed": true,
+        "upper": "1",
+        "upper_closed": true
+      },
+      "y": {
+        "lower": "0",
+        "lower_closed": true,
+        "upper": "4",
+        "upper_closed": false
+      }
+    },
+    "formula": {
+      "all": [
+        {
+          "atom": 0
+        }
+      ]
+    },
+    "quantifier": "EXISTS",
+    "schema": "agpm-m20-higher-fiber-source-v1",
+    "source_id": "M24_POINT_CONST",
+    "variables": [
+      "x",
+      "y"
+    ]
+  },
+  "mode": "SOURCE_WITNESS",
+  "name": "M24_POINT_CONST",
+  "witness": [
+    "0",
+    "0",
+    "1"
+  ]
+}

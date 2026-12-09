@@ -1,0 +1,98 @@
+{
+  "receipt": {
+    "claim": "ALL_SOURCE_FEASIBLE_POINTS_PROJECT_INTO_TARGET",
+    "mode": "GLOBAL_INCLUDED",
+    "proof": {
+      "derivations": [
+        [
+          {
+            "squares": [
+              {
+                "poly": [
+                  {
+                    "coeff": "1",
+                    "exp": [
+                      0
+                    ]
+                  }
+                ],
+                "weight": "1"
+              }
+            ],
+            "subset": [
+              0,
+              1
+            ]
+          }
+        ]
+      ]
+    },
+    "schema": "agpm-m14-semi-proof-receipt-v1",
+    "scope_guards": {
+      "bsd_proved": false,
+      "complete_quantifier_elimination": false,
+      "general_nonlinear_theorem": false,
+      "grh_proved": false,
+      "lean_coq_checked": false,
+      "rh_proved": false
+    },
+    "source_sha256": "4239a5bc9a769fc9c645908f7a570743465a725973280f9c15da47dee7b6e459"
+  },
+  "source": {
+    "dimension": 1,
+    "projection": [
+      [
+        {
+          "coeff": "1",
+          "exp": [
+            1
+          ]
+        }
+      ]
+    ],
+    "schema": "agpm-m14-semi-source-v1",
+    "scope": "ALL_REAL_VECTORS",
+    "source_constraints": [
+      [
+        {
+          "coeff": "1",
+          "exp": [
+            1
+          ]
+        }
+      ],
+      [
+        {
+          "coeff": "1",
+          "exp": [
+            0
+          ]
+        },
+        {
+          "coeff": "-1",
+          "exp": [
+            1
+          ]
+        }
+      ]
+    ],
+    "source_id": "INTERVAL_PRODUCT",
+    "target_constraints": [
+      [
+        {
+          "coeff": "1",
+          "exp": [
+            1
+          ]
+        },
+        {
+          "coeff": "-1",
+          "exp": [
+            2
+          ]
+        }
+      ]
+    ],
+    "theory": "REAL_SEMIALGEBRAIC"
+  }
+}

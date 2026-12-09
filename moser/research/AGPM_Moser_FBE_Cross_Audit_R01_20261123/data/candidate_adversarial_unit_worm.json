@@ -1,0 +1,43 @@
+{
+  "schema": "agpm-moser-cross-audit-r01-unit-arc",
+  "historical_source_commit": "52e685637cc859ca5f9f4efd7ba26aca8807b7d4",
+  "status": "EXACT_RATIONAL_4_SEGMENT_CURVE_PROVED_ONLY_BY_SEPARATE_FARKAS_CERT",
+  "curve_name": "CrossAudit4_9_20",
+  "segment_lengths": [
+    "9/20",
+    "1/6",
+    "1/24",
+    "41/120"
+  ],
+  "cayley_turns": [
+    "1/1",
+    "1/4",
+    "1/8"
+  ],
+  "vertices": [
+    [
+      "0/1",
+      "0/1"
+    ],
+    [
+      "9/20",
+      "0/1"
+    ],
+    [
+      "9/20",
+      "1/6"
+    ],
+    [
+      "439/1020",
+      "83/408"
+    ],
+    [
+      "13283/66300",
+      "7559/16575"
+    ]
+  ],
+  "numeric_probe": {
+    "min_translation_slack": 0.0036070378963255767,
+    "method": "4096 angular sample plus local 1d continuous minimization; diagnostic only"
+  }
+}

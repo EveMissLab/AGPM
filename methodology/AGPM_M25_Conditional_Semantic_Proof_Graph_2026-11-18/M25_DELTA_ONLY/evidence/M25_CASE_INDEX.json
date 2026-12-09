@@ -1,0 +1,269 @@
+{
+  "rows": [
+    {
+      "case": "M25_CONST_FALSE",
+      "m13": true,
+      "m24_mode": "GLOBAL_DISJOINT",
+      "nodes": 13,
+      "root_formula": "and",
+      "status": "CLOSED"
+    },
+    {
+      "case": "M25_CONST_FALSE_FORALL",
+      "m13": false,
+      "m24_mode": null,
+      "nodes": 7,
+      "root_formula": "literal",
+      "status": "CLOSED"
+    },
+    {
+      "case": "M25_CONST_TRUE_FORALL",
+      "m13": false,
+      "m24_mode": null,
+      "nodes": 7,
+      "root_formula": "literal",
+      "status": "CLOSED"
+    },
+    {
+      "case": "M25_DEGREE3",
+      "reason": "M15_TO_M22_DEGREE_OR_ATOM_CAP",
+      "status": "UNKNOWN"
+    },
+    {
+      "case": "M25_EQ_ZERO_EXISTS",
+      "m13": false,
+      "m24_mode": null,
+      "nodes": 7,
+      "root_formula": "literal",
+      "status": "CLOSED"
+    },
+    {
+      "case": "M25_EQ_ZERO_FORALL",
+      "m13": false,
+      "m24_mode": null,
+      "nodes": 7,
+      "root_formula": "literal",
+      "status": "CLOSED"
+    },
+    {
+      "case": "M25_GE_HALF",
+      "m13": true,
+      "m24_mode": "SOURCE_WITNESS",
+      "nodes": 13,
+      "root_formula": "and",
+      "status": "CLOSED"
+    },
+    {
+      "case": "M25_GE_ONE",
+      "m13": true,
+      "m24_mode": "SOURCE_WITNESS",
+      "nodes": 13,
+      "root_formula": "and",
+      "status": "CLOSED"
+    },
+    {
+      "case": "M25_GE_TWO",
+      "m13": true,
+      "m24_mode": "GLOBAL_DISJOINT",
+      "nodes": 13,
+      "root_formula": "and",
+      "status": "CLOSED"
+    },
+    {
+      "case": "M25_GE_ZERO",
+      "m13": true,
+      "m24_mode": "GLOBAL_INCLUDED",
+      "nodes": 13,
+      "root_formula": "and",
+      "status": "CLOSED"
+    },
+    {
+      "case": "M25_GE_ZERO_CONDITIONAL",
+      "m13": false,
+      "m24_mode": null,
+      "nodes": 4,
+      "root_formula": "and",
+      "status": "CONDITIONAL"
+    },
+    {
+      "case": "M25_GE_ZERO_FORALL",
+      "m13": false,
+      "m24_mode": null,
+      "nodes": 7,
+      "root_formula": "literal",
+      "status": "CLOSED"
+    },
+    {
+      "case": "M25_GT_ZERO",
+      "m13": false,
+      "m24_mode": "SOURCE_WITNESS",
+      "nodes": 9,
+      "root_formula": "literal",
+      "status": "CLOSED"
+    },
+    {
+      "case": "M25_LE_HALF",
+      "m13": true,
+      "m24_mode": "SOURCE_WITNESS",
+      "nodes": 13,
+      "root_formula": "and",
+      "status": "CLOSED"
+    },
+    {
+      "case": "M25_LE_HALF_FORALL",
+      "m13": false,
+      "m24_mode": null,
+      "nodes": 7,
+      "root_formula": "literal",
+      "status": "CLOSED"
+    },
+    {
+      "case": "M25_LE_HALF_FORALL_IMPLIES",
+      "m13": false,
+      "m24_mode": null,
+      "nodes": 5,
+      "root_formula": "implies",
+      "status": "CLOSED"
+    },
+    {
+      "case": "M25_LE_NEG_ONE",
+      "m13": true,
+      "m24_mode": "GLOBAL_DISJOINT",
+      "nodes": 13,
+      "root_formula": "and",
+      "status": "CLOSED"
+    },
+    {
+      "case": "M25_LE_ONE",
+      "m13": true,
+      "m24_mode": "GLOBAL_INCLUDED",
+      "nodes": 13,
+      "root_formula": "and",
+      "status": "CLOSED"
+    },
+    {
+      "case": "M25_LE_ONE_CONDITIONAL",
+      "m13": false,
+      "m24_mode": null,
+      "nodes": 4,
+      "root_formula": "and",
+      "status": "CONDITIONAL"
+    },
+    {
+      "case": "M25_LE_ONE_CONDITIONAL_TRUE",
+      "m13": false,
+      "m24_mode": null,
+      "nodes": 4,
+      "root_formula": "and",
+      "status": "CONDITIONAL"
+    },
+    {
+      "case": "M25_LE_ONE_IMPLIES",
+      "m13": false,
+      "m24_mode": null,
+      "nodes": 5,
+      "root_formula": "implies",
+      "status": "CLOSED"
+    },
+    {
+      "case": "M25_LE_ZERO",
+      "m13": true,
+      "m24_mode": "SOURCE_WITNESS",
+      "nodes": 13,
+      "root_formula": "and",
+      "status": "CLOSED"
+    },
+    {
+      "case": "M25_LT_ONE",
+      "m13": false,
+      "m24_mode": "SOURCE_WITNESS",
+      "nodes": 9,
+      "root_formula": "literal",
+      "status": "CLOSED"
+    },
+    {
+      "case": "M25_LT_ZERO",
+      "m13": false,
+      "m24_mode": "GLOBAL_DISJOINT",
+      "nodes": 9,
+      "root_formula": "literal",
+      "status": "CLOSED"
+    },
+    {
+      "case": "M25_NE_ZERO_FORALL",
+      "m13": false,
+      "m24_mode": null,
+      "nodes": 7,
+      "root_formula": "literal",
+      "status": "CLOSED"
+    },
+    {
+      "case": "M25_OPEN_X",
+      "reason": "M15_TO_M22_REQUIRES_NONEMPTY_FINITE_CLOSED_X",
+      "status": "UNKNOWN"
+    },
+    {
+      "case": "M25_QUAD_CONDITIONAL",
+      "m13": false,
+      "m24_mode": null,
+      "nodes": 4,
+      "root_formula": "and",
+      "status": "CONDITIONAL"
+    },
+    {
+      "case": "M25_QUAD_GE_ONE",
+      "m13": false,
+      "m24_mode": "SOURCE_WITNESS",
+      "nodes": 9,
+      "root_formula": "literal",
+      "status": "CLOSED"
+    },
+    {
+      "case": "M25_QUAD_LE_ONE",
+      "m13": false,
+      "m24_mode": "GLOBAL_INCLUDED",
+      "nodes": 9,
+      "root_formula": "literal",
+      "status": "CLOSED"
+    },
+    {
+      "case": "M25_QUAD_LE_ZERO",
+      "m13": false,
+      "m24_mode": "SOURCE_WITNESS",
+      "nodes": 9,
+      "root_formula": "literal",
+      "status": "CLOSED"
+    },
+    {
+      "case": "M25_UNBOUNDED_X",
+      "reason": "M15_TO_M22_REQUIRES_NONEMPTY_FINITE_CLOSED_X",
+      "status": "UNKNOWN"
+    }
+  ],
+  "schema": "agpm-m25-case-index-v1",
+  "summary": {
+    "cases": 31,
+    "certified": 28,
+    "closed": 24,
+    "conditional": 4,
+    "m24_modes": {
+      "GLOBAL_DISJOINT": 4,
+      "GLOBAL_INCLUDED": 3,
+      "SOURCE_WITNESS": 8
+    },
+    "native_modes": {
+      "AND_INTRO": 15,
+      "ASSUME_M15": 28,
+      "CONCORDANCE": 46,
+      "IMPLIES_INTRO": 24,
+      "M13_NATIVE": 9,
+      "M13_TO_M15": 9,
+      "M15_NATIVE": 28,
+      "M15_TO_M22": 28,
+      "M22_NATIVE": 22,
+      "M24_NATIVE": 15,
+      "MODUS_PONENS": 22
+    },
+    "unknown": 3
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "1": {
+    "angles": 1440,
+    "discrete_min_translation_slack": 0.0036505614505738366,
+    "optimized_min_translation_slack": 0.0036070059739706332,
+    "best_theta": 1.9190685442968505,
+    "translation_xy": [
+      0.19290360062018744,
+      -0.13903104591766796
+    ]
+  },
+  "-1": {
+    "angles": 1440,
+    "discrete_min_translation_slack": 0.0037746825972177003,
+    "optimized_min_translation_slack": 0.0037387837748287557,
+    "best_theta": 1.2398207311535243,
+    "translation_xy": [
+      -0.17072033239353868,
+      -0.14427009059707932
+    ]
+  },
+  "warning": "Numerical LP only. Proof requires independent_checker.py exact orientation cover."
+}

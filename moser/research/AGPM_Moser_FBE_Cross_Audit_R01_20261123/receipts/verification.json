@@ -1,0 +1,34 @@
+{
+  "verdict": "CERTIFIED_ALL_O2_E2_UNSAT",
+  "source_commit": "52e685637cc859ca5f9f4efd7ba26aca8807b7d4",
+  "curve_segments": 4,
+  "curve_total_arclength": "1/1",
+  "hull_area_exact": "50485813/200000000",
+  "positive_dyadic_leaves": 27,
+  "chart_counts": {
+    "mirror_1_chart_1": 5,
+    "mirror_1_chart_-1": 9,
+    "mirror_-1_chart_1": 8,
+    "mirror_-1_chart_-1": 5
+  },
+  "maxdepth": 5,
+  "smallest_normalized_margin_lb": "12730145041361/57102508985600000",
+  "smallest_normalized_margin_lb_approx": 0.00022293495097686975,
+  "robust_outer_Hausdorff_epsilon_lb_exact": "1157285912851/2530447741486080",
+  "robust_outer_Hausdorff_epsilon_lb_approx": 0.00045734432443617654,
+  "simple_certified_epsilon": "1/3000",
+  "unit_tests": {
+    "passed": 18,
+    "failed": 0,
+    "output": "receipts/unittest_output.txt"
+  },
+  "independent_numerical_LP_secondary": "data/independent_scipy_lp.json",
+  "finite_certificate": "data/all_se2_unsat_certificate.json",
+  "type": "mathematical_proof_certificate_checked_by_standalone_fraction_checker",
+  "no_publication_claim": true,
+  "unresolved": [
+    "Exact Moser global optimum",
+    "full curve-universality of any revised FBE shape",
+    "Lean kernel certification"
+  ]
+}

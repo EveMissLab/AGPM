@@ -1,0 +1,1 @@
+{"mode":"UNIFORM_WITNESS","source":{"base_atoms":[],"base_axes":[["-1","1"],["-1","1"]],"grid_axes":[["-1","0","1"],["-1","0","1"]],"schema":"agpm-m23-parametric-fiber-source-v1","source_id":"UNIFORM_CROSSING_2D","z_atoms":[{"a":[[1,0,"1"]],"b":[],"op":"le"},{"a":[[0,1,"-1"]],"b":[],"op":"le"}],"z_interval":["-2","2"]},"witness":"0"}

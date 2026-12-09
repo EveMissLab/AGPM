@@ -1,0 +1,58 @@
+{
+  "constraints": [
+    {
+      "bound": "0",
+      "coeffs": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "bound": "0",
+      "coeffs": [
+        "0",
+        "-1"
+      ]
+    }
+  ],
+  "dimension": 2,
+  "points": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1"
+    ]
+  ],
+  "projection_chain": [
+    {
+      "matrix": [
+        [
+          "1",
+          "0"
+        ]
+      ],
+      "name": "stage_1"
+    }
+  ],
+  "schema": "agpm-m13-geometry-source-v1",
+  "scope": "DECLARED_FINITE_SET",
+  "source_id": "FINITE_NONINJECTIVE",
+  "target": [
+    {
+      "bound": "0",
+      "coeffs": [
+        "1"
+      ]
+    },
+    {
+      "bound": "0",
+      "coeffs": [
+        "-1"
+      ]
+    }
+  ],
+  "theory": "FINITE_RATIONAL"
+}

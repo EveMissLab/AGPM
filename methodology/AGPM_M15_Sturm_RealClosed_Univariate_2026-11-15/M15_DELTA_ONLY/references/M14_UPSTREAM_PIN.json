@@ -1,0 +1,34 @@
+{
+  "forbidden_ancestors": {
+    "MOSER_W4": "1223e802e18687463ba71b98fca960d49a69f537",
+    "RH_R20": "c2405e8fbdbc041ccfcf04f88d9ddd3d4fe6f2ce"
+  },
+  "formal_proof_checked": false,
+  "grh_proved": false,
+  "m13_parent_commit": "13e8dbbe6e1483a26d220d7ed5fcb748988b4c67",
+  "parent_branch": "feat/agpm-m14-semialgebraic-proof-gateway",
+  "parent_commit": "7a62526c8a4f621ca07e3a66f3a2dceaedb71290",
+  "pinned_files_sha256": {
+    "AGPM_M14_Semialgebraic_Proof_Gateway_2026-11-15/M14_DELTA_ONLY/docs/M14_EXECUTABLE_CONTRACT.md": "08951151b19c9e04843875f02a272e5957af4fbc1481c6ff00375496451b73b2",
+    "AGPM_M14_Semialgebraic_Proof_Gateway_2026-11-15/M14_DELTA_ONLY/paper/AGPM_M14_半代數幾何與非線性全域證書_正式UTF8.md": "22dfc75e2ad24f4603debc8461ab5b3b1c81db202b551bb527da66b16651fd6d",
+    "AGPM_M14_Semialgebraic_Proof_Gateway_2026-11-15/M14_DELTA_ONLY/references/M13_UPSTREAM_PIN.json": "df92fb9a7628373edcd11db9aa7cef6e92327ba9d2d9a08e7bf998a81976454e",
+    "AGPM_M14_Semialgebraic_Proof_Gateway_2026-11-15/M14_DELTA_ONLY/src/agpm_m14/arith.py": "e99604ef1d9abb1e4c6faaaa25c166e846e773b645b8b5bb0f308ffa68dc6dbc",
+    "AGPM_M14_Semialgebraic_Proof_Gateway_2026-11-15/M14_DELTA_ONLY/src/agpm_m14/independent_checker.py": "f816f1dbb9b133fc7cfb892499aaa02d0cd64359cfd88c8df0f7ba2c917108ba",
+    "AGPM_M14_Semialgebraic_Proof_Gateway_2026-11-15/M14_DELTA_ONLY/src/agpm_m14/producer.py": "189a907123e53eff5a60ebcfc9580b336ec07649e9db51604a9659e43a0ea036",
+    "AGPM_M14_Semialgebraic_Proof_Gateway_2026-11-15/SHA256_MANIFEST.json": "c1f8348dd296abf491e45824addf4e8ce1a56327e73061a9a7f9905aca557b6b",
+    "AGPM_M14_Semialgebraic_Proof_Gateway_2026-11-15/verify_release.py": "7341f1efed37efb20e57a842ac92da9207ab628b29e86a405d89c4cee907d231"
+  },
+  "pinned_original_fixtures_sha256": {
+    "AGPM_M14_Semialgebraic_Proof_Gateway_2026-11-15/M14_DELTA_ONLY/fixtures/identity_nonnegative_halfline.json": "a6816cf7ca24ca0be8f392573d476d3965d41c8b5aa3890b92d84ccd665b2bb5",
+    "AGPM_M14_Semialgebraic_Proof_Gateway_2026-11-15/M14_DELTA_ONLY/fixtures/inclusion_counterexample.json": "d26b923fe9beef57d548ad1e1004db3992056246ba513a9245547c1ecca7871f",
+    "AGPM_M14_Semialgebraic_Proof_Gateway_2026-11-15/M14_DELTA_ONLY/fixtures/interval_preordering_product.json": "7f7446c2dae544efe36d110a6f1e2a3ce4f3aa6320f6e2032c4e3a082683ecaa",
+    "AGPM_M14_Semialgebraic_Proof_Gateway_2026-11-15/M14_DELTA_ONLY/fixtures/nonlinear_witness.json": "ec53195cd63afadde171752ef1f0fdd92abda70a811d0678f3744f0be1dcebb4",
+    "AGPM_M14_Semialgebraic_Proof_Gateway_2026-11-15/M14_DELTA_ONLY/fixtures/quadratic_disjoint.json": "e8d16277888ed0e72cb923f582cb1fb78e1d744ccaa9d8db64e945c7fc493fcb",
+    "AGPM_M14_Semialgebraic_Proof_Gateway_2026-11-15/M14_DELTA_ONLY/fixtures/source_already_inconsistent.json": "7333fbeeb926f7ad34d8517f3b8621b8626fc44c9592dc49c04bce22b07396cc",
+    "AGPM_M14_Semialgebraic_Proof_Gateway_2026-11-15/M14_DELTA_ONLY/fixtures/unbounded_cubic.json": "649821483ca3aee2a6c32d6d578cef0d81424e380ce563775ab4e67fb943869c",
+    "AGPM_M14_Semialgebraic_Proof_Gateway_2026-11-15/M14_DELTA_ONLY/fixtures/weighted_global_sos.json": "3a14d94a7ce47251ba0b307873503746a11c7e985ef6d0c5123b74a70c236465"
+  },
+  "rh_proved": false,
+  "schema": "agpm-m15-m14-source-pin-v1",
+  "upstream_repository": "kakon77777-commits/AGPM"
+}

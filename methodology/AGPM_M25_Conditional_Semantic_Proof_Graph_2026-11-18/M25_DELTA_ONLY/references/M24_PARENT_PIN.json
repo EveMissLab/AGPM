@@ -1,0 +1,225 @@
+{
+  "m23_parent": "8154257dc567b3ca9f8195c2afa4c8a699ec0416",
+  "m24_original_manifest_entries": 65,
+  "parent_commit": "46144a6bcf695b1b91702a38b354898630812162",
+  "schema": "agpm-m25-m24-parent-pin-v1",
+  "vendor_files": [
+    {
+      "bytes": 78,
+      "parent_path": "AGPM_M24_CrossDomain_Proof_Graph_2026-11-18/M24_DELTA_ONLY/src/agpm_m24/__init__.py",
+      "sha256": "b39c34a2e210d88930237d51304233fb0ecba44842e9a8d56fcc50096e5aa7b8",
+      "source": "M24_PINNED",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m24/__init__.py"
+    },
+    {
+      "bytes": 8421,
+      "parent_path": "AGPM_M24_CrossDomain_Proof_Graph_2026-11-18/M24_DELTA_ONLY/src/agpm_m24/independent_checker.py",
+      "sha256": "5e8559a28f8f9aef2ed6688c2d37ac61f1b626defb50149aced24cd659cbd332",
+      "source": "M24_PINNED",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m24/independent_checker.py"
+    },
+    {
+      "bytes": 4523,
+      "parent_path": "AGPM_M24_CrossDomain_Proof_Graph_2026-11-18/M24_DELTA_ONLY/src/agpm_m24/producer.py",
+      "sha256": "fccc34fda596075f13e4b785c6d4ba5d6a616141bab356c1eb40b4b6159ba1fe",
+      "source": "M24_PINNED",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m24/producer.py"
+    },
+    {
+      "bytes": 3560,
+      "parent_path": "AGPM_M24_CrossDomain_Proof_Graph_2026-11-18/M24_DELTA_ONLY/src/agpm_m24/semantics.py",
+      "sha256": "56557e79ae2651ff4b90c4d7aa156c7ef50566ea9fda7714b77bd8eacb99ca82",
+      "source": "M24_PINNED",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m24/semantics.py"
+    },
+    {
+      "bytes": 72,
+      "parent_path": "AGPM_M24_CrossDomain_Proof_Graph_2026-11-18/M24_DELTA_ONLY/vendor/agpm_m20/__init__.py",
+      "sha256": "dbf1e7f3447a15fd2ab46d5bcbd810534cbfccef571412d71d031668bfd2df35",
+      "source": "M24_PINNED",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m20/__init__.py"
+    },
+    {
+      "bytes": 8213,
+      "parent_path": "AGPM_M24_CrossDomain_Proof_Graph_2026-11-18/M24_DELTA_ONLY/vendor/agpm_m20/algebra.py",
+      "sha256": "b5c55f3397534198f38a26ae8179fa074175460ef83ea0c767fb9301649c0c8c",
+      "source": "M24_PINNED",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m20/algebra.py"
+    },
+    {
+      "bytes": 10020,
+      "parent_path": "AGPM_M24_CrossDomain_Proof_Graph_2026-11-18/M24_DELTA_ONLY/vendor/agpm_m20/independent_checker.py",
+      "sha256": "932995b9fb65240db2e32c5b0b7e13bde307c599619604611850810e60c0262f",
+      "source": "M24_PINNED",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m20/independent_checker.py"
+    },
+    {
+      "bytes": 4683,
+      "parent_path": "AGPM_M24_CrossDomain_Proof_Graph_2026-11-18/M24_DELTA_ONLY/vendor/agpm_m20/producer.py",
+      "sha256": "4a32729ef910b912d0c9654f386b5846c4f5e3e2fc89fc66f25964eab9149d44",
+      "source": "M24_PINNED",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m20/producer.py"
+    },
+    {
+      "bytes": 2678,
+      "parent_path": "AGPM_M24_CrossDomain_Proof_Graph_2026-11-18/M24_DELTA_ONLY/vendor/agpm_m20/projection.py",
+      "sha256": "a19107282c6d5eb2f31a83fdcdf2c1f21fa0333a460a56c50254656eb7f2be81",
+      "source": "M24_PINNED",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m20/projection.py"
+    },
+    {
+      "bytes": 3503,
+      "parent_path": "AGPM_M24_CrossDomain_Proof_Graph_2026-11-18/M24_DELTA_ONLY/vendor/agpm_m20/source.py",
+      "sha256": "6abc85d4beae9b59df897bbe5635524426ac5150a412c85b3b2493d5d039b6da",
+      "source": "M24_PINNED",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m20/source.py"
+    },
+    {
+      "bytes": 63,
+      "parent_path": "AGPM_M24_CrossDomain_Proof_Graph_2026-11-18/M24_DELTA_ONLY/vendor/agpm_m21/__init__.py",
+      "sha256": "0d7d344e9f92065ef6c53b862bd5bced26e5288de1e76fbedef6654e0b9add9d",
+      "source": "M24_PINNED",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m21/__init__.py"
+    },
+    {
+      "bytes": 9763,
+      "parent_path": "AGPM_M24_CrossDomain_Proof_Graph_2026-11-18/M24_DELTA_ONLY/vendor/agpm_m21/independent_checker.py",
+      "sha256": "a61152acd21bc24ed766f0da74f303d1b3653628a42131ce96184d045d8c0b2a",
+      "source": "M24_PINNED",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m21/independent_checker.py"
+    },
+    {
+      "bytes": 7503,
+      "parent_path": "AGPM_M24_CrossDomain_Proof_Graph_2026-11-18/M24_DELTA_ONLY/vendor/agpm_m21/producer.py",
+      "sha256": "02c79d1b5f3d941d7a3798b7844a81b7881e21bf11c0f5100f60c1c29dae4c6a",
+      "source": "M24_PINNED",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m21/producer.py"
+    },
+    {
+      "bytes": 7864,
+      "parent_path": "AGPM_M24_CrossDomain_Proof_Graph_2026-11-18/M24_DELTA_ONLY/vendor/agpm_m21/quad_field.py",
+      "sha256": "373871d863af8be4864f9e07eb248ce03427626a1fc31368938267fe6f27bb8f",
+      "source": "M24_PINNED",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m21/quad_field.py"
+    },
+    {
+      "bytes": 0,
+      "parent_path": "AGPM_M24_CrossDomain_Proof_Graph_2026-11-18/M24_DELTA_ONLY/vendor/agpm_m22/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "M24_PINNED",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m22/__init__.py"
+    },
+    {
+      "bytes": 3861,
+      "parent_path": "AGPM_M24_CrossDomain_Proof_Graph_2026-11-18/M24_DELTA_ONLY/vendor/agpm_m22/factors.py",
+      "sha256": "0366d62a8def0ac0b7407fa39b4c8c067a5d9ea01b6e0fe8b787c7456ccb505b",
+      "source": "M24_PINNED",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m22/factors.py"
+    },
+    {
+      "bytes": 9266,
+      "parent_path": "AGPM_M24_CrossDomain_Proof_Graph_2026-11-18/M24_DELTA_ONLY/vendor/agpm_m22/field.py",
+      "sha256": "04e9325afdf165f351a15adf7bed9b5bb85236b71c7e85c59d882d96c2fc8018",
+      "source": "M24_PINNED",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m22/field.py"
+    },
+    {
+      "bytes": 10800,
+      "parent_path": "AGPM_M24_CrossDomain_Proof_Graph_2026-11-18/M24_DELTA_ONLY/vendor/agpm_m22/independent_checker.py",
+      "sha256": "6fa0096c91212e8761495bd9971af02db3514741ae6f1e46719d0288f5e28704",
+      "source": "M24_PINNED",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m22/independent_checker.py"
+    },
+    {
+      "bytes": 8635,
+      "parent_path": "AGPM_M24_CrossDomain_Proof_Graph_2026-11-18/M24_DELTA_ONLY/vendor/agpm_m22/producer.py",
+      "sha256": "dad0ff321d935298a1e4320fd583031d9c88762ac9c97a66f44d3c89af51cea9",
+      "source": "M24_PINNED",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m22/producer.py"
+    },
+    {
+      "bytes": 99,
+      "parent_path": "AGPM_M24_CrossDomain_Proof_Graph_2026-11-18/M24_DELTA_ONLY/vendor/agpm_m23/__init__.py",
+      "sha256": "138ca8505dd260828649b9cb071ce0cd0f5b5d09c6c57ee0bbd802093133445e",
+      "source": "M24_PINNED",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m23/__init__.py"
+    },
+    {
+      "bytes": 7173,
+      "parent_path": "AGPM_M24_CrossDomain_Proof_Graph_2026-11-18/M24_DELTA_ONLY/vendor/agpm_m23/independent_checker.py",
+      "sha256": "ed2406f00bdb9808b9f6ff1d0f48446e30b93291a92f784bdb314b725fe2883d",
+      "source": "M24_PINNED",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m23/independent_checker.py"
+    },
+    {
+      "bytes": 5858,
+      "parent_path": "AGPM_M24_CrossDomain_Proof_Graph_2026-11-18/M24_DELTA_ONLY/vendor/agpm_m23/poly.py",
+      "sha256": "32e9c9af32d6f274eec2dde7e4fc2bf55eb286820f4e9dce9c63fde7549a0ee5",
+      "source": "M24_PINNED",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m23/poly.py"
+    },
+    {
+      "bytes": 5483,
+      "parent_path": "AGPM_M24_CrossDomain_Proof_Graph_2026-11-18/M24_DELTA_ONLY/vendor/agpm_m23/producer.py",
+      "sha256": "c7f4a61ac3a2c1a25fb99e1dd48e25ecff45e25f3f0b4f93ef99be18776c9330",
+      "source": "M24_PINNED",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m23/producer.py"
+    },
+    {
+      "bytes": 118,
+      "parent_path": "AGPM_M13_Geometric_Proof_Gateway_2026-11-15/M13_DELTA_ONLY/src/agpm_m13/__init__.py",
+      "sha256": "49b10a97bc1acaa1dc4574c82c27ddb8fecba88b90f0f512e531bc4c821111c8",
+      "source": "M13_HISTORICAL",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m13/__init__.py"
+    },
+    {
+      "bytes": 8772,
+      "parent_path": "AGPM_M13_Geometric_Proof_Gateway_2026-11-15/M13_DELTA_ONLY/src/agpm_m13/independent_checker.py",
+      "sha256": "cef48ada205981c7b157af232679665c786a46537a07a09f83c57459760b48e5",
+      "source": "M13_HISTORICAL",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m13/independent_checker.py"
+    },
+    {
+      "bytes": 3092,
+      "parent_path": "AGPM_M13_Geometric_Proof_Gateway_2026-11-15/M13_DELTA_ONLY/src/agpm_m13/producer.py",
+      "sha256": "1157dbf4134469a471b3b53431fc0377a684b696e1f96f95e6fa76afbc079c47",
+      "source": "M13_HISTORICAL",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m13/producer.py"
+    },
+    {
+      "bytes": 86,
+      "parent_path": "AGPM_M15_Sturm_RealClosed_Univariate_2026-11-15/M15_DELTA_ONLY/src/agpm_m15/__init__.py",
+      "sha256": "6c00d9b9279c4fb3a4cceb61fcc8001f3858267ca5e7904f38b1262bb35cac8b",
+      "source": "M15_HISTORICAL",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m15/__init__.py"
+    },
+    {
+      "bytes": 3874,
+      "parent_path": "AGPM_M15_Sturm_RealClosed_Univariate_2026-11-15/M15_DELTA_ONLY/src/agpm_m15/adapter_checker.py",
+      "sha256": "f7961d594f57d1a4fd30650306ba48dbb44ec8f963f05130891b11e3b345cce9",
+      "source": "M15_HISTORICAL",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m15/adapter_checker.py"
+    },
+    {
+      "bytes": 3060,
+      "parent_path": "AGPM_M15_Sturm_RealClosed_Univariate_2026-11-15/M15_DELTA_ONLY/src/agpm_m15/adapter_m14.py",
+      "sha256": "ba70198acf658b6a75651d93d3e24055c4ebbecfac3ac156a29035cc34d7d447",
+      "source": "M15_HISTORICAL",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m15/adapter_m14.py"
+    },
+    {
+      "bytes": 12248,
+      "parent_path": "AGPM_M15_Sturm_RealClosed_Univariate_2026-11-15/M15_DELTA_ONLY/src/agpm_m15/independent_checker.py",
+      "sha256": "94d17b034b5a7658f801ce761949d97060f3b8e77e122b1e3b7db24fef845b04",
+      "source": "M15_HISTORICAL",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m15/independent_checker.py"
+    },
+    {
+      "bytes": 9445,
+      "parent_path": "AGPM_M15_Sturm_RealClosed_Univariate_2026-11-15/M15_DELTA_ONLY/src/agpm_m15/producer.py",
+      "sha256": "f361c947b499a8b1770cda834afe80e4fe991be4df2d86b02783a9fc8fe63c00",
+      "source": "M15_HISTORICAL",
+      "vendor_path": "M25_DELTA_ONLY/vendor/agpm_m15/producer.py"
+    }
+  ]
+}

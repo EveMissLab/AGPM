@@ -1,0 +1,23 @@
+{
+  "schema": "agpm-moser-w7-examples-v1",
+  "cases": [
+    {
+      "id": "complete_eight_facet_descent",
+      "parent_source_sha256": "9915954fe6d5c742de6a0b5e4568dac5162e1383bc5336c1300aa1e0ff93e9b5",
+      "parent_certificate_sha256": "1295e338cd9036d5e8e911768e01dae52e90fa1fdb9225f6f5fb4050a42de521",
+      "offset_denominator": 8192,
+      "max_moves": 384,
+      "max_offset_steps": 96,
+      "search_policy": "GREEDY_EXACT_AREA_EIGHT_FACET_FIXED_W5_POSES"
+    },
+    {
+      "id": "budget_24_eight_facet_descent",
+      "parent_source_sha256": "9915954fe6d5c742de6a0b5e4568dac5162e1383bc5336c1300aa1e0ff93e9b5",
+      "parent_certificate_sha256": "1295e338cd9036d5e8e911768e01dae52e90fa1fdb9225f6f5fb4050a42de521",
+      "offset_denominator": 8192,
+      "max_moves": 24,
+      "max_offset_steps": 96,
+      "search_policy": "GREEDY_EXACT_AREA_EIGHT_FACET_FIXED_W5_POSES"
+    }
+  ]
+}

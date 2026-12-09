@@ -1,0 +1,226 @@
+{
+  "method": "SYMPY_RESULTANT_AND_REAL_ROOT_COUNT_OPTIONAL_NOT_TRUSTED",
+  "records": [
+    {
+      "id": "ALL_OR_NEGATION",
+      "real_critical_roots": 1,
+      "resultant_pairs_checked": 0
+    },
+    {
+      "id": "BILINEAR_POSITIVE_EXISTS",
+      "real_critical_roots": 1,
+      "resultant_pairs_checked": 1
+    },
+    {
+      "id": "BILINEAR_POSITIVE_FORALL",
+      "real_critical_roots": 1,
+      "resultant_pairs_checked": 1
+    },
+    {
+      "id": "BOUNDED_PARABOLA_BAND",
+      "real_critical_roots": 4,
+      "resultant_pairs_checked": 16
+    },
+    {
+      "id": "BOUNDED_UNIVERSAL_FALSE",
+      "real_critical_roots": 2,
+      "resultant_pairs_checked": 9
+    },
+    {
+      "id": "BOUNDED_UNIVERSAL_TRUE",
+      "real_critical_roots": 3,
+      "resultant_pairs_checked": 4
+    },
+    {
+      "id": "CLOSED_X_INCLUDES_ZERO",
+      "real_critical_roots": 2,
+      "resultant_pairs_checked": 0
+    },
+    {
+      "id": "CLOSED_Y_INCLUDES_ZERO",
+      "real_critical_roots": 0,
+      "resultant_pairs_checked": 9
+    },
+    {
+      "id": "HALF_OPEN_X_LEFT",
+      "real_critical_roots": 2,
+      "resultant_pairs_checked": 0
+    },
+    {
+      "id": "IDENTICAL_RESULTANT",
+      "real_critical_roots": 0,
+      "resultant_pairs_checked": 4
+    },
+    {
+      "id": "IRRATIONAL_PAIR_CROSS",
+      "real_critical_roots": 2,
+      "resultant_pairs_checked": 4
+    },
+    {
+      "id": "IRRATIONAL_Y_INTERCEPT",
+      "real_critical_roots": 0,
+      "resultant_pairs_checked": 1
+    },
+    {
+      "id": "NEGATED_TAUTOLOGY",
+      "real_critical_roots": 0,
+      "resultant_pairs_checked": 0
+    },
+    {
+      "id": "NEGATIVE_SQUARE_EMPTY",
+      "real_critical_roots": 1,
+      "resultant_pairs_checked": 0
+    },
+    {
+      "id": "NO_REAL_PAIR_INTERSECTION",
+      "real_critical_roots": 0,
+      "resultant_pairs_checked": 4
+    },
+    {
+      "id": "NO_X_ZERO_WITH_XY_ONE",
+      "real_critical_roots": 1,
+      "resultant_pairs_checked": 1
+    },
+    {
+      "id": "NONNULLIFIED_X_SECTION",
+      "real_critical_roots": 1,
+      "resultant_pairs_checked": 1
+    },
+    {
+      "id": "NONRATIONAL_X_ZERO",
+      "real_critical_roots": 2,
+      "resultant_pairs_checked": 0
+    },
+    {
+      "id": "NONZERO_X_AND_X_ZERO",
+      "real_critical_roots": 1,
+      "resultant_pairs_checked": 0
+    },
+    {
+      "id": "NULLIFIED_X_SECTION",
+      "real_critical_roots": 1,
+      "resultant_pairs_checked": 1
+    },
+    {
+      "id": "OPEN_X_EXCLUDES_ZERO",
+      "real_critical_roots": 2,
+      "resultant_pairs_checked": 0
+    },
+    {
+      "id": "OPEN_Y_EXCLUDES_ZERO",
+      "real_critical_roots": 0,
+      "resultant_pairs_checked": 9
+    },
+    {
+      "id": "PARABOLA_EQUALITY_BAND",
+      "real_critical_roots": 0,
+      "resultant_pairs_checked": 4
+    },
+    {
+      "id": "PARABOLA_EXISTS",
+      "real_critical_roots": 0,
+      "resultant_pairs_checked": 1
+    },
+    {
+      "id": "PARABOLA_FORALL",
+      "real_critical_roots": 0,
+      "resultant_pairs_checked": 1
+    },
+    {
+      "id": "PARABOLA_SEPARATED_BANDS",
+      "real_critical_roots": 0,
+      "resultant_pairs_checked": 4
+    },
+    {
+      "id": "PARABOLA_STRICT_CONTRADICTION",
+      "real_critical_roots": 0,
+      "resultant_pairs_checked": 4
+    },
+    {
+      "id": "QUADRATIC_LINEAR_INTERSECTION",
+      "real_critical_roots": 2,
+      "resultant_pairs_checked": 4
+    },
+    {
+      "id": "RATIONAL_CURVE_CROSS",
+      "real_critical_roots": 2,
+      "resultant_pairs_checked": 4
+    },
+    {
+      "id": "RATIONAL_CURVE_CROSS_ALL",
+      "real_critical_roots": 2,
+      "resultant_pairs_checked": 4
+    },
+    {
+      "id": "RATIONAL_PARABOLIC_GAP",
+      "real_critical_roots": 0,
+      "resultant_pairs_checked": 4
+    },
+    {
+      "id": "RATIONAL_PARABOLIC_OVERLAP",
+      "real_critical_roots": 0,
+      "resultant_pairs_checked": 4
+    },
+    {
+      "id": "TRIPLE_CURVE_INTERSECTION",
+      "real_critical_roots": 1,
+      "resultant_pairs_checked": 9
+    },
+    {
+      "id": "X2_PLUS_1_NEGATIVE",
+      "real_critical_roots": 0,
+      "resultant_pairs_checked": 0
+    },
+    {
+      "id": "X2_PLUS_1_POSITIVE",
+      "real_critical_roots": 0,
+      "resultant_pairs_checked": 0
+    },
+    {
+      "id": "X_SPLIT_HALF_LINE",
+      "real_critical_roots": 2,
+      "resultant_pairs_checked": 0
+    },
+    {
+      "id": "X_SPLIT_NARROW",
+      "real_critical_roots": 2,
+      "resultant_pairs_checked": 0
+    },
+    {
+      "id": "X_SQUARE_PLUS_TWO_FORALL",
+      "real_critical_roots": 0,
+      "resultant_pairs_checked": 0
+    },
+    {
+      "id": "XY_ZERO_AXES",
+      "real_critical_roots": 1,
+      "resultant_pairs_checked": 1
+    },
+    {
+      "id": "Y_CLOSED_UPPER",
+      "real_critical_roots": 0,
+      "resultant_pairs_checked": 9
+    },
+    {
+      "id": "Y_CONFLICT_AT_ZERO",
+      "real_critical_roots": 1,
+      "resultant_pairs_checked": 4
+    },
+    {
+      "id": "Y_HALF_OPEN_UPPER",
+      "real_critical_roots": 0,
+      "resultant_pairs_checked": 9
+    },
+    {
+      "id": "ZERO_ALWAYS_FALSE",
+      "real_critical_roots": 0,
+      "resultant_pairs_checked": 0
+    },
+    {
+      "id": "ZERO_ALWAYS_TRUE",
+      "real_critical_roots": 0,
+      "resultant_pairs_checked": 0
+    }
+  ],
+  "schema": "agpm-m16-optional-cas-audit-v1"
+}

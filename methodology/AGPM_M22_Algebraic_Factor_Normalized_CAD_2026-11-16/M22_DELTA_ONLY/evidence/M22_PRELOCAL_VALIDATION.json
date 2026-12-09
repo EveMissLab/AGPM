@@ -1,0 +1,22 @@
+{
+  "bsd_proved": false,
+  "date": "2026-11-16",
+  "full_windows_tests_expected": 2594,
+  "general_cad": false,
+  "github_modified_here": false,
+  "grh_proved": false,
+  "independent_source_receipts": 54,
+  "lean_coq_checked": false,
+  "legacy_recovered_unknown": 4,
+  "model_platform": "Linux",
+  "model_python": "3.13.5",
+  "model_stress_only": "FALSIFICATION_NOT_PROOF",
+  "new_route_algebraic_x": 7,
+  "new_route_cells": 424,
+  "parent_full_history_tests_expected": 2454,
+  "rh_proved": false,
+  "schema": "agpm-m22-model-prelocal-acceptance-v1",
+  "unit_tests": 140,
+  "unit_tests_status": "PASS",
+  "windows_python_3145_executed_here": false
+}

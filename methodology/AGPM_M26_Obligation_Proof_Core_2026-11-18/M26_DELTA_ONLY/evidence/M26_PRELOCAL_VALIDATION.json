@@ -1,0 +1,30 @@
+{
+  "closed": 41,
+  "conditional": 2,
+  "core_nodes": 757,
+  "execution_status": "MODEL_CONTAINER_PRELOCAL_ONLY",
+  "fixed_cases": 43,
+  "full_nodes": 2150,
+  "git_commit_or_push_performed": false,
+  "independent_full_graphs_pass": 43,
+  "independent_standalone_exports_pass": 43,
+  "m26_tests_pass": 326,
+  "original_m25_tests_pass": 311,
+  "parent_commit": "947a6fe66ddb2b4a89751c7fc35e725d54c89c47",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "pruned_nodes": 1393,
+  "python": "3.13.5",
+  "rehashed_forged_graphs_rejected": 160,
+  "research_guards": {
+    "bsd": false,
+    "general_cad": false,
+    "global_shortest_proof": false,
+    "grh": false,
+    "lean_coq": false,
+    "rh": false
+  },
+  "scale_stress_graphs_pass": 30,
+  "schema": "agpm-m26-container-prelocal-validation-v1",
+  "source_byte_determinism": true,
+  "windows_3_14_5_history_validated": false
+}

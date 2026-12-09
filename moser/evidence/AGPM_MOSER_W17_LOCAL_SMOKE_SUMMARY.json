@@ -1,0 +1,22 @@
+{
+  "schema": "agpm-moser-w17-local-smoke-v1",
+  "date": "2026-11-18",
+  "run_environment": "Linux development container / Python stdlib",
+  "original_w15_windows_parent_replayed_here": false,
+  "original_w16_windows_parent_replayed_here": false,
+  "reference_w16_digest_rechecked": "ed35914a866e6dfd7e230951c200ce51af3eccad96c3a0fc89f1ea1a2b2732d3",
+  "reference_w17_digest": "90aaf5455a731c60a391423985798e7cef21ed9ac49968cc8bc76091e71e1632",
+  "w17_new_tests_passed": 91,
+  "w17_new_tests_total": 91,
+  "certificates_independently_accepted_conditional": 2,
+  "full_retained_source_paths": 677,
+  "old_area_exact": "103114548886277081952852569/28134997093449142307389440",
+  "new_area_exact": "32137833170313494029941386192311/10727884622640191943313887068160",
+  "rotation_safe_error_used": true,
+  "nonrotation_safe_candidate_rejected": true,
+  "new_moser_optimum_proved": false,
+  "competitive_moser_bound_proved": false,
+  "lean_coq_checked": false,
+  "windows_python_3145_verified": false,
+  "github_modified_here": false
+}

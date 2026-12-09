@@ -1,0 +1,54 @@
+test_randomized_farkas_scaling (test_m13_gateway.Differential.test_randomized_farkas_scaling) ... ok
+test_randomized_inclusion_slack (test_m13_gateway.Differential.test_randomized_inclusion_slack) ... ok
+test_randomized_injectivity_and_false_claims (test_m13_gateway.Differential.test_randomized_injectivity_and_false_claims) ... ok
+test_bad_hash (test_m13_gateway.FailClosed.test_bad_hash) ... ok
+test_extra_key (test_m13_gateway.FailClosed.test_extra_key) ... ok
+test_extra_proof (test_m13_gateway.FailClosed.test_extra_proof) ... ok
+test_fake_claim (test_m13_gateway.FailClosed.test_fake_claim) ... ok
+test_fake_formalization (test_m13_gateway.FailClosed.test_fake_formalization) ... ok
+test_fake_mode (test_m13_gateway.FailClosed.test_fake_mode) ... ok
+test_fake_real_points (test_m13_gateway.FailClosed.test_fake_real_points) ... ok
+test_fake_rh (test_m13_gateway.FailClosed.test_fake_rh) ... ok
+test_floating_coeff (test_m13_gateway.FailClosed.test_floating_coeff) ... ok
+test_floating_point (test_m13_gateway.FailClosed.test_floating_point) ... ok
+test_guards_integer_forgery (test_m13_gateway.FailClosed.test_guards_integer_forgery) ... ok
+test_hash_source_tamper (test_m13_gateway.FailClosed.test_hash_source_tamper) ... ok
+test_large_fraction (test_m13_gateway.FailClosed.test_large_fraction) ... ok
+test_missing_map (test_m13_gateway.FailClosed.test_missing_map) ... ok
+test_missing_target_row (test_m13_gateway.FailClosed.test_missing_target_row) ... ok
+test_negative_lambda (test_m13_gateway.FailClosed.test_negative_lambda) ... ok
+test_noncanonical_fraction (test_m13_gateway.FailClosed.test_noncanonical_fraction) ... ok
+test_strict_inequality_rejected (test_m13_gateway.FailClosed.test_strict_inequality_rejected) ... ok
+test_tamper_with_matching_digest_insufficient (test_m13_gateway.FailClosed.test_tamper_with_matching_digest_insufficient) ... ok
+test_unbounded_claim_rejected (test_m13_gateway.FailClosed.test_unbounded_claim_rejected) ... ok
+test_unrecognized_geometry (test_m13_gateway.FailClosed.test_unrecognized_geometry) ... ok
+test_wrong_dimension (test_m13_gateway.FailClosed.test_wrong_dimension) ... ok
+test_wrong_lambda (test_m13_gateway.FailClosed.test_wrong_lambda) ... ok
+test_wrong_scope (test_m13_gateway.FailClosed.test_wrong_scope) ... ok
+test_zero_margin (test_m13_gateway.FailClosed.test_zero_margin) ... ok
+test_duplicate_points (test_m13_gateway.Finite.test_duplicate_points) ... ok
+test_empty_points (test_m13_gateway.Finite.test_empty_points) ... ok
+test_equality_fake (test_m13_gateway.Finite.test_equality_fake) ... ok
+test_fake_image_full (test_m13_gateway.Finite.test_fake_image_full) ... ok
+test_fake_saturated (test_m13_gateway.Finite.test_fake_saturated) ... ok
+test_fake_witness (test_m13_gateway.Finite.test_fake_witness) ... ok
+test_nonboolean_numeric_field (test_m13_gateway.Finite.test_nonboolean_numeric_field) ... ok
+test_nonint_witness (test_m13_gateway.Finite.test_nonint_witness) ... ok
+test_wrong_domain_mode (test_m13_gateway.Finite.test_wrong_domain_mode) ... ok
+test_all_reference_cases (test_m13_gateway.Good.test_all_reference_cases) ... ok
+test_exact_source_digest (test_m13_gateway.Good.test_exact_source_digest) ... ok
+test_infinite_vs_finite (test_m13_gateway.Good.test_infinite_vs_finite) ... ok
+test_injective_audit (test_m13_gateway.Good.test_injective_audit) ... ok
+test_partial_collision_not_full_source (test_m13_gateway.Good.test_partial_collision_not_full_source) ... ok
+test_source_bits (test_m13_gateway.Good.test_source_bits) ... ok
+test_bad_bound (test_m13_gateway.Inclusion.test_bad_bound) ... ok
+test_bad_multiplier_sign (test_m13_gateway.Inclusion.test_bad_multiplier_sign) ... ok
+test_bad_row_count (test_m13_gateway.Inclusion.test_bad_row_count) ... ok
+test_bad_witness (test_m13_gateway.Inclusion.test_bad_witness) ... ok
+test_good (test_m13_gateway.Inclusion.test_good) ... ok
+test_invalid_algebra (test_m13_gateway.Inclusion.test_invalid_algebra) ... ok
+
+----------------------------------------------------------------------
+Ran 49 tests in 0.042s
+
+OK

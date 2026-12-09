@@ -1,0 +1,26 @@
+{
+  "schema": "agpm-moser-kt-r01-cases-v1",
+  "cases": [
+    {
+      "case_id": "v_fan_4_delta_1_16",
+      "family_mode": "v_fan_4",
+      "delta": "1/16",
+      "rho": "1/4",
+      "samples_per_segment": 4
+    },
+    {
+      "case_id": "v_fan_4_delta_1_32",
+      "family_mode": "v_fan_4",
+      "delta": "1/32",
+      "rho": "1/4",
+      "samples_per_segment": 6
+    },
+    {
+      "case_id": "mixed_8_delta_1_16",
+      "family_mode": "mixed_8",
+      "delta": "1/16",
+      "rho": "1/4",
+      "samples_per_segment": 4
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "agpm-moser-w11-source-cases-v1",
+  "cases": [
+    {
+      "id": "complete_61_cayley_quadratic",
+      "parent_w10_replay_sha256": "133130ae77d3a17adf0aed80e7e61395737c59923ee2122eb63ce1d8ccd39358",
+      "angle_grid_denominator": 8,
+      "added_angle_radius_exact": "1/16384",
+      "uniform_erosion_denominator": 65536,
+      "uniform_erosion_steps": 87,
+      "max_paths": 1089,
+      "probe_next_erosion": true,
+      "search_policy": "FIRST_CERTIFIED_ENVELOPE_THEN_EXACT_QUADRATIC_REPLAY"
+    },
+    {
+      "id": "budget_40_cayley_quadratic",
+      "parent_w10_replay_sha256": "133130ae77d3a17adf0aed80e7e61395737c59923ee2122eb63ce1d8ccd39358",
+      "angle_grid_denominator": 8,
+      "added_angle_radius_exact": "1/16384",
+      "uniform_erosion_denominator": 65536,
+      "uniform_erosion_steps": 87,
+      "max_paths": 40,
+      "probe_next_erosion": false,
+      "search_policy": "FIRST_CERTIFIED_ENVELOPE_THEN_EXACT_QUADRATIC_REPLAY"
+    }
+  ]
+}

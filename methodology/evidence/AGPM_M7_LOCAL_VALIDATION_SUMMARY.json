@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-11",
+  "github_actions_used": false,
+  "github_remote_modified": false,
+  "lean_coq_run": false,
+  "m0_m6_previous_tests": 246,
+  "m7_accepted_proofs": 20,
+  "m7_accepted_unknown": 10,
+  "m7_added_tests": 68,
+  "m7_checker_imports_producer": false,
+  "m7_receipt_result": "PASS",
+  "m7_replay_receipts": 30,
+  "previous_source_python_file_alterations": [],
+  "previous_source_python_files_unchanged": 37,
+  "python_environment": "container Linux standard Python; Windows Python 3.14 not run here",
+  "rh_grh_proof_claim": false,
+  "schema": "agpm-m7-local-validation-summary-v1",
+  "total_unit_tests": 314,
+  "unit_test_result": "PASS",
+  "windows_python314_local_external": "PENDING"
+}

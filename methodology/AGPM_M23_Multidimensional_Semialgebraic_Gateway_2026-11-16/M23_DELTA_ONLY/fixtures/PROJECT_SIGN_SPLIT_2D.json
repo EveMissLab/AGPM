@@ -1,0 +1,1 @@
+{"mode":"PROJECT","source":{"base_atoms":[],"base_axes":[["-1","1"],["-1","1"]],"grid_axes":[["-1","0","1"],["-1","0","1"]],"schema":"agpm-m23-parametric-fiber-source-v1","source_id":"PROJECT_SIGN_SPLIT_2D","z_atoms":[{"a":[[1,0,"1"]],"b":[[0,0,"-1"]],"op":"lt"},{"a":[[0,1,"-1"]],"b":[],"op":"le"}],"z_interval":["-2","3"]},"witness":null}

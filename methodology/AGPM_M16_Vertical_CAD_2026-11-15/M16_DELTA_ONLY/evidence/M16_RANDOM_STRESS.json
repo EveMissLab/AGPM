@@ -1,0 +1,11 @@
+{
+  "accepted": 313,
+  "checker_acceptance_and_forged_opposite_rejection": 313,
+  "random_seed": 20261115,
+  "rational_grid_points_tested": 25353,
+  "schema": "agpm-m16-deterministic-falsification-v1",
+  "sources": 350,
+  "true_results": 136,
+  "trust_status": "FALSIFICATION_ONLY_NOT_PROOF_OF_CAD",
+  "unknown": 37
+}

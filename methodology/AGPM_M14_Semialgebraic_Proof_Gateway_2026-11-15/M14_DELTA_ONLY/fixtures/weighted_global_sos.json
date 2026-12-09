@@ -1,0 +1,66 @@
+{
+  "receipt": {
+    "claim": "ALL_SOURCE_FEASIBLE_POINTS_PROJECT_INTO_TARGET",
+    "mode": "GLOBAL_INCLUDED",
+    "proof": {
+      "derivations": [
+        [
+          {
+            "squares": [
+              {
+                "poly": [
+                  {
+                    "coeff": "1",
+                    "exp": [
+                      1
+                    ]
+                  }
+                ],
+                "weight": "3/2"
+              }
+            ],
+            "subset": []
+          }
+        ]
+      ]
+    },
+    "schema": "agpm-m14-semi-proof-receipt-v1",
+    "scope_guards": {
+      "bsd_proved": false,
+      "complete_quantifier_elimination": false,
+      "general_nonlinear_theorem": false,
+      "grh_proved": false,
+      "lean_coq_checked": false,
+      "rh_proved": false
+    },
+    "source_sha256": "c19669cc75e14158f74d05a47a5afe28a05de3a646aeaab58d96ab5fb8c6a653"
+  },
+  "source": {
+    "dimension": 1,
+    "projection": [
+      [
+        {
+          "coeff": "1",
+          "exp": [
+            1
+          ]
+        }
+      ]
+    ],
+    "schema": "agpm-m14-semi-source-v1",
+    "scope": "ALL_REAL_VECTORS",
+    "source_constraints": [],
+    "source_id": "WEIGHTED_SOS",
+    "target_constraints": [
+      [
+        {
+          "coeff": "3/2",
+          "exp": [
+            2
+          ]
+        }
+      ]
+    ],
+    "theory": "REAL_SEMIALGEBRAIC"
+  }
+}

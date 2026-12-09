@@ -1,0 +1,32 @@
+{
+  "limits": {
+    "no_main_merge": true,
+    "no_rh_import": true,
+    "original_M16_rational_root_policy_preserved": true,
+    "upstream_not_overwritten": true
+  },
+  "m15_parent_commit": "cc696fda121b3dd6aa5a0e0fcb7b703eebb1908c",
+  "pinned_files_sha256": {
+    "AGPM_M15_Sturm_RealClosed_Univariate_2026-11-15/M15_DELTA_ONLY/docs/M15_EXECUTABLE_CONTRACT.md": "e95cf5dcded7636ecec269fb2403441524c6a2435134f66d1f932998af8bd804",
+    "AGPM_M15_Sturm_RealClosed_Univariate_2026-11-15/M15_DELTA_ONLY/src/agpm_m15/independent_checker.py": "94d17b034b5a7658f801ce761949d97060f3b8e77e122b1e3b7db24fef845b04",
+    "AGPM_M15_Sturm_RealClosed_Univariate_2026-11-15/M15_DELTA_ONLY/src/agpm_m15/producer.py": "f361c947b499a8b1770cda834afe80e4fe991be4df2d86b02783a9fc8fe63c00",
+    "AGPM_M15_Sturm_RealClosed_Univariate_2026-11-15/verify_release.py": "ba054403adc6ee321240ca9814d45b1c56ebb92e734ad4bd7bd90c09b44a82c1",
+    "AGPM_M16_Vertical_CAD_2026-11-15/M16_DELTA_ONLY/docs/M16_EXECUTABLE_CONTRACT.md": "4658a85e5668aca4898372e0b81eb062e0d64d6ca887a584682eb483bc249536",
+    "AGPM_M16_Vertical_CAD_2026-11-15/M16_DELTA_ONLY/evidence/M16_REFERENCE_RECEIPTS.json": "7365634683384c32a772d06a6222eef4ae033b797a4aa5b3341f2b1e84048aa3",
+    "AGPM_M16_Vertical_CAD_2026-11-15/M16_DELTA_ONLY/fixtures/irrational_pair_cross.json": "9f7861dc57428588b135a3f5f0e6e6eb96c9ebf0e0c9a536b44ae3d7120bc0fd",
+    "AGPM_M16_Vertical_CAD_2026-11-15/M16_DELTA_ONLY/fixtures/nonrational_x_zero.json": "5f5d3c9e12152011667eba8ea7f944955625814e183945fa813305780d642f21",
+    "AGPM_M16_Vertical_CAD_2026-11-15/M16_DELTA_ONLY/src/agpm_m16/independent_checker.py": "d30b6812edbb11781a843c26c26a0f6c27edf09e4e75f685dcf062d6d589e435",
+    "AGPM_M16_Vertical_CAD_2026-11-15/M16_DELTA_ONLY/src/agpm_m16/producer.py": "7eac54dbeb4d5dbfcc1b899d900fdf32670391330baf3f1c2dfa2600cc6fcaf2",
+    "AGPM_M16_Vertical_CAD_2026-11-15/verify_release.py": "176bb494f06a651b1c8662e079187baf85eb99d7640e6675380cce659ad5e729"
+  },
+  "schema": "agpm-m17-frozen-upstream-pin-v1",
+  "upstream_branch": "feat/agpm-m16-vertical-affine-cad",
+  "upstream_commit": "8c7c479e5f51c35463c543242ffda8ea13967eb9",
+  "upstream_repo": "kakon77777-commits/AGPM",
+  "vendor_copies": {
+    "M15_CHECKER": "src/agpm_m17/_m15_checker_ref.py",
+    "M15_PRODUCER": "src/agpm_m17/_m15_producer_ref.py",
+    "M16_CHECKER": "src/agpm_m17/_m16_checker_ref.py",
+    "M16_PRODUCER": "src/agpm_m17/_m16_producer_ref.py"
+  }
+}

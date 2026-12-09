@@ -1,0 +1,70 @@
+{
+  "receipt": {
+    "claim": "EXPLICIT_RATIONAL_SOURCE_POINT_OUTSIDE_TARGET",
+    "mode": "INCLUSION_COUNTEREXAMPLE",
+    "proof": {
+      "source_point": [
+        "0"
+      ]
+    },
+    "schema": "agpm-m14-semi-proof-receipt-v1",
+    "scope_guards": {
+      "bsd_proved": false,
+      "complete_quantifier_elimination": false,
+      "general_nonlinear_theorem": false,
+      "grh_proved": false,
+      "lean_coq_checked": false,
+      "rh_proved": false
+    },
+    "source_sha256": "337835edd4a6122b24825c931fcab42e449304faaef9a87563ad4899ab758bf9"
+  },
+  "source": {
+    "dimension": 1,
+    "projection": [
+      [
+        {
+          "coeff": "1",
+          "exp": [
+            2
+          ]
+        }
+      ]
+    ],
+    "schema": "agpm-m14-semi-source-v1",
+    "scope": "ALL_REAL_VECTORS",
+    "source_constraints": [
+      [
+        {
+          "coeff": "1",
+          "exp": [
+            0
+          ]
+        },
+        {
+          "coeff": "-1",
+          "exp": [
+            2
+          ]
+        }
+      ]
+    ],
+    "source_id": "NONLINEAR_POINT",
+    "target_constraints": [
+      [
+        {
+          "coeff": "-1/4",
+          "exp": [
+            0
+          ]
+        },
+        {
+          "coeff": "1",
+          "exp": [
+            1
+          ]
+        }
+      ]
+    ],
+    "theory": "REAL_SEMIALGEBRAIC"
+  }
+}

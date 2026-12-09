@@ -1,0 +1,1 @@
+{"mode":"PROJECT","source":{"base_atoms":[{"op":"le","p":[[0,0,0,"-4"],[0,0,2,"1"],[0,2,0,"1"],[2,0,0,"1"]]}],"base_axes":[["-1","1"],["-1","1"],["-1","1"]],"grid_axes":[["-1","0","1"],["-1","0","1"],["-1","0","1"]],"schema":"agpm-m23-parametric-fiber-source-v1","source_id":"PROJECT_ONLY_BASE_3D","z_atoms":[],"z_interval":["0","2"]},"witness":null}

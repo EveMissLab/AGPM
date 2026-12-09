@@ -1,0 +1,1 @@
+{"atoms":[{"coeffs":[["2","0","-1"],["0"],["0"],["0"],["1"]],"relation":"="}],"domain":{"x":{"lower":"0","lower_closed":true,"upper":"2","upper_closed":true},"y":{"lower":"0","lower_closed":false,"upper":"1","upper_closed":true}},"formula":{"atom":0},"quantifier":"EXISTS","schema":"agpm-m20-higher-fiber-source-v1","source_id":"IRR_QUARTIC_OPEN_Y_ZERO","variables":["x","y"]}

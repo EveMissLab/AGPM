@@ -1,0 +1,269 @@
+{
+  "execution_status": "MODEL_CONTAINER_PRELOCAL_ONLY",
+  "files": [
+    {
+      "bytes": 1766,
+      "path": "M20_DELTA_ONLY/docs/GEOMETRIC_DOMAIN_GAP_LEDGER.md",
+      "sha256": "908c243fd7fbb49f0f2ce239c00e51057409acc55aead08e3ac33dacc56650ae"
+    },
+    {
+      "bytes": 6012,
+      "path": "M20_DELTA_ONLY/docs/M20_EXECUTABLE_CONTRACT.md",
+      "sha256": "ff53b2704a98b3353d96a7c240e2b226119fadf475adbd6a19d2097cc75c25c6"
+    },
+    {
+      "bytes": 1899,
+      "path": "M20_DELTA_ONLY/docs/WINDOWS_LOCAL_ACCEPTANCE.md",
+      "sha256": "9eba6850d6d930ee599a90a63356a00acc58ef376199145e434db96438500e6f"
+    },
+    {
+      "bytes": 368,
+      "path": "M20_DELTA_ONLY/evidence/M20_CASE_INDEX.json",
+      "sha256": "c5f05489f664b533950d0ac3309482d8ce14649313f9f3485e081655dd33601d"
+    },
+    {
+      "bytes": 205,
+      "path": "M20_DELTA_ONLY/evidence/M20_OPTIONAL_SYMPY_AUDIT.json",
+      "sha256": "443ccf8661d6da3f77364160cd6b9e8f67756a21edf1dcceae3c2030fdf81d8d"
+    },
+    {
+      "bytes": 3315,
+      "path": "M20_DELTA_ONLY/evidence/M20_PRELOCAL_VALIDATION.json",
+      "sha256": "17bf898035e11349c448bd83c2b8102f036386a25aacfff137e1f35dd9634453"
+    },
+    {
+      "bytes": 56985,
+      "path": "M20_DELTA_ONLY/evidence/M20_REFERENCE_RECEIPTS.json",
+      "sha256": "a129a078e5f03e8f39f836e1e63c2135864fc6c51f49ebbb82f7c2db7ea78e52"
+    },
+    {
+      "bytes": 210,
+      "path": "M20_DELTA_ONLY/evidence/M20_STRESS_FALSIFICATION.json",
+      "sha256": "b300dfcc5f8740469ea68b6d38fc19b57622d9b576671f3d88d8dc6f0ee4cd58"
+    },
+    {
+      "bytes": 99,
+      "path": "M20_DELTA_ONLY/evidence/M20_UNIT_TEST_LOG.txt",
+      "sha256": "6db50ea166e931188b8915437411560c8bef56d6076071bee21a433113c5be9e"
+    },
+    {
+      "bytes": 375,
+      "path": "M20_DELTA_ONLY/fixtures/CUBIC_FORALL_FALSE.json",
+      "sha256": "89d8bf5748b05a146295507489307d37fdce849c571d4febc25d2aa2c85e387a"
+    },
+    {
+      "bytes": 385,
+      "path": "M20_DELTA_ONLY/fixtures/CUBIC_FORALL_POSITIVE_Y_NONNEG.json",
+      "sha256": "9577a764f020da379ff445d316de5b3d652f75d9e112e35bd0daba21f6fd2ab7"
+    },
+    {
+      "bytes": 439,
+      "path": "M20_DELTA_ONLY/fixtures/CUBIC_INTERSECT_Y_MINUS_ONE.json",
+      "sha256": "34e26e99f0bb774afac8524167dc96b57e14628f35a90b148e0f172a218dd0ea"
+    },
+    {
+      "bytes": 434,
+      "path": "M20_DELTA_ONLY/fixtures/CUBIC_INTERSECT_Y_ONE.json",
+      "sha256": "669fc8f15dd81461f7178130ab91e0e9aada37560e95b82ed75794eb0b36465a"
+    },
+    {
+      "bytes": 371,
+      "path": "M20_DELTA_ONLY/fixtures/CUBIC_NOT_EQ_ALL.json",
+      "sha256": "2d77285ef8b2a5a8dc8be96c815fb8d91706e5f943e54bd8be38f75abd893930"
+    },
+    {
+      "bytes": 393,
+      "path": "M20_DELTA_ONLY/fixtures/CUBIC_REPEATED_GENERIC_UNKNOWN.json",
+      "sha256": "94fb69509c1928c36dc0f343fbbede631545447cd8d32a5fd24d869e9a266ea0"
+    },
+    {
+      "bytes": 440,
+      "path": "M20_DELTA_ONLY/fixtures/CUBIC_X_CONSTRAINED_IMPOSSIBLE.json",
+      "sha256": "c88c938cac37c56d46e37b174c438a603a8815cf48fb37a2d2821da427fabb94"
+    },
+    {
+      "bytes": 370,
+      "path": "M20_DELTA_ONLY/fixtures/CUBIC_Y3_EQ_2.json",
+      "sha256": "d1ebb8292fe7716f1a895b33cf3c07b4a26b6f898220fefec12fc742a0554754"
+    },
+    {
+      "bytes": 377,
+      "path": "M20_DELTA_ONLY/fixtures/CUBIC_Y3_MINUS_X.json",
+      "sha256": "5b50d8708fb144b74aff285d527701b2c9a779a6db78e958f17beaf6065bea86"
+    },
+    {
+      "bytes": 382,
+      "path": "M20_DELTA_ONLY/fixtures/QUARTIC_ALGEBRAIC_Y.json",
+      "sha256": "17c7999fc51e43f72df677158e16b3773b8aa51605e0ceecd320cee712a1d7dd"
+    },
+    {
+      "bytes": 463,
+      "path": "M20_DELTA_ONLY/fixtures/QUARTIC_AND_CUBIC_RATIONAL_CROSS.json",
+      "sha256": "36f7c67667265b917a11f57cd516e0e6e88267ac594519ddc2c60371514ee14f"
+    },
+    {
+      "bytes": 388,
+      "path": "M20_DELTA_ONLY/fixtures/QUARTIC_CRITICAL_DOMAIN_EDGE.json",
+      "sha256": "ae1bc41db66b90717e10b8f83ff3bbb0c13d8d5c015e61dc4638ac216b6a228e"
+    },
+    {
+      "bytes": 393,
+      "path": "M20_DELTA_ONLY/fixtures/QUARTIC_DEGREE_DROP_AT_ZERO.json",
+      "sha256": "521c296a3b35e5c97789900e8549def6e43fe7a5cd0ca4e649550ca485676091"
+    },
+    {
+      "bytes": 389,
+      "path": "M20_DELTA_ONLY/fixtures/QUARTIC_FORALL_NOT_LE_ONE.json",
+      "sha256": "79cb3a06e9d7db287e15b2e5a1016b1400fb40d318b62c7c39f590451c5ba89e"
+    },
+    {
+      "bytes": 393,
+      "path": "M20_DELTA_ONLY/fixtures/QUARTIC_FORALL_POSITIVE.json",
+      "sha256": "f19d0396d869babc0cb542b154bbf9725d1a0b029a458533d6e2ae1275b0bef9"
+    },
+    {
+      "bytes": 399,
+      "path": "M20_DELTA_ONLY/fixtures/QUARTIC_IRRATIONAL_X_UNKNOWN.json",
+      "sha256": "2bd79a9c7393a73c811a0851b395d8ff59e125832bc141da799a3166d4f12f57"
+    },
+    {
+      "bytes": 382,
+      "path": "M20_DELTA_ONLY/fixtures/QUARTIC_NO_REAL_ROOT.json",
+      "sha256": "814b5256edcd4f6e700b69ab96e38174e7fbad3a93b988ec2941d127a933f376"
+    },
+    {
+      "bytes": 469,
+      "path": "M20_DELTA_ONLY/fixtures/QUARTIC_SHARED_GENERIC_UNKNOWN.json",
+      "sha256": "595ea922b02ed41cdf9018de713ce6183d55b638f1fb8a6d54e427046d66b225"
+    },
+    {
+      "bytes": 430,
+      "path": "M20_DELTA_ONLY/fixtures/QUARTIC_STRICT_OR.json",
+      "sha256": "c453d5cd6c99e141142c939b3d14077aa5e70e124d9092ab5c06e60e394f1733"
+    },
+    {
+      "bytes": 385,
+      "path": "M20_DELTA_ONLY/fixtures/QUARTIC_Y4_MINUS_X.json",
+      "sha256": "f47bd8e5a76901018d7b5b2e92022946946692feca7436666d1f7c5a5799dd9c"
+    },
+    {
+      "bytes": 437,
+      "path": "M20_DELTA_ONLY/fixtures/X_ONLY_NULLIFICATION_WITH_CUBIC.json",
+      "sha256": "1277c6e423cc9066399d20c441ecf7d48816281a7a301ffa8fc4b176c8071c9b"
+    },
+    {
+      "bytes": 25865,
+      "path": "M20_DELTA_ONLY/paper/AGPM_M20_高次纖維一般化次結果式與精確CAD證書_正式UTF8.md",
+      "sha256": "3e3c895f6611da84f232b762465034eb2f7ec78bdd3b040b735f2a29324a78ca"
+    },
+    {
+      "bytes": 2509,
+      "path": "M20_DELTA_ONLY/references/M19_ORIGINAL_SOURCE_PIN.json",
+      "sha256": "9e530637ce8f21dc778e081f86d1a1f07cad1b42dd765dbf3f760f2db512c2a3"
+    },
+    {
+      "bytes": 2295,
+      "path": "M20_DELTA_ONLY/scripts/build_reference.py",
+      "sha256": "990854524531cdf3256f793b0651b7b3f18e38603c446212333f56a76c6f309c"
+    },
+    {
+      "bytes": 670,
+      "path": "M20_DELTA_ONLY/scripts/check_determinism.py",
+      "sha256": "b1555582a15b7974521b36e3f2d32ad0bfc45ef5ad29b6caf935687bc7889218"
+    },
+    {
+      "bytes": 1641,
+      "path": "M20_DELTA_ONLY/scripts/check_independent.py",
+      "sha256": "ef9085014a61e7c7c30be27eded966acef9ceca99560fe6801e227d7fc3f1c68"
+    },
+    {
+      "bytes": 508,
+      "path": "M20_DELTA_ONLY/scripts/check_stress.py",
+      "sha256": "08bda1e1a5ba4fdc726bb832d576db80512e1539f459aa967a742663d334c60f"
+    },
+    {
+      "bytes": 2664,
+      "path": "M20_DELTA_ONLY/scripts/generate_fixtures.py",
+      "sha256": "347d332e45ff500ee606ee30c6d359afb7fedb6e3d3d42292090d9f69ebe62d9"
+    },
+    {
+      "bytes": 1954,
+      "path": "M20_DELTA_ONLY/scripts/optional_sympy_audit.py",
+      "sha256": "89a4d18a8a5dc70188bbdea9f19391d63dd5172e9b5511c1a534ba9500e73514"
+    },
+    {
+      "bytes": 6079,
+      "path": "M20_DELTA_ONLY/scripts/run_local_validation.ps1",
+      "sha256": "fbae4f0dc9f2e6859e51c0432bfd480aa8f7fef7467f3dda58ad6ef12e1ff2e8"
+    },
+    {
+      "bytes": 2848,
+      "path": "M20_DELTA_ONLY/scripts/stress_falsification.py",
+      "sha256": "08b10a0ccbdfcd3c76dfcc08f7107c8af05d1e539517d6325f6d530e3afc02a4"
+    },
+    {
+      "bytes": 1626,
+      "path": "M20_DELTA_ONLY/scripts/verify_parent.py",
+      "sha256": "fe538e522c45d8845a6ae4b3b232e46ce308cd7808126e29684e3a4f1f2bcbdb"
+    },
+    {
+      "bytes": 72,
+      "path": "M20_DELTA_ONLY/src/agpm_m20/__init__.py",
+      "sha256": "dbf1e7f3447a15fd2ab46d5bcbd810534cbfccef571412d71d031668bfd2df35"
+    },
+    {
+      "bytes": 8213,
+      "path": "M20_DELTA_ONLY/src/agpm_m20/algebra.py",
+      "sha256": "b5c55f3397534198f38a26ae8179fa074175460ef83ea0c767fb9301649c0c8c"
+    },
+    {
+      "bytes": 10020,
+      "path": "M20_DELTA_ONLY/src/agpm_m20/independent_checker.py",
+      "sha256": "932995b9fb65240db2e32c5b0b7e13bde307c599619604611850810e60c0262f"
+    },
+    {
+      "bytes": 4683,
+      "path": "M20_DELTA_ONLY/src/agpm_m20/producer.py",
+      "sha256": "4a32729ef910b912d0c9654f386b5846c4f5e3e2fc89fc66f25964eab9149d44"
+    },
+    {
+      "bytes": 2678,
+      "path": "M20_DELTA_ONLY/src/agpm_m20/projection.py",
+      "sha256": "a19107282c6d5eb2f31a83fdcdf2c1f21fa0333a460a56c50254656eb7f2be81"
+    },
+    {
+      "bytes": 3503,
+      "path": "M20_DELTA_ONLY/src/agpm_m20/source.py",
+      "sha256": "6abc85d4beae9b59df897bbe5635524426ac5150a412c85b3b2493d5d039b6da"
+    },
+    {
+      "bytes": 3247,
+      "path": "M20_DELTA_ONLY/tests/test_m20_arithmetic.py",
+      "sha256": "b8a2d4666bcf2edb85d92671feca90484adc453fb4159795c50f2c965bd3528e"
+    },
+    {
+      "bytes": 7233,
+      "path": "M20_DELTA_ONLY/tests/test_m20_sources.py",
+      "sha256": "3797ee46834dab8cc756c300d4d7dc6381ad6bf962bac806d4e991c341b97f57"
+    },
+    {
+      "bytes": 2792,
+      "path": "README.md",
+      "sha256": "6fc65d8edc7ac3013ddd58a3eb7e74b536716870889a7ef1a8f33b2246b7b405"
+    },
+    {
+      "bytes": 3248,
+      "path": "verify_release.py",
+      "sha256": "12cc03c44314fb706e546ae3820383ffa4f79893db013ac0c964c6bac7163e27"
+    }
+  ],
+  "parent_commit": "e38901a5b547b27e3724bf1da5de27d0a27f4ad1",
+  "schema": "agpm-m20-add-only-release-v1",
+  "scope": {
+    "bsd_proved": false,
+    "general_cad": false,
+    "grh_proved": false,
+    "lean_coq_checked": false,
+    "rh_proved": false
+  }
+}

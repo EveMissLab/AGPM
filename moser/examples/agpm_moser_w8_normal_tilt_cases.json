@@ -1,0 +1,23 @@
+{
+  "schema": "agpm-moser-w8-examples-v1",
+  "cases": [
+    {
+      "id": "complete_rational_normal_tilt_descent",
+      "parent_w7_replay_sha256": "c4a78d19abb1035534eec6d2e50769738ff7c208055dd496f3449e16a78412b3",
+      "parent_w7_main_certificate_sha256": "4ec9921a46786c9b6d0f31c083334a79db5a879ce836fefc59638b5a14fafbb8",
+      "tilt_denominator": 32768,
+      "max_moves": 64,
+      "max_abs_tilt_steps": 48,
+      "search_policy": "GREEDY_EXACT_AREA_SIGNED_NORMAL_TILTS_FIXED_RHS"
+    },
+    {
+      "id": "budget_4_rational_normal_tilt_descent",
+      "parent_w7_replay_sha256": "c4a78d19abb1035534eec6d2e50769738ff7c208055dd496f3449e16a78412b3",
+      "parent_w7_main_certificate_sha256": "4ec9921a46786c9b6d0f31c083334a79db5a879ce836fefc59638b5a14fafbb8",
+      "tilt_denominator": 32768,
+      "max_moves": 4,
+      "max_abs_tilt_steps": 48,
+      "search_policy": "GREEDY_EXACT_AREA_SIGNED_NORMAL_TILTS_FIXED_RHS"
+    }
+  ]
+}

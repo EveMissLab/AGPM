@@ -1,0 +1,14 @@
+{
+  "budget_skipped": 13,
+  "certified": 29,
+  "forged_opposite_rejected": 29,
+  "general_cad": false,
+  "kind": "FALSIFICATION_ONLY_NOT_A_PROOF",
+  "rational_points_checked": 2315,
+  "rh_proved": false,
+  "schema": "agpm-m18-stress-falsification-v1",
+  "seed": 20261116,
+  "total_sources": 45,
+  "true_certificates": 16,
+  "unknown": 3
+}

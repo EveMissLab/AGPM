@@ -1,0 +1,512 @@
+{
+  "assumption_ledger": [],
+  "export_sha256": "17abfcf7d6720ed61803f6555cc12cc459c74932eee4b9b19b0c7524f8a83ec6",
+  "method": "M25_NATIVE_SEQUENT_DAG_FIXED_PREMISE_REPLAYABLE_CORE",
+  "minimality": "EXACT_FIXED_DEPENDENCY_ANCESTOR_CLOSURE",
+  "nodes": [
+    {
+      "claim": {
+        "formula": {
+          "parts": [
+            {
+              "quantifier": "EXISTS",
+              "source_sha256": "1d33fdc2766d57bf06f17828a918f1b39483a787be55b81521d9931cca3950f3",
+              "system": "M22",
+              "tag": "literal",
+              "value": true
+            },
+            {
+              "quantifier": "EXISTS",
+              "source_sha256": "aef415590accee3003eccaa1df43d10c18791d8fca228b1a72815f273512cfe8",
+              "system": "M15",
+              "tag": "literal",
+              "value": true
+            }
+          ],
+          "tag": "and"
+        },
+        "open_assumptions": [
+          "SEED::H"
+        ]
+      },
+      "deps": [],
+      "id": "SEED",
+      "params": null,
+      "payload": {
+        "graph_id": "M25_LE_ONE_CONDITIONAL_TRUE",
+        "graph_sha256": "6f9d28510af33ee3eeedb656e47a21b2de73effba6e3418229b15713828f1f79",
+        "method": "PINNED_M13_M15_M22_M24_TYPED_SEQUENT_DAG",
+        "nodes": [
+          {
+            "claim": {
+              "formula": {
+                "quantifier": "EXISTS",
+                "source_sha256": "aef415590accee3003eccaa1df43d10c18791d8fca228b1a72815f273512cfe8",
+                "system": "M15",
+                "tag": "literal",
+                "value": true
+              },
+              "open_assumptions": [
+                "H"
+              ]
+            },
+            "deps": [],
+            "id": "H",
+            "params": {
+              "source": {
+                "atoms": [
+                  {
+                    "coeffs": [
+                      "-1",
+                      "1"
+                    ],
+                    "relation": "<="
+                  }
+                ],
+                "domain": {
+                  "lower": "0",
+                  "lower_closed": true,
+                  "upper": "1",
+                  "upper_closed": true
+                },
+                "formula": {
+                  "atom": 0
+                },
+                "quantifier": "EXISTS",
+                "schema": "agpm-m15-univariate-source-v1",
+                "source_id": "M25_LE_ONE_CONDITIONAL_TRUE",
+                "variable": "x"
+              },
+              "value": true
+            },
+            "receipt": null,
+            "rule": "ASSUME_M15"
+          },
+          {
+            "claim": {
+              "formula": {
+                "quantifier": "EXISTS",
+                "source_sha256": "1d33fdc2766d57bf06f17828a918f1b39483a787be55b81521d9931cca3950f3",
+                "system": "M22",
+                "tag": "literal",
+                "value": true
+              },
+              "open_assumptions": [
+                "H"
+              ]
+            },
+            "deps": [
+              "H"
+            ],
+            "id": "T",
+            "params": {
+              "m15_source": {
+                "atoms": [
+                  {
+                    "coeffs": [
+                      "-1",
+                      "1"
+                    ],
+                    "relation": "<="
+                  }
+                ],
+                "domain": {
+                  "lower": "0",
+                  "lower_closed": true,
+                  "upper": "1",
+                  "upper_closed": true
+                },
+                "formula": {
+                  "atom": 0
+                },
+                "quantifier": "EXISTS",
+                "schema": "agpm-m15-univariate-source-v1",
+                "source_id": "M25_LE_ONE_CONDITIONAL_TRUE",
+                "variable": "x"
+              },
+              "target_source": {
+                "atoms": [
+                  {
+                    "coeffs": [
+                      [
+                        "-1",
+                        "1"
+                      ]
+                    ],
+                    "relation": "<="
+                  }
+                ],
+                "domain": {
+                  "x": {
+                    "lower": "0",
+                    "lower_closed": true,
+                    "upper": "1",
+                    "upper_closed": true
+                  },
+                  "y": {
+                    "lower": "0",
+                    "lower_closed": true,
+                    "upper": "1",
+                    "upper_closed": false
+                  }
+                },
+                "formula": {
+                  "atom": 0
+                },
+                "quantifier": "EXISTS",
+                "schema": "agpm-m20-higher-fiber-source-v1",
+                "source_id": "X25_M25_LE_ONE_CONDITIONAL_TRUE",
+                "variables": [
+                  "x",
+                  "y"
+                ]
+              }
+            },
+            "receipt": null,
+            "rule": "M15_TO_M22"
+          },
+          {
+            "claim": {
+              "formula": {
+                "quantifier": "EXISTS",
+                "source_sha256": "aef415590accee3003eccaa1df43d10c18791d8fca228b1a72815f273512cfe8",
+                "system": "M15",
+                "tag": "literal",
+                "value": true
+              },
+              "open_assumptions": []
+            },
+            "deps": [],
+            "id": "N15",
+            "params": null,
+            "receipt": {
+              "method": "SQUAREFREE_STURM_EXHAUSTIVE_REAL_LINE_SIGN_DECOMPOSITION",
+              "proof": {
+                "cells": [
+                  {
+                    "formula_truth": true,
+                    "in_domain": false,
+                    "kind": "open_gap",
+                    "sample": "-731/729",
+                    "signs": [
+                      -1,
+                      -1,
+                      1
+                    ]
+                  },
+                  {
+                    "formula_truth": true,
+                    "in_domain": true,
+                    "kind": "algebraic_root",
+                    "root_index": 0,
+                    "signs": [
+                      -1,
+                      0,
+                      1
+                    ]
+                  },
+                  {
+                    "formula_truth": true,
+                    "in_domain": true,
+                    "kind": "open_gap",
+                    "sample": "122/243",
+                    "signs": [
+                      -1,
+                      1,
+                      1
+                    ]
+                  },
+                  {
+                    "formula_truth": true,
+                    "in_domain": true,
+                    "kind": "algebraic_root",
+                    "root_index": 1,
+                    "signs": [
+                      0,
+                      1,
+                      0
+                    ]
+                  },
+                  {
+                    "formula_truth": false,
+                    "in_domain": false,
+                    "kind": "open_gap",
+                    "sample": "487/243",
+                    "signs": [
+                      1,
+                      1,
+                      -1
+                    ]
+                  }
+                ],
+                "global_squarefree": [
+                  "0",
+                  "-1",
+                  "1"
+                ],
+                "root_bound": "2",
+                "root_intervals": [
+                  {
+                    "left": "-2/729",
+                    "right": "2/243",
+                    "root_count": 1
+                  },
+                  {
+                    "left": "242/243",
+                    "right": "244/243",
+                    "root_count": 1
+                  }
+                ]
+              },
+              "result": {
+                "decisive_cell_index": 1,
+                "quantifier": "EXISTS",
+                "truth": true
+              },
+              "schema": "agpm-m15-sturm-receipt-v1",
+              "scope_guards": {
+                "bsd_proved": false,
+                "complete_multivariate_qe": false,
+                "external_solver_trusted": false,
+                "general_geometry_prover": false,
+                "grh_proved": false,
+                "lean_coq_checked": false,
+                "rh_proved": false
+              },
+              "source": {
+                "atoms": [
+                  {
+                    "coeffs": [
+                      "-1",
+                      "1"
+                    ],
+                    "relation": "<="
+                  }
+                ],
+                "domain": {
+                  "lower": "0",
+                  "lower_closed": true,
+                  "upper": "1",
+                  "upper_closed": true
+                },
+                "formula": {
+                  "atom": 0
+                },
+                "quantifier": "EXISTS",
+                "schema": "agpm-m15-univariate-source-v1",
+                "source_id": "M25_LE_ONE_CONDITIONAL_TRUE",
+                "variable": "x"
+              },
+              "source_sha256": "aef415590accee3003eccaa1df43d10c18791d8fca228b1a72815f273512cfe8"
+            },
+            "rule": "M15_NATIVE"
+          },
+          {
+            "claim": {
+              "formula": {
+                "parts": [
+                  {
+                    "quantifier": "EXISTS",
+                    "source_sha256": "1d33fdc2766d57bf06f17828a918f1b39483a787be55b81521d9931cca3950f3",
+                    "system": "M22",
+                    "tag": "literal",
+                    "value": true
+                  },
+                  {
+                    "quantifier": "EXISTS",
+                    "source_sha256": "aef415590accee3003eccaa1df43d10c18791d8fca228b1a72815f273512cfe8",
+                    "system": "M15",
+                    "tag": "literal",
+                    "value": true
+                  }
+                ],
+                "tag": "and"
+              },
+              "open_assumptions": [
+                "H"
+              ]
+            },
+            "deps": [
+              "T",
+              "N15"
+            ],
+            "id": "A",
+            "params": null,
+            "receipt": null,
+            "rule": "AND_INTRO"
+          }
+        ],
+        "parent_commit": "46144a6bcf695b1b91702a38b354898630812162",
+        "proof_status": "CONDITIONAL",
+        "root": "A",
+        "root_claim": {
+          "formula": {
+            "parts": [
+              {
+                "quantifier": "EXISTS",
+                "source_sha256": "1d33fdc2766d57bf06f17828a918f1b39483a787be55b81521d9931cca3950f3",
+                "system": "M22",
+                "tag": "literal",
+                "value": true
+              },
+              {
+                "quantifier": "EXISTS",
+                "source_sha256": "aef415590accee3003eccaa1df43d10c18791d8fca228b1a72815f273512cfe8",
+                "system": "M15",
+                "tag": "literal",
+                "value": true
+              }
+            ],
+            "tag": "and"
+          },
+          "open_assumptions": [
+            "H"
+          ]
+        },
+        "schema": "agpm-m25-conditional-semantic-proof-graph-v1",
+        "scope_guards": {
+          "arbitrary_semantic_translation": false,
+          "bsd_proved": false,
+          "complete_multivariate_qe": false,
+          "finite_sampling_is_proof": false,
+          "forall_exists_interchange": false,
+          "general_cad": false,
+          "grh_proved": false,
+          "lean_coq_checked": false,
+          "m13_m21_unified": false,
+          "rh_proved": false,
+          "source_hash_is_semantic_proof": false,
+          "unchecked_assumptions_promoted": false
+        }
+      },
+      "rule": "M25_NATIVE"
+    },
+    {
+      "claim": {
+        "formula": {
+          "parts": [
+            {
+              "quantifier": "EXISTS",
+              "source_sha256": "1d33fdc2766d57bf06f17828a918f1b39483a787be55b81521d9931cca3950f3",
+              "system": "M22",
+              "tag": "literal",
+              "value": true
+            },
+            {
+              "quantifier": "EXISTS",
+              "source_sha256": "aef415590accee3003eccaa1df43d10c18791d8fca228b1a72815f273512cfe8",
+              "system": "M15",
+              "tag": "literal",
+              "value": true
+            }
+          ],
+          "tag": "and"
+        },
+        "open_assumptions": [
+          "SEED::H"
+        ]
+      },
+      "deps": [
+        "SEED"
+      ],
+      "id": "J",
+      "params": null,
+      "payload": null,
+      "rule": "ALIAS"
+    },
+    {
+      "claim": {
+        "formula": {
+          "antecedent": {
+            "quantifier": "EXISTS",
+            "source_sha256": "aef415590accee3003eccaa1df43d10c18791d8fca228b1a72815f273512cfe8",
+            "system": "M15",
+            "tag": "literal",
+            "value": true
+          },
+          "consequent": {
+            "parts": [
+              {
+                "quantifier": "EXISTS",
+                "source_sha256": "1d33fdc2766d57bf06f17828a918f1b39483a787be55b81521d9931cca3950f3",
+                "system": "M22",
+                "tag": "literal",
+                "value": true
+              },
+              {
+                "quantifier": "EXISTS",
+                "source_sha256": "aef415590accee3003eccaa1df43d10c18791d8fca228b1a72815f273512cfe8",
+                "system": "M15",
+                "tag": "literal",
+                "value": true
+              }
+            ],
+            "tag": "and"
+          },
+          "tag": "implies"
+        },
+        "open_assumptions": []
+      },
+      "deps": [
+        "J"
+      ],
+      "id": "DISCHARGED",
+      "params": {
+        "assumption_id": "SEED::H"
+      },
+      "payload": null,
+      "rule": "IMPLIES_INTRO"
+    }
+  ],
+  "parent_commit": "947a6fe66ddb2b4a89751c7fc35e725d54c89c47",
+  "parent_graph_sha256": "e402ed13887fe5e5eaf8ceeb05240cd00f0eb887d583441e9d1db0d256ec7750",
+  "proof_status": "CLOSED",
+  "root": "DISCHARGED",
+  "root_claim": {
+    "formula": {
+      "antecedent": {
+        "quantifier": "EXISTS",
+        "source_sha256": "aef415590accee3003eccaa1df43d10c18791d8fca228b1a72815f273512cfe8",
+        "system": "M15",
+        "tag": "literal",
+        "value": true
+      },
+      "consequent": {
+        "parts": [
+          {
+            "quantifier": "EXISTS",
+            "source_sha256": "1d33fdc2766d57bf06f17828a918f1b39483a787be55b81521d9931cca3950f3",
+            "system": "M22",
+            "tag": "literal",
+            "value": true
+          },
+          {
+            "quantifier": "EXISTS",
+            "source_sha256": "aef415590accee3003eccaa1df43d10c18791d8fca228b1a72815f273512cfe8",
+            "system": "M15",
+            "tag": "literal",
+            "value": true
+          }
+        ],
+        "tag": "and"
+      },
+      "tag": "implies"
+    },
+    "open_assumptions": []
+  },
+  "schema": "agpm-m26-theorem-proof-core-export-v1",
+  "scope_guards": {
+    "arbitrary_m25_extension": false,
+    "bsd_proved": false,
+    "complete_multivariate_qe": false,
+    "conditional_promoted_to_closed": false,
+    "finite_sampling_is_proof": false,
+    "general_cad": false,
+    "global_shortest_proof": false,
+    "grh_proved": false,
+    "hash_is_semantic_proof": false,
+    "lean_coq_checked": false,
+    "rh_proved": false,
+    "semantic_minimum_assumptions": false
+  }
+}

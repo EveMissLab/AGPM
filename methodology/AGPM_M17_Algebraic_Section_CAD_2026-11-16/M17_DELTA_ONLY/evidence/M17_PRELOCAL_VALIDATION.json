@@ -1,0 +1,38 @@
+{
+  "accepted_m17_receipts": 56,
+  "date": "2026-11-16",
+  "environment": {
+    "platform": "linux",
+    "python": "3.13.5",
+    "windows_python_3145": "NOT_EXECUTED_IN_MODEL_ENVIRONMENT"
+  },
+  "limitations": {
+    "arbitrary_y_degree": false,
+    "bsd_proved": false,
+    "general_cad": false,
+    "general_qe": false,
+    "grh_proved": false,
+    "lean_coq": false,
+    "original_windows_script_executed": false,
+    "rh_proved": false
+  },
+  "m15_projection_root_crosschecks": 9,
+  "m16_original_cases": 44,
+  "m16_original_unknown_resolved": [
+    "irrational_pair_cross",
+    "nonrational_x_zero"
+  ],
+  "m16_supported_truth_parity": 42,
+  "m17_deterministic_byte_replay": "PASS",
+  "m17_independent_checker": "PASS",
+  "new_source_cases": 12,
+  "optional_sympy_count_crosschecks": 56,
+  "schema": "agpm-m17-prelocal-validation-v1",
+  "source_cases": 56,
+  "unit_and_adversarial_tests": 458,
+  "unit_test_result": "OK",
+  "upstream_original_M16_M15_replayed_on_user_Windows": "PENDING_USER_LOCAL_FULL_HISTORY",
+  "vendor_upstream_sha": "PASS",
+  "verified_real_projection_roots_per_case_sum": 65,
+  "verified_two_dimensional_cells_per_case_sum": 630
+}

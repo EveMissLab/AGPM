@@ -1,0 +1,239 @@
+{
+  "polygon": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "0"
+    ],
+    [
+      "1",
+      "1"
+    ],
+    [
+      "0",
+      "1"
+    ]
+  ],
+  "families": [
+    {
+      "id": "u_three_link_continuum",
+      "parameter_interval": [
+        "0",
+        "1"
+      ],
+      "base_point_affine": [
+        [
+          "1/8",
+          "0"
+        ],
+        [
+          "1/8",
+          "0"
+        ]
+      ],
+      "links": [
+        {
+          "unit_direction": [
+            "1",
+            "0"
+          ],
+          "length_affine": [
+            "1/4",
+            "1/8"
+          ]
+        },
+        {
+          "unit_direction": [
+            "0",
+            "1"
+          ],
+          "length_affine": [
+            "1/2",
+            "-1/8"
+          ]
+        },
+        {
+          "unit_direction": [
+            "-1",
+            "0"
+          ],
+          "length_affine": [
+            "1/4",
+            "0"
+          ]
+        }
+      ],
+      "placement_cells": [
+        {
+          "interval": [
+            "0",
+            "1/2"
+          ],
+          "motion": {
+            "cos": "1",
+            "sin": "0",
+            "handedness": 1,
+            "translation_affine": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0"
+              ]
+            ]
+          }
+        },
+        {
+          "interval": [
+            "1/2",
+            "1"
+          ],
+          "motion": {
+            "cos": "1",
+            "sin": "0",
+            "handedness": 1,
+            "translation_affine": [
+              [
+                "1/16",
+                "0"
+              ],
+              [
+                "0",
+                "0"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "rational_diagonal_continuum",
+      "parameter_interval": [
+        "0",
+        "1"
+      ],
+      "base_point_affine": [
+        [
+          "0",
+          "1/16"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "links": [
+        {
+          "unit_direction": [
+            "3/5",
+            "4/5"
+          ],
+          "length_affine": [
+            "1/2",
+            "1/8"
+          ]
+        },
+        {
+          "unit_direction": [
+            "4/5",
+            "-3/5"
+          ],
+          "length_affine": [
+            "1/2",
+            "-1/8"
+          ]
+        }
+      ],
+      "placement_cells": [
+        {
+          "interval": [
+            "0",
+            "1"
+          ],
+          "motion": {
+            "cos": "1",
+            "sin": "0",
+            "handedness": 1,
+            "translation_affine": [
+              [
+                "1/16",
+                "1/16"
+              ],
+              [
+                "1/8",
+                "0"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "reflected_rotated_continuum",
+      "parameter_interval": [
+        "0",
+        "1"
+      ],
+      "base_point_affine": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "links": [
+        {
+          "unit_direction": [
+            "1",
+            "0"
+          ],
+          "length_affine": [
+            "1/2",
+            "1/4"
+          ]
+        },
+        {
+          "unit_direction": [
+            "0",
+            "1"
+          ],
+          "length_affine": [
+            "1/2",
+            "-1/4"
+          ]
+        }
+      ],
+      "placement_cells": [
+        {
+          "interval": [
+            "0",
+            "1"
+          ],
+          "motion": {
+            "cos": "3/5",
+            "sin": "4/5",
+            "handedness": -1,
+            "translation_affine": [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "1/4",
+                "0"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

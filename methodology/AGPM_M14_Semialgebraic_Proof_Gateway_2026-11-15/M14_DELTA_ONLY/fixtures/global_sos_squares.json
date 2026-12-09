@@ -1,0 +1,87 @@
+{
+  "receipt": {
+    "claim": "ALL_SOURCE_FEASIBLE_POINTS_PROJECT_INTO_TARGET",
+    "mode": "GLOBAL_INCLUDED",
+    "proof": {
+      "derivations": [
+        [
+          {
+            "squares": [
+              {
+                "poly": [
+                  {
+                    "coeff": "1",
+                    "exp": [
+                      1,
+                      0
+                    ]
+                  }
+                ],
+                "weight": "1"
+              },
+              {
+                "poly": [
+                  {
+                    "coeff": "1",
+                    "exp": [
+                      0,
+                      1
+                    ]
+                  }
+                ],
+                "weight": "1"
+              }
+            ],
+            "subset": []
+          }
+        ]
+      ]
+    },
+    "schema": "agpm-m14-semi-proof-receipt-v1",
+    "scope_guards": {
+      "bsd_proved": false,
+      "complete_quantifier_elimination": false,
+      "general_nonlinear_theorem": false,
+      "grh_proved": false,
+      "lean_coq_checked": false,
+      "rh_proved": false
+    },
+    "source_sha256": "3e3abdc9e224c2ce726700a248987db2307aa550e73cacfe0391543ece68be97"
+  },
+  "source": {
+    "dimension": 2,
+    "projection": [
+      [
+        {
+          "coeff": "1",
+          "exp": [
+            0,
+            2
+          ]
+        },
+        {
+          "coeff": "1",
+          "exp": [
+            2,
+            0
+          ]
+        }
+      ]
+    ],
+    "schema": "agpm-m14-semi-source-v1",
+    "scope": "ALL_REAL_VECTORS",
+    "source_constraints": [],
+    "source_id": "GLOBAL_SOS_SQUARES",
+    "target_constraints": [
+      [
+        {
+          "coeff": "1",
+          "exp": [
+            1
+          ]
+        }
+      ]
+    ],
+    "theory": "REAL_SEMIALGEBRAIC"
+  }
+}

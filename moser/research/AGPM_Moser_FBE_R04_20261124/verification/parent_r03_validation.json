@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "verified_curves": 19,
+  "verified_distinct_pairs": 171,
+  "all_o2_farkas_unsat_vs_fbe_r02": {
+    "leaf_count": 35,
+    "target_area_exact": "121596105002089972485284429807207604344427713/477083797576214982719814278652203757727500000",
+    "global_l1_robust_eps_exact": "24525084642280731433260737429812363/70386400437137162053597091172489643000",
+    "strictly_above_1_over_3000": true
+  },
+  "fbe_r03_hull_vertices": 12,
+  "fbe_r03_area_exact": "683777701234285800934293925240678499273711/2664284851193263661576861493297783890000000",
+  "strictly_below_archimedes_223_over_852": true,
+  "verified_exact_kkt_pillars": [
+    "UnitSeg",
+    "V_t1_3",
+    "V_eq_97_56"
+  ]
+}

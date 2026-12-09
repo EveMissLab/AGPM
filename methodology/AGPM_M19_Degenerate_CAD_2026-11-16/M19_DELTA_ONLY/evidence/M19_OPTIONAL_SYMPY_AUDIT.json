@@ -1,0 +1,355 @@
+{
+  "checked": 69,
+  "general_cad": false,
+  "matched": 69,
+  "rows": [
+    {
+      "source_id": "CIRCLE_AND_DIAGONAL",
+      "sturm_source_roots": 5,
+      "sympy_distinct_real_roots": 5
+    },
+    {
+      "source_id": "CIRCLE_AND_Y_ZERO",
+      "sturm_source_roots": 2,
+      "sympy_distinct_real_roots": 2
+    },
+    {
+      "source_id": "CIRCLE_EQUAL",
+      "sturm_source_roots": 2,
+      "sympy_distinct_real_roots": 2
+    },
+    {
+      "source_id": "CIRCLE_FORALL",
+      "sturm_source_roots": 2,
+      "sympy_distinct_real_roots": 2
+    },
+    {
+      "source_id": "CIRCLE_PARABOLA_DISJOINT",
+      "sturm_source_roots": 4,
+      "sympy_distinct_real_roots": 4
+    },
+    {
+      "source_id": "CIRCLE_PARABOLA_INTERSECTION",
+      "sturm_source_roots": 5,
+      "sympy_distinct_real_roots": 5
+    },
+    {
+      "source_id": "CIRCLE_X_BOUND_CLOSED",
+      "sturm_source_roots": 3,
+      "sympy_distinct_real_roots": 3
+    },
+    {
+      "source_id": "CIRCLE_X_BOUND_OPEN",
+      "sturm_source_roots": 3,
+      "sympy_distinct_real_roots": 3
+    },
+    {
+      "source_id": "CIRCLE_X_OUTSIDE",
+      "sturm_source_roots": 4,
+      "sympy_distinct_real_roots": 4
+    },
+    {
+      "source_id": "CIRCLE_Y_BOUND_CLOSED",
+      "sturm_source_roots": 3,
+      "sympy_distinct_real_roots": 3
+    },
+    {
+      "source_id": "CIRCLE_Y_BOUND_OPEN",
+      "sturm_source_roots": 3,
+      "sympy_distinct_real_roots": 3
+    },
+    {
+      "source_id": "DEGREE_DROP_TO_LINEAR",
+      "sturm_source_roots": 2,
+      "sympy_distinct_real_roots": 2
+    },
+    {
+      "source_id": "DEGREE_DROP_TO_ZERO",
+      "sturm_source_roots": 1,
+      "sympy_distinct_real_roots": 1
+    },
+    {
+      "source_id": "DISK_EXISTS",
+      "sturm_source_roots": 2,
+      "sympy_distinct_real_roots": 2
+    },
+    {
+      "source_id": "DUPLICATE_SIGNED_CURVES",
+      "sturm_source_roots": 1,
+      "sympy_distinct_real_roots": 1
+    },
+    {
+      "source_id": "ELLIPSE_EQUAL",
+      "sturm_source_roots": 2,
+      "sympy_distinct_real_roots": 2
+    },
+    {
+      "source_id": "INNER_RING",
+      "sturm_source_roots": 4,
+      "sympy_distinct_real_roots": 4
+    },
+    {
+      "source_id": "IRRATIONAL_X_ZERO_ATOM",
+      "sturm_source_roots": 2,
+      "sympy_distinct_real_roots": 2
+    },
+    {
+      "source_id": "NONREAL_QUADRATIC",
+      "sturm_source_roots": 0,
+      "sympy_distinct_real_roots": 0
+    },
+    {
+      "source_id": "NONZERO_PARABOLA",
+      "sturm_source_roots": 1,
+      "sympy_distinct_real_roots": 1
+    },
+    {
+      "source_id": "NULLIFIED_AT_IRRATIONAL_X",
+      "sturm_source_roots": 2,
+      "sympy_distinct_real_roots": 2
+    },
+    {
+      "source_id": "PARABOLAS_DISJOINT",
+      "sturm_source_roots": 2,
+      "sympy_distinct_real_roots": 2
+    },
+    {
+      "source_id": "PARABOLA_Y2_X",
+      "sturm_source_roots": 1,
+      "sympy_distinct_real_roots": 1
+    },
+    {
+      "source_id": "PARTITION_WITH_NOT",
+      "sturm_source_roots": 2,
+      "sympy_distinct_real_roots": 2
+    },
+    {
+      "source_id": "PARTITION_WITH_OR",
+      "sturm_source_roots": 5,
+      "sympy_distinct_real_roots": 5
+    },
+    {
+      "source_id": "POSITIVE_CAP",
+      "sturm_source_roots": 4,
+      "sympy_distinct_real_roots": 4
+    },
+    {
+      "source_id": "PURE_Y_IRRATIONAL",
+      "sturm_source_roots": 0,
+      "sympy_distinct_real_roots": 0
+    },
+    {
+      "source_id": "PURE_Y_IRRATIONAL_FORALL",
+      "sturm_source_roots": 0,
+      "sympy_distinct_real_roots": 0
+    },
+    {
+      "source_id": "SQUARE_NONNEG_ON_STRIP",
+      "sturm_source_roots": 3,
+      "sympy_distinct_real_roots": 3
+    },
+    {
+      "source_id": "SUM_SQUARES_FORALL",
+      "sturm_source_roots": 1,
+      "sympy_distinct_real_roots": 1
+    },
+    {
+      "source_id": "SUM_SQUARES_NEGATIVE",
+      "sturm_source_roots": 1,
+      "sympy_distinct_real_roots": 1
+    },
+    {
+      "source_id": "TANGENT_QUADRATICS",
+      "sturm_source_roots": 3,
+      "sympy_distinct_real_roots": 3
+    },
+    {
+      "source_id": "UNKNOWN_GLOBAL_FACTOR_SHARED",
+      "sturm_source_roots": 5,
+      "sympy_distinct_real_roots": 5
+    },
+    {
+      "source_id": "UNKNOWN_IDENTICAL_DISCRIMINANT",
+      "sturm_source_roots": 0,
+      "sympy_distinct_real_roots": 0
+    },
+    {
+      "source_id": "UNKNOWN_REPEATED_QUADRATIC",
+      "sturm_source_roots": 0,
+      "sympy_distinct_real_roots": 0
+    },
+    {
+      "source_id": "X_ONLY_BOUNDARY_AT_IRR",
+      "sturm_source_roots": 3,
+      "sympy_distinct_real_roots": 3
+    },
+    {
+      "source_id": "X_ONLY_FALSE_FORALL",
+      "sturm_source_roots": 3,
+      "sympy_distinct_real_roots": 3
+    },
+    {
+      "source_id": "Y2_X_FORALL_NONNEG",
+      "sturm_source_roots": 1,
+      "sympy_distinct_real_roots": 1
+    },
+    {
+      "source_id": "Y2_X_NONNEG_Y",
+      "sturm_source_roots": 3,
+      "sympy_distinct_real_roots": 3
+    },
+    {
+      "source_id": "Y2_X_TWO_SIDES",
+      "sturm_source_roots": 1,
+      "sympy_distinct_real_roots": 1
+    },
+    {
+      "source_id": "Y2_X_Y_STRICT",
+      "sturm_source_roots": 2,
+      "sympy_distinct_real_roots": 2
+    },
+    {
+      "source_id": "NULLIFIED_IRRATIONAL_X",
+      "sturm_source_roots": 2,
+      "sympy_distinct_real_roots": 2
+    },
+    {
+      "source_id": "NULLIFIED_IRRATIONAL_X_EXCLUDED",
+      "sturm_source_roots": 4,
+      "sympy_distinct_real_roots": 4
+    },
+    {
+      "source_id": "PROPORTIONAL_VARIABLE_MULTIPLIER",
+      "sturm_source_roots": 2,
+      "sympy_distinct_real_roots": 2
+    },
+    {
+      "source_id": "REPEATED_COMMON_AND_SIMPLE",
+      "sturm_source_roots": 3,
+      "sympy_distinct_real_roots": 3
+    },
+    {
+      "source_id": "REPEATED_NULLIFIED_IRRATIONAL_X",
+      "sturm_source_roots": 2,
+      "sympy_distinct_real_roots": 2
+    },
+    {
+      "source_id": "REPEATED_NULLIFIED_IRRATIONAL_X_FORALL",
+      "sturm_source_roots": 2,
+      "sympy_distinct_real_roots": 2
+    },
+    {
+      "source_id": "REPEATED_SEPARATE_ROOTS",
+      "sturm_source_roots": 0,
+      "sympy_distinct_real_roots": 0
+    },
+    {
+      "source_id": "REP_REVERSE_SHIFT",
+      "sturm_source_roots": 0,
+      "sympy_distinct_real_roots": 0
+    },
+    {
+      "source_id": "REP_SCALED_DUPLICATE",
+      "sturm_source_roots": 0,
+      "sympy_distinct_real_roots": 0
+    },
+    {
+      "source_id": "REP_SHIFT_CLOSED_ENDPOINT",
+      "sturm_source_roots": 0,
+      "sympy_distinct_real_roots": 0
+    },
+    {
+      "source_id": "REP_SHIFT_NEGATIVE_EMPTY",
+      "sturm_source_roots": 0,
+      "sympy_distinct_real_roots": 0
+    },
+    {
+      "source_id": "REP_SHIFT_NONNEG",
+      "sturm_source_roots": 0,
+      "sympy_distinct_real_roots": 0
+    },
+    {
+      "source_id": "REP_SHIFT_OPEN_ENDPOINT",
+      "sturm_source_roots": 0,
+      "sympy_distinct_real_roots": 0
+    },
+    {
+      "source_id": "REP_ZERO_EQ",
+      "sturm_source_roots": 0,
+      "sympy_distinct_real_roots": 0
+    },
+    {
+      "source_id": "REP_ZERO_GLOBAL_NONNEG",
+      "sturm_source_roots": 0,
+      "sympy_distinct_real_roots": 0
+    },
+    {
+      "source_id": "REP_ZERO_STRICT_GT_FALSE",
+      "sturm_source_roots": 0,
+      "sympy_distinct_real_roots": 0
+    },
+    {
+      "source_id": "SHARED_SUBRESULTANT_FORALL",
+      "sturm_source_roots": 3,
+      "sympy_distinct_real_roots": 3
+    },
+    {
+      "source_id": "SHARED_SUBRESULTANT_TURN",
+      "sturm_source_roots": 3,
+      "sympy_distinct_real_roots": 3
+    },
+    {
+      "source_id": "SHARED_THREE_CURVES",
+      "sturm_source_roots": 5,
+      "sympy_distinct_real_roots": 5
+    },
+    {
+      "source_id": "SHARED_TRANSVERSE",
+      "sturm_source_roots": 5,
+      "sympy_distinct_real_roots": 5
+    },
+    {
+      "source_id": "SHARED_TRANSVERSE_FORALL",
+      "sturm_source_roots": 5,
+      "sympy_distinct_real_roots": 5
+    },
+    {
+      "source_id": "SHARED_WITH_Y_BOUND_FALSE",
+      "sturm_source_roots": 5,
+      "sympy_distinct_real_roots": 5
+    },
+    {
+      "source_id": "SHARED_WITH_Y_BOUND_TRUE",
+      "sturm_source_roots": 5,
+      "sympy_distinct_real_roots": 5
+    },
+    {
+      "source_id": "SHARED_YX_WITH_AXIS",
+      "sturm_source_roots": 3,
+      "sympy_distinct_real_roots": 3
+    },
+    {
+      "source_id": "X_DEPENDENT_PROPORTIONAL_REPEAT",
+      "sturm_source_roots": 2,
+      "sympy_distinct_real_roots": 2
+    },
+    {
+      "source_id": "X_DEPENDENT_SHARED_NONSTRICT",
+      "sturm_source_roots": 5,
+      "sympy_distinct_real_roots": 5
+    },
+    {
+      "source_id": "ZERO_ONLY_Y_DOMAIN",
+      "sturm_source_roots": 0,
+      "sympy_distinct_real_roots": 0
+    },
+    {
+      "source_id": "ZERO_ONLY_Y_DOMAIN_CLOSED",
+      "sturm_source_roots": 0,
+      "sympy_distinct_real_roots": 0
+    }
+  ],
+  "schema": "agpm-m19-optional-sympy-audit-v1",
+  "sympy_version": "1.14.0",
+  "trusted_core": "STDLIB_ONLY_SYMPY_OPTIONAL"
+}

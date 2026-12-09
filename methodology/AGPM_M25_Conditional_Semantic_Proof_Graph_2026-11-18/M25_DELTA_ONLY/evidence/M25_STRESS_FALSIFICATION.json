@@ -1,0 +1,8 @@
+{
+  "complete_multivariate_qe": false,
+  "deterministic_sources": 75,
+  "numeric_sampling_is_proof": false,
+  "rational_x_y_points": 1200,
+  "rehashed_forged_graphs_rejected": 100,
+  "schema": "agpm-m25-stress-falsification-v1"
+}

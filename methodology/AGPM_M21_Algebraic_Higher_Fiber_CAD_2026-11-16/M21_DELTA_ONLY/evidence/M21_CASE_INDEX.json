@@ -1,0 +1,388 @@
+{
+  "bsd_proved": false,
+  "cases": [
+    {
+      "group": "m20_baseline",
+      "reason": "GENERIC_ZERO_RESULTANT_OR_DISCRIMINANT",
+      "source_id": "CUBIC_FORALL_FALSE",
+      "source_sha256": "89d8bf5748b05a146295507489307d37fdce849c571d4febc25d2aa2c85e387a",
+      "status": "UNKNOWN"
+    },
+    {
+      "group": "m20_baseline",
+      "route": "M20_NATIVE",
+      "source_id": "CUBIC_FORALL_POSITIVE_Y_NONNEG",
+      "source_sha256": "9577a764f020da379ff445d316de5b3d652f75d9e112e35bd0daba21f6fd2ab7",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m20_baseline",
+      "route": "M20_NATIVE",
+      "source_id": "CUBIC_INTERSECT_Y_MINUS_ONE",
+      "source_sha256": "34e26e99f0bb774afac8524167dc96b57e14628f35a90b148e0f172a218dd0ea",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m20_baseline",
+      "route": "M20_NATIVE",
+      "source_id": "CUBIC_INTERSECT_Y_ONE",
+      "source_sha256": "669fc8f15dd81461f7178130ab91e0e9aada37560e95b82ed75794eb0b36465a",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m20_baseline",
+      "route": "M20_NATIVE",
+      "source_id": "CUBIC_NOT_EQ_ALL",
+      "source_sha256": "2d77285ef8b2a5a8dc8be96c815fb8d91706e5f943e54bd8be38f75abd893930",
+      "status": "CERTIFIED",
+      "truth": false
+    },
+    {
+      "group": "m20_baseline",
+      "reason": "GENERIC_ZERO_RESULTANT_OR_DISCRIMINANT",
+      "source_id": "CUBIC_REPEATED_GENERIC_UNKNOWN",
+      "source_sha256": "94fb69509c1928c36dc0f343fbbede631545447cd8d32a5fd24d869e9a266ea0",
+      "status": "UNKNOWN"
+    },
+    {
+      "group": "m20_baseline",
+      "route": "M20_NATIVE",
+      "source_id": "CUBIC_X_CONSTRAINED_IMPOSSIBLE",
+      "source_sha256": "c88c938cac37c56d46e37b174c438a603a8815cf48fb37a2d2821da427fabb94",
+      "status": "CERTIFIED",
+      "truth": false
+    },
+    {
+      "group": "m20_baseline",
+      "route": "M20_NATIVE",
+      "source_id": "CUBIC_Y3_EQ_2",
+      "source_sha256": "d1ebb8292fe7716f1a895b33cf3c07b4a26b6f898220fefec12fc742a0554754",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m20_baseline",
+      "route": "M20_NATIVE",
+      "source_id": "CUBIC_Y3_MINUS_X",
+      "source_sha256": "5b50d8708fb144b74aff285d527701b2c9a779a6db78e958f17beaf6065bea86",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m20_baseline",
+      "route": "M20_NATIVE",
+      "source_id": "QUARTIC_ALGEBRAIC_Y",
+      "source_sha256": "17c7999fc51e43f72df677158e16b3773b8aa51605e0ceecd320cee712a1d7dd",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m20_baseline",
+      "route": "M20_NATIVE",
+      "source_id": "QUARTIC_AND_CUBIC_RATIONAL_CROSS",
+      "source_sha256": "36f7c67667265b917a11f57cd516e0e6e88267ac594519ddc2c60371514ee14f",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m20_baseline",
+      "route": "M20_NATIVE",
+      "source_id": "QUARTIC_CRITICAL_DOMAIN_EDGE",
+      "source_sha256": "ae1bc41db66b90717e10b8f83ff3bbb0c13d8d5c015e61dc4638ac216b6a228e",
+      "status": "CERTIFIED",
+      "truth": false
+    },
+    {
+      "group": "m20_baseline",
+      "route": "M20_NATIVE",
+      "source_id": "QUARTIC_DEGREE_DROP_AT_ZERO",
+      "source_sha256": "521c296a3b35e5c97789900e8549def6e43fe7a5cd0ca4e649550ca485676091",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m20_baseline",
+      "route": "M20_NATIVE",
+      "source_id": "QUARTIC_FORALL_NOT_LE_ONE",
+      "source_sha256": "79cb3a06e9d7db287e15b2e5a1016b1400fb40d318b62c7c39f590451c5ba89e",
+      "status": "CERTIFIED",
+      "truth": false
+    },
+    {
+      "group": "m20_baseline",
+      "route": "M20_NATIVE",
+      "source_id": "QUARTIC_FORALL_POSITIVE",
+      "source_sha256": "f19d0396d869babc0cb542b154bbf9725d1a0b029a458533d6e2ae1275b0bef9",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m20_baseline",
+      "route": "ALGEBRAIC_LIFT",
+      "source_id": "QUARTIC_IRRATIONAL_X_UNKNOWN",
+      "source_sha256": "2bd79a9c7393a73c811a0851b395d8ff59e125832bc141da799a3166d4f12f57",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m20_baseline",
+      "route": "M20_NATIVE",
+      "source_id": "QUARTIC_NO_REAL_ROOT",
+      "source_sha256": "814b5256edcd4f6e700b69ab96e38174e7fbad3a93b988ec2941d127a933f376",
+      "status": "CERTIFIED",
+      "truth": false
+    },
+    {
+      "group": "m20_baseline",
+      "reason": "UNSUPPORTED_NONQUADRATIC_BASE_ALGEBRAIC_ROOT",
+      "source_id": "QUARTIC_SHARED_GENERIC_UNKNOWN",
+      "source_sha256": "595ea922b02ed41cdf9018de713ce6183d55b638f1fb8a6d54e427046d66b225",
+      "status": "UNKNOWN"
+    },
+    {
+      "group": "m20_baseline",
+      "route": "M20_NATIVE",
+      "source_id": "QUARTIC_STRICT_OR",
+      "source_sha256": "c453d5cd6c99e141142c939b3d14077aa5e70e124d9092ab5c06e60e394f1733",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m20_baseline",
+      "route": "M20_NATIVE",
+      "source_id": "QUARTIC_Y4_MINUS_X",
+      "source_sha256": "f47bd8e5a76901018d7b5b2e92022946946692feca7436666d1f7c5a5799dd9c",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m20_baseline",
+      "route": "M20_NATIVE",
+      "source_id": "X_ONLY_NULLIFICATION_WITH_CUBIC",
+      "source_sha256": "1277c6e423cc9066399d20c441ecf7d48816281a7a301ffa8fc4b176c8071c9b",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m21_new",
+      "route": "ALGEBRAIC_LIFT",
+      "source_id": "IRR_CUBIC_DEGREE_DROP",
+      "source_sha256": "9fb8e2d882a9d26c13c711e27e553c2a80203cf36b9cb92796a778fac352db03",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m21_new",
+      "route": "ALGEBRAIC_LIFT",
+      "source_id": "IRR_NOT_BOOLEAN",
+      "source_sha256": "5aa4f6d5fe79678859d5eb172d548e381c25bc9321298c27ba8e9766dd35e964",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m21_new",
+      "route": "ALGEBRAIC_LIFT",
+      "source_id": "IRR_OR_BOOLEAN",
+      "source_sha256": "b43cd18ae09459e8d1fbe451b9a8ac855628f33fc51a9ee2d770ccc7e7b78c52",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m21_new",
+      "route": "ALGEBRAIC_LIFT",
+      "source_id": "IRR_QUARTIC_ALL_NONNEG_GLOBALLY",
+      "source_sha256": "c05321881fdd91a1ff2f3265d7b9fdb2f8952763ce433dc3be5cd189d85f026b",
+      "status": "CERTIFIED",
+      "truth": false
+    },
+    {
+      "group": "m21_new",
+      "route": "ALGEBRAIC_LIFT",
+      "source_id": "IRR_QUARTIC_ALL_NONNEG_INSIDE",
+      "source_sha256": "2c1a3ab72bd7ce8f02dd5ab5216fae8db645a64c6c0b3e65001ab7c28843af46",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m21_new",
+      "route": "ALGEBRAIC_LIFT",
+      "source_id": "IRR_QUARTIC_CLOSED_Y_ZERO",
+      "source_sha256": "e134c5ca2822151d6876c5869d017951d8b1ca033f7d422bf2cb6d1007a6a2ba",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m21_new",
+      "route": "ALGEBRAIC_LIFT",
+      "source_id": "IRR_QUARTIC_NATURAL",
+      "source_sha256": "f45f479cb20e41029e6e4179725417ad4e432d5f9623aaa06280baaed1f94050",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m21_new",
+      "route": "ALGEBRAIC_LIFT",
+      "source_id": "IRR_QUARTIC_NOT_EQ_FORALL",
+      "source_sha256": "0c8e58e08e2b648f6305a5f428241e632c5dba9af8d8ffabbc24c2c3e2e11cfa",
+      "status": "CERTIFIED",
+      "truth": false
+    },
+    {
+      "group": "m21_new",
+      "route": "ALGEBRAIC_LIFT",
+      "source_id": "IRR_QUARTIC_NO_ROOT_ON_X_WINDOW",
+      "source_sha256": "2d295ad80bdc33c7879c0e98bc7238c9915e8e92831bf9ff74511d21391a195f",
+      "status": "CERTIFIED",
+      "truth": false
+    },
+    {
+      "group": "m21_new",
+      "route": "ALGEBRAIC_LIFT",
+      "source_id": "IRR_QUARTIC_OPEN_Y_ZERO",
+      "source_sha256": "0d833868f17ec360da2f53a55454ab6b8995337da97b5b997166e018900b62bc",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m21_new",
+      "route": "ALGEBRAIC_LIFT",
+      "source_id": "IRR_QUARTIC_WITH_YZERO",
+      "source_sha256": "27f0df05e95240f090d06454bfd6034c0ab20fd900e81cd586939bc9f271b7a2",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m21_new",
+      "route": "ALGEBRAIC_LIFT",
+      "source_id": "IRR_SHARED_YX_Y2",
+      "source_sha256": "afea7d6af0d94fb41c17ca0ec72d33c7f9f674e6c9d71f19fdf2985af0ec1ab8",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m21_new",
+      "route": "ALGEBRAIC_LIFT",
+      "source_id": "IRR_SHARED_YX_Y2_FORALL",
+      "source_sha256": "c64fce50238d6397ef79a004384056f23846922ab323043f95e9a93cc042ab01",
+      "status": "CERTIFIED",
+      "truth": false
+    },
+    {
+      "group": "m21_new",
+      "route": "ALGEBRAIC_LIFT",
+      "source_id": "IRR_X_AND_CUBIC_ROOT",
+      "source_sha256": "8ad7c96733c2dd87edc0b3ac497c94cad5761dc8038ccf1752cc297f75154a80",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m21_new",
+      "route": "ALGEBRAIC_LIFT",
+      "source_id": "IRR_X_AND_QUARTIC_NEGATIVE",
+      "source_sha256": "91c65e37555fe33b937398950cc6cbfb977fc038e0f6894a26be790cdcaee9de",
+      "status": "CERTIFIED",
+      "truth": false
+    },
+    {
+      "group": "m21_new",
+      "route": "ALGEBRAIC_LIFT",
+      "source_id": "IRR_X_AND_QUARTIC_POSITIVE",
+      "source_sha256": "eaa0ba9d0192c87d2316c5ee3f3d7f499047cbefe5936fd9bf8fdb38a95c6163",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m21_new",
+      "route": "ALGEBRAIC_LIFT",
+      "source_id": "IRR_X_AND_QUARTIC_ROOT_BOUND",
+      "source_sha256": "626f1ddf29bc5584ec845c7cc25b32a10d994a447a736609e66f4772d968f407",
+      "status": "CERTIFIED",
+      "truth": false
+    },
+    {
+      "group": "m21_new",
+      "route": "ALGEBRAIC_LIFT",
+      "source_id": "IRR_X_AND_QUARTIC_ROOT_CLOSED",
+      "source_sha256": "b7832380c01e1798d8d915e9bede353f51b81b633becf714049f41a1142f8073",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m21_new",
+      "route": "ALGEBRAIC_LIFT",
+      "source_id": "IRR_X_BOUNDARY_FALSE",
+      "source_sha256": "59d8f65b337082a66fc160cb432070f19a4b982c7a7fd6c42f6fd2511756af0b",
+      "status": "CERTIFIED",
+      "truth": false
+    },
+    {
+      "group": "m21_new",
+      "route": "ALGEBRAIC_LIFT",
+      "source_id": "IRR_X_GOLDEN_RATIO",
+      "source_sha256": "8c8ce9909d47ef40a5fd49e4fbe046032edb42806a7b545fcb94d6fc6f8d4e13",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m21_new",
+      "route": "ALGEBRAIC_LIFT",
+      "source_id": "IRR_X_NOT_DOMAIN",
+      "source_sha256": "569d9db9f925328c495900de2a6169ae7440b70bee16a975be6bf963afe0e3b3",
+      "status": "CERTIFIED",
+      "truth": false
+    },
+    {
+      "group": "m21_new",
+      "route": "ALGEBRAIC_LIFT",
+      "source_id": "IRR_X_ROOT_3",
+      "source_sha256": "dacfa500bfd13a31542d655aa9fd1ec9068ca5755bdd3c99b83a9783905935e4",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m21_new",
+      "route": "ALGEBRAIC_LIFT",
+      "source_id": "IRR_X_SECTION_NULLIFICATION",
+      "source_sha256": "e16d0bd9b98940412ae3df6e78c6e4310f1bf2b575fcb174f70a6685dfbcad2b",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m21_new",
+      "route": "ALGEBRAIC_LIFT",
+      "source_id": "IRR_X_SQUARE_HALF",
+      "source_sha256": "3ffab39c31f6c94fc63914d368ff7fb353158aae1ac39b5c4b9d0913a23cf749",
+      "status": "CERTIFIED",
+      "truth": true
+    },
+    {
+      "group": "m21_new",
+      "reason": "UNSUPPORTED_NONQUADRATIC_BASE_ALGEBRAIC_ROOT",
+      "source_id": "UNSUPPORTED_CUBIC_X_CRITICAL",
+      "source_sha256": "3a8c3b5a508dbec8af075f8a35fac3b0c067d5d90a59cfeaa40f82b7d43d9061",
+      "status": "UNKNOWN"
+    }
+  ],
+  "counts": {
+    "ALGEBRAIC_LIFT": 25,
+    "CERTIFIED": 42,
+    "M20_NATIVE": 17,
+    "REJECTED_SOURCE": 0,
+    "UNKNOWN": 4,
+    "algebraic_critical_roots": 52,
+    "false_claims": 13,
+    "true_claims": 29,
+    "two_dimensional_cells": 743,
+    "vertical_root_intervals": 289
+  },
+  "general_cad": false,
+  "grh_proved": false,
+  "lean_coq_checked": false,
+  "m21_new_cases": 25,
+  "parent_m20_reference_cases": 21,
+  "rh_proved": false,
+  "schema": "agpm-m21-source-index-v1"
+}

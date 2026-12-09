@@ -1,0 +1,168 @@
+{
+  "entries": [
+    {
+      "bytes": 2269,
+      "path": "M14_DELTA_ONLY/docs/GEOMETRIC_DOMAIN_ROADMAP.md",
+      "sha256": "9730587f084faf79d5e51bc86d51261e23db8bc1dd445eb8d6ad9a120087d1a2"
+    },
+    {
+      "bytes": 5187,
+      "path": "M14_DELTA_ONLY/docs/M14_EXECUTABLE_CONTRACT.md",
+      "sha256": "08951151b19c9e04843875f02a272e5957af4fbc1481c6ff00375496451b73b2"
+    },
+    {
+      "bytes": 767,
+      "path": "M14_DELTA_ONLY/evidence/M14_PRELOCAL_VALIDATION.json",
+      "sha256": "024a40f1cf0282020aae10110e8e855185ab671287984ed6f08dc766ac246597"
+    },
+    {
+      "bytes": 3934,
+      "path": "M14_DELTA_ONLY/evidence/M14_REFERENCE_RECEIPTS.json",
+      "sha256": "e02b5633a5bb22a9331e908a3e49928e488eb2088e36adae80601c146e31fc0c"
+    },
+    {
+      "bytes": 30921,
+      "path": "M14_DELTA_ONLY/evidence/M14_UNIT_TEST_LOG.txt",
+      "sha256": "516a8ac477e533dd75c313ade3d970d2991033099ec385518dc5621c714815e0"
+    },
+    {
+      "bytes": 2291,
+      "path": "M14_DELTA_ONLY/fixtures/annulus_disk_disjoint.json",
+      "sha256": "51b248ae381e6552a2ed0f825b2fe7473ef8aa49a5f512498c5462698ba25b17"
+    },
+    {
+      "bytes": 1707,
+      "path": "M14_DELTA_ONLY/fixtures/global_quartic_sos.json",
+      "sha256": "a95a86cc9fc7329819b94c1075feee5f875fa5798b3657c0be67016972614b1e"
+    },
+    {
+      "bytes": 1818,
+      "path": "M14_DELTA_ONLY/fixtures/global_sos_squares.json",
+      "sha256": "a61a3b6eb926c2a313a89ff2d1ec8e98b283126e111a3d2cb79ffeaaa4178649"
+    },
+    {
+      "bytes": 1532,
+      "path": "M14_DELTA_ONLY/fixtures/identity_nonnegative_halfline.json",
+      "sha256": "a6816cf7ca24ca0be8f392573d476d3965d41c8b5aa3890b92d84ccd665b2bb5"
+    },
+    {
+      "bytes": 1338,
+      "path": "M14_DELTA_ONLY/fixtures/inclusion_counterexample.json",
+      "sha256": "d26b923fe9beef57d548ad1e1004db3992056246ba513a9245547c1ecca7871f"
+    },
+    {
+      "bytes": 1833,
+      "path": "M14_DELTA_ONLY/fixtures/interval_preordering_product.json",
+      "sha256": "7f7446c2dae544efe36d110a6f1e2a3ce4f3aa6320f6e2032c4e3a082683ecaa"
+    },
+    {
+      "bytes": 1991,
+      "path": "M14_DELTA_ONLY/fixtures/nonlinear_disk_inclusion.json",
+      "sha256": "ffb59e15f1ccbec2fa5350acc650e118d43d2a7d1bb04f9510c44a0ff3b30dcd"
+    },
+    {
+      "bytes": 1325,
+      "path": "M14_DELTA_ONLY/fixtures/nonlinear_witness.json",
+      "sha256": "ec53195cd63afadde171752ef1f0fdd92abda70a811d0678f3744f0be1dcebb4"
+    },
+    {
+      "bytes": 1898,
+      "path": "M14_DELTA_ONLY/fixtures/quadratic_disjoint.json",
+      "sha256": "e8d16277888ed0e72cb923f582cb1fb78e1d744ccaa9d8db64e945c7fc493fcb"
+    },
+    {
+      "bytes": 1462,
+      "path": "M14_DELTA_ONLY/fixtures/source_already_inconsistent.json",
+      "sha256": "7333fbeeb926f7ad34d8517f3b8621b8626fc44c9592dc49c04bce22b07396cc"
+    },
+    {
+      "bytes": 1527,
+      "path": "M14_DELTA_ONLY/fixtures/unbounded_cubic.json",
+      "sha256": "649821483ca3aee2a6c32d6d578cef0d81424e380ce563775ab4e67fb943869c"
+    },
+    {
+      "bytes": 1389,
+      "path": "M14_DELTA_ONLY/fixtures/weighted_global_sos.json",
+      "sha256": "3a14d94a7ce47251ba0b307873503746a11c7e985ef6d0c5123b74a70c236465"
+    },
+    {
+      "bytes": 18012,
+      "path": "M14_DELTA_ONLY/paper/AGPM_M14_半代數幾何與非線性全域證書_正式UTF8.md",
+      "sha256": "22dfc75e2ad24f4603debc8461ab5b3b1c81db202b551bb527da66b16651fd6d"
+    },
+    {
+      "bytes": 1743,
+      "path": "M14_DELTA_ONLY/references/M13_UPSTREAM_PIN.json",
+      "sha256": "df92fb9a7628373edcd11db9aa7cef6e92327ba9d2d9a08e7bf998a81976454e"
+    },
+    {
+      "bytes": 1226,
+      "path": "M14_DELTA_ONLY/scripts/check_determinism.py",
+      "sha256": "7dd39da112b8f0be01989520b86b9121614a83251f66a19735d3d04daa7836d5"
+    },
+    {
+      "bytes": 2132,
+      "path": "M14_DELTA_ONLY/scripts/check_independent.py",
+      "sha256": "8afcd426c557ac35bcf4ecde300b8c786cff0163e3a7584bbccdc3e06bbf7fae"
+    },
+    {
+      "bytes": 5412,
+      "path": "M14_DELTA_ONLY/scripts/generate_fixtures.py",
+      "sha256": "9db935d27aeb3550454ec8426313bf7c9cd2c4fa000466bad6d819a9c6a9c04e"
+    },
+    {
+      "bytes": 2210,
+      "path": "M14_DELTA_ONLY/scripts/run_local_validation.ps1",
+      "sha256": "1414a104a85688c76ff2ae55dde46fd170956b7739d8db06e39d080b1536dbeb"
+    },
+    {
+      "bytes": 2088,
+      "path": "M14_DELTA_ONLY/scripts/verify_parent.py",
+      "sha256": "23c4c7c918514f6b9ece814a31cf60f78e8e175dce7e29734c800e0a18e3f83b"
+    },
+    {
+      "bytes": 132,
+      "path": "M14_DELTA_ONLY/src/agpm_m14/__init__.py",
+      "sha256": "35352dbc764bfd22ce74ce82c95e5c05be4d7afdfc71fef79bf69dc99f34ee74"
+    },
+    {
+      "bytes": 3248,
+      "path": "M14_DELTA_ONLY/src/agpm_m14/arith.py",
+      "sha256": "e99604ef1d9abb1e4c6faaaa25c166e846e773b645b8b5bb0f308ffa68dc6dbc"
+    },
+    {
+      "bytes": 8425,
+      "path": "M14_DELTA_ONLY/src/agpm_m14/independent_checker.py",
+      "sha256": "f816f1dbb9b133fc7cfb892499aaa02d0cd64359cfd88c8df0f7ba2c917108ba"
+    },
+    {
+      "bytes": 1245,
+      "path": "M14_DELTA_ONLY/src/agpm_m14/producer.py",
+      "sha256": "189a907123e53eff5a60ebcfc9580b336ec07649e9db51604a9659e43a0ea036"
+    },
+    {
+      "bytes": 10200,
+      "path": "M14_DELTA_ONLY/tests/test_m14_independent.py",
+      "sha256": "db17ae825796abbaa07987cf6499158d5f7aa101d5424b50649f414cadb6ec37"
+    },
+    {
+      "bytes": 2189,
+      "path": "README.md",
+      "sha256": "b0bd65e79e85c0463d7b54142da5a596ea3e39204d2c6c2b981a13a8b10abb99"
+    },
+    {
+      "bytes": 3713,
+      "path": "verify_release.py",
+      "sha256": "7341f1efed37efb20e57a842ac92da9207ab628b29e86a405d89c4cee907d231"
+    }
+  ],
+  "schema": "agpm-m14-sha256-release-v1",
+  "scope_guards": {
+    "bsd_proved": false,
+    "complete_quantifier_elimination": false,
+    "grh_proved": false,
+    "lean_coq_checked": false,
+    "rh_proved": false
+  },
+  "upstream_commit": "13e8dbbe6e1483a26d220d7ed5fcb748988b4c67"
+}

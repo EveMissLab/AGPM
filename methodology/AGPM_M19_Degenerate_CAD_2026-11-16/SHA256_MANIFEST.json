@@ -1,0 +1,546 @@
+{
+  "execution_status": "MODEL_CONTAINER_PRELOCAL_ONLY",
+  "files": [
+    {
+      "bytes": 1268,
+      "path": "M19_DELTA_ONLY/docs/GEOMETRIC_DOMAIN_EXTENSION.md",
+      "sha256": "d2e1957ca6bcc0d4cdd2f2d6e339f644113b56a905be40ebb2983928c121b2f7"
+    },
+    {
+      "bytes": 3138,
+      "path": "M19_DELTA_ONLY/docs/M19_EXECUTABLE_CONTRACT.md",
+      "sha256": "ae102e7c9e8c57e6b902a16d664cd90abd32411e2929f6df2ba31ab745becaf2"
+    },
+    {
+      "bytes": 1300,
+      "path": "M19_DELTA_ONLY/docs/WINDOWS_LOCAL_ACCEPTANCE.md",
+      "sha256": "6c440d9dde6ecdaf20e42678f55f4e26cf9ccde7cc628522b8d3e187b81c3435"
+    },
+    {
+      "bytes": 15974,
+      "path": "M19_DELTA_ONLY/evidence/M19_CASE_INDEX.json",
+      "sha256": "bfe218080ef0c18a5bb42e093bd37ef35e16b26fffdbeb86b9de0bebe1f0a38c"
+    },
+    {
+      "bytes": 8809,
+      "path": "M19_DELTA_ONLY/evidence/M19_OPTIONAL_SYMPY_AUDIT.json",
+      "sha256": "e428a9a12ab0b55bff353d91dcb3acbe6fa5efbf48decab12e9d40d27a7c3cdc"
+    },
+    {
+      "bytes": 952,
+      "path": "M19_DELTA_ONLY/evidence/M19_PRELOCAL_VALIDATION.json",
+      "sha256": "4edd8960e3d4b5497b928f6e6575ef03fa228009616b88971887e7b777c79bef"
+    },
+    {
+      "bytes": 336413,
+      "path": "M19_DELTA_ONLY/evidence/M19_REFERENCE_RECEIPTS.json",
+      "sha256": "273a7ec2924aa9d232572bb46cac55fe10faee2d3177f9508c5c1bb2092af175"
+    },
+    {
+      "bytes": 3768,
+      "path": "M19_DELTA_ONLY/evidence/M19_STRESS_FALSIFICATION.json",
+      "sha256": "8dba52b9911eaba2b63c2f634bdafa1b6e5414e356b419be749627dcad64284c"
+    },
+    {
+      "bytes": 100,
+      "path": "M19_DELTA_ONLY/evidence/M19_UNIT_TEST_LOG.txt",
+      "sha256": "fb3394f95ddd561caedb180bbd390a9ef3acb9b837639f8412cc2275e3e73d64"
+    },
+    {
+      "bytes": 445,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/CIRCLE_AND_DIAGONAL.json",
+      "sha256": "5173f03d7a3655740323d450a90d81faeba97c693f4ec7908dc373ac93bdf4dd"
+    },
+    {
+      "bytes": 438,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/CIRCLE_AND_Y_ZERO.json",
+      "sha256": "08b986e5b2f0d10ac93a9d75992984e63f87047ee4d1fe4545488e5c9aee3659"
+    },
+    {
+      "bytes": 365,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/CIRCLE_EQUAL.json",
+      "sha256": "b3fa874faf4c5a4f769b6bf1a7bac404ee0418269111d66caa38e61a77aed811"
+    },
+    {
+      "bytes": 367,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/CIRCLE_FORALL.json",
+      "sha256": "a5aafb9bd0b3838ba7609a1212b24a11e568ab2e3e48342ac3f70dca2ad03aa0"
+    },
+    {
+      "bytes": 454,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/CIRCLE_PARABOLA_DISJOINT.json",
+      "sha256": "2b1f470ebdc507b5e967599afae55e72def065b000981b6c0cba3769d185d9bf"
+    },
+    {
+      "bytes": 454,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/CIRCLE_PARABOLA_INTERSECTION.json",
+      "sha256": "bc421f0b2afc2e9e09b42cf54688a86471911889e3bd8b78a765dd6bb0ab49a6"
+    },
+    {
+      "bytes": 371,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/CIRCLE_X_BOUND_CLOSED.json",
+      "sha256": "64760ac7836bb26e6fabedb4c1377717c7109e5bd8f0dbe5a50dfa27af22efb1"
+    },
+    {
+      "bytes": 370,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/CIRCLE_X_BOUND_OPEN.json",
+      "sha256": "ce79d9fae94c3c3cd562a9b50da1e7bb05fdfb4ad6a2a927a8c3cc9de003eac6"
+    },
+    {
+      "bytes": 365,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/CIRCLE_X_OUTSIDE.json",
+      "sha256": "5d7864952bf62f414e0020bb193fdddd8c9cdde124e0fb637a5d711922217dc7"
+    },
+    {
+      "bytes": 371,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/CIRCLE_Y_BOUND_CLOSED.json",
+      "sha256": "f637244008f37e16d2aabdad8662b46e3d0da21ddd4682ef7721ae747369ec2a"
+    },
+    {
+      "bytes": 370,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/CIRCLE_Y_BOUND_OPEN.json",
+      "sha256": "ae38eb1d0da08cf806cf923d8db3e1a34cae3b8045dafd7049c2e42da511a7c6"
+    },
+    {
+      "bytes": 370,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/DEGREE_DROP_TO_LINEAR.json",
+      "sha256": "f0fef71255e97d020ac57c2c77a419ecf499cabf11554e4c6193f4144c14e935"
+    },
+    {
+      "bytes": 372,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/DEGREE_DROP_TO_ZERO.json",
+      "sha256": "54e05dab8209207ef43611362da5d201679ec4590cc0389e52cc86490474b729"
+    },
+    {
+      "bytes": 364,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/DISK_EXISTS.json",
+      "sha256": "0af9e98e9962cdd77fda6170291f747f40b247d18674e18a2db96261eb69482c"
+    },
+    {
+      "bytes": 445,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/DUPLICATE_SIGNED_CURVES.json",
+      "sha256": "a068bfebc9cd166cc2658a307236cd77050a7c566fe9c73ad8b4b33fe7d8d2d1"
+    },
+    {
+      "bytes": 366,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/ELLIPSE_EQUAL.json",
+      "sha256": "ca97802e6f4d563ba9d49601d80e454043bf28727bf1b0d689c0eb8830469a07"
+    },
+    {
+      "bytes": 442,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/INNER_RING.json",
+      "sha256": "7061499d935be0c1c9fd25144295a40d8fa1e2121c36cf14ef13855a753c004c"
+    },
+    {
+      "bytes": 452,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/IRRATIONAL_X_ZERO_ATOM.json",
+      "sha256": "04093cdaddfffb72c9fca7832b24d6dbfd784cf41a13d19aa5d589cf85218582"
+    },
+    {
+      "bytes": 369,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/NONREAL_QUADRATIC.json",
+      "sha256": "0c74dc84c01c7f1ae57298a4619362300d0a8ec3318e068615044d9f2dde6439"
+    },
+    {
+      "bytes": 366,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/NONZERO_PARABOLA.json",
+      "sha256": "11b4e7fd5af595f83a5fcfdea29f03bcf77c1d33494b47019195a458f0795c28"
+    },
+    {
+      "bytes": 387,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/NULLIFIED_AT_IRRATIONAL_X.json",
+      "sha256": "3924b9ab0a567ba68308d5f26236db40cc91c0be62eef9100a62a4e38651e780"
+    },
+    {
+      "bytes": 441,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/PARABOLAS_DISJOINT.json",
+      "sha256": "e109c38f212b0412f6ec91f3d0340afbac896b6685d3b7db67595ae4bf3a15f1"
+    },
+    {
+      "bytes": 362,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/PARABOLA_Y2_X.json",
+      "sha256": "62e4da863ef247d6f07bb26eaabecf15bc82791009b343a661d218e55eb006bb"
+    },
+    {
+      "bytes": 379,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/PARTITION_WITH_NOT.json",
+      "sha256": "88bfeaf9fc78537f94ad46692d1635c981c1c1a9034c26aa7707ed9deafd29d6"
+    },
+    {
+      "bytes": 443,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/PARTITION_WITH_OR.json",
+      "sha256": "dcc36eccbd3059d4842574207a163eb829076fb303b77635e5777d5951067104"
+    },
+    {
+      "bytes": 363,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/POSITIVE_CAP.json",
+      "sha256": "34d15ffb7b3ab4910fb23072e1c14c15f727315d1f63af71f943e085c8c974ab"
+    },
+    {
+      "bytes": 362,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/PURE_Y_IRRATIONAL.json",
+      "sha256": "23910792af67dc280c96ce03dcf4442c18ccf3a909e2e70628fb3b0c873c3c21"
+    },
+    {
+      "bytes": 370,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/PURE_Y_IRRATIONAL_FORALL.json",
+      "sha256": "de9ac4d50285d382dcf4c69d6cddd92b40968104c3e88fc2871a6b3c27737a58"
+    },
+    {
+      "bytes": 370,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/SQUARE_NONNEG_ON_STRIP.json",
+      "sha256": "b3029b6899feb84035a5ecc259d5f98cad6313fd76b185ff4981321c20ee674c"
+    },
+    {
+      "bytes": 371,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/SUM_SQUARES_FORALL.json",
+      "sha256": "22289e627f0660ce946b800d987fa8e3447e5d8a56cf21e8d170bba26c053157"
+    },
+    {
+      "bytes": 372,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/SUM_SQUARES_NEGATIVE.json",
+      "sha256": "a2d9bfdccb3ec213c2db36b0e95e45954d0e3c2ae31f8340be20bfec7395243e"
+    },
+    {
+      "bytes": 441,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/TANGENT_QUADRATICS.json",
+      "sha256": "f4765d8d72921e5dd787788fe8ba226d495378644823c7091075cf976dce9d8e"
+    },
+    {
+      "bytes": 460,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/UNKNOWN_GLOBAL_FACTOR_SHARED.json",
+      "sha256": "8f5e496e0118f865f9e7d2b00dc947e6f4eedef5bfb99c639a474e361ae4c2c9"
+    },
+    {
+      "bytes": 374,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/UNKNOWN_IDENTICAL_DISCRIMINANT.json",
+      "sha256": "e5a890057ec31181d17457c5b77700f28caae7ec4763e7c52cf3b095f3b83625"
+    },
+    {
+      "bytes": 370,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/UNKNOWN_REPEATED_QUADRATIC.json",
+      "sha256": "ab234ebcd509fead1e8797ee3e1ad9c92545419f346fd22aee3f598883ec18d5"
+    },
+    {
+      "bytes": 448,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/X_ONLY_BOUNDARY_AT_IRR.json",
+      "sha256": "3d3a3b5ba8750f1b64211b0f52e1cf5cb74453a177a84dedc3a7f482e538cbb2"
+    },
+    {
+      "bytes": 366,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/X_ONLY_FALSE_FORALL.json",
+      "sha256": "6b9cd63513d943d108b269dd12e3130981b200064a6135d863ecae698391e9a9"
+    },
+    {
+      "bytes": 368,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/Y2_X_FORALL_NONNEG.json",
+      "sha256": "4589ff02fa3d8b60aeca32722d12ab3f5c0541da2b12c7274122679230134c05"
+    },
+    {
+      "bytes": 356,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/Y2_X_NONNEG_Y.json",
+      "sha256": "d76a5dd8b73c601d5c52e7091557013632af1f4b18c74e6adfbe820279372dca"
+    },
+    {
+      "bytes": 361,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/Y2_X_TWO_SIDES.json",
+      "sha256": "76088ad0d2472a8010764a0bc55046ca7d7ea41d2145486b96519189ec84574a"
+    },
+    {
+      "bytes": 360,
+      "path": "M19_DELTA_ONLY/fixtures/m18_sources/Y2_X_Y_STRICT.json",
+      "sha256": "83b50160e518af022e9ad20995c438aa3150f650d2ce741632c5ef228163220c"
+    },
+    {
+      "bytes": 461,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/NULLIFIED_IRRATIONAL_X.json",
+      "sha256": "666f24f385a6242a1b0af5145fb800572dafdbf87ea2de3abbe6e31a04622883"
+    },
+    {
+      "bytes": 466,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/NULLIFIED_IRRATIONAL_X_EXCLUDED.json",
+      "sha256": "42a705cd73da1a86b12d4061bf8240410320b66f67e5fc23ce87d8efc1235cf6"
+    },
+    {
+      "bytes": 462,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/PROPORTIONAL_VARIABLE_MULTIPLIER.json",
+      "sha256": "f96918fc67aabe91af5086d5157c36ba58c31f6e142d957b68e590de1fce2e15"
+    },
+    {
+      "bytes": 461,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/REPEATED_COMMON_AND_SIMPLE.json",
+      "sha256": "b033ad75aa0e6a5e2d89eeff181f50e1f5fd09a3f2ab0adcb605ea1012aa0751"
+    },
+    {
+      "bytes": 479,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/REPEATED_NULLIFIED_IRRATIONAL_X.json",
+      "sha256": "cd5c32beb0324c5b2a511c3ea94787a3754d27568d4af124af852d4725ab45c0"
+    },
+    {
+      "bytes": 410,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/REPEATED_NULLIFIED_IRRATIONAL_X_FORALL.json",
+      "sha256": "3d6f411744bcc3788dfefb36da72ca579d294073e5e11bf5d368b9809c4d2110"
+    },
+    {
+      "bytes": 436,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/REPEATED_SEPARATE_ROOTS.json",
+      "sha256": "473f6d0795ae0fd693a9efc71b2c75a4c554bb00fa399ae62c6d86765a2b0695"
+    },
+    {
+      "bytes": 362,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/REP_REVERSE_SHIFT.json",
+      "sha256": "e558027063a9e7aba4ebecbb6d8ab06397a936d63814c0158a88ed920d999168"
+    },
+    {
+      "bytes": 432,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/REP_SCALED_DUPLICATE.json",
+      "sha256": "2fcb58d6ba7967d667928d4336bb498e33662c67dff33bda3b04924bd88ad518"
+    },
+    {
+      "bytes": 368,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/REP_SHIFT_CLOSED_ENDPOINT.json",
+      "sha256": "7ce52fdfda663dc349fdea903e3b09eeee971d8b74595e5337a52af961b40990"
+    },
+    {
+      "bytes": 368,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/REP_SHIFT_NEGATIVE_EMPTY.json",
+      "sha256": "ecb891bed306e72f5670700de5312ba32ba88b16c88327359e9c5c6786fdf966"
+    },
+    {
+      "bytes": 361,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/REP_SHIFT_NONNEG.json",
+      "sha256": "911a1a705d81a7e251149735b25e5ca7ca01cfb76e96d23429e259bc66da15a3"
+    },
+    {
+      "bytes": 367,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/REP_SHIFT_OPEN_ENDPOINT.json",
+      "sha256": "412820feff2bfeb972aa75b49d4b2d8601b2c1f4e468d1cb4b96bf3ed1bca974"
+    },
+    {
+      "bytes": 355,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/REP_ZERO_EQ.json",
+      "sha256": "302f11339832cf130cf0f1d56b0a304b7d52a3d8f65ea64b307d4e0280fa8390"
+    },
+    {
+      "bytes": 367,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/REP_ZERO_GLOBAL_NONNEG.json",
+      "sha256": "be2812b06a41f284f96f8fa52e2ef791d3f3a6c4e2b9e82d0f3306e3d9a0a007"
+    },
+    {
+      "bytes": 368,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/REP_ZERO_STRICT_GT_FALSE.json",
+      "sha256": "2ce669dd22e00a1fecfd6afe6638b15601f435a1f435d013059ea9ba3eb6061a"
+    },
+    {
+      "bytes": 470,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/SHARED_SUBRESULTANT_FORALL.json",
+      "sha256": "e0b7e27be646d65324e9b847b5a54d463eeb99ca708d07713bcb3cb56ca72898"
+    },
+    {
+      "bytes": 468,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/SHARED_SUBRESULTANT_TURN.json",
+      "sha256": "99ba75d20225be6a514d87e2f3cdb0a97b23b1d629bf1845dcd12f95a5a5a514"
+    },
+    {
+      "bytes": 522,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/SHARED_THREE_CURVES.json",
+      "sha256": "87748242becd8496c4999d508bb2706c8e32db31e1befdd2e7e0159dba9a9011"
+    },
+    {
+      "bytes": 449,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/SHARED_TRANSVERSE.json",
+      "sha256": "caaa67863b0c4d83dcece370110121c67f3852596cd5d0f5520aa05f554f8462"
+    },
+    {
+      "bytes": 456,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/SHARED_TRANSVERSE_FORALL.json",
+      "sha256": "6a6fe98ad0c1c79bdff20675c7079952abd5c6fc3578e89967518f55644d4d82"
+    },
+    {
+      "bytes": 452,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/SHARED_WITH_Y_BOUND_FALSE.json",
+      "sha256": "cc9ce971715ea576df04ebf948a1350a968f7b1de11c90e4f9ce585f7a5e913d"
+    },
+    {
+      "bytes": 450,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/SHARED_WITH_Y_BOUND_TRUE.json",
+      "sha256": "62f16ead58d62cefbc904a1b4853f32f76c55177f8173026b465e284a7d4e6bc"
+    },
+    {
+      "bytes": 516,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/SHARED_YX_WITH_AXIS.json",
+      "sha256": "75017ef0bdb6a47f92cfef17873d8432d3b7f2623f1c2ea8c7129a4c619ea965"
+    },
+    {
+      "bytes": 470,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/X_DEPENDENT_PROPORTIONAL_REPEAT.json",
+      "sha256": "5a5d6b000b471096df921e1cf7d0c14ec70475571c36fa12c44d3cade00a1cbb"
+    },
+    {
+      "bytes": 462,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/X_DEPENDENT_SHARED_NONSTRICT.json",
+      "sha256": "0de17a36190e50b558833b5419b265c739fad07b11be63349add9d35d2b7975e"
+    },
+    {
+      "bytes": 359,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/ZERO_ONLY_Y_DOMAIN.json",
+      "sha256": "a471331c49b762dd5ed68c991a7306a601cd25bdf0a5aabb7c189bf651d07348"
+    },
+    {
+      "bytes": 366,
+      "path": "M19_DELTA_ONLY/fixtures/m19_new/ZERO_ONLY_Y_DOMAIN_CLOSED.json",
+      "sha256": "457803a82b2885ef57eb4d4f7a9387b6044719443b1180bba1c9889948d7a857"
+    },
+    {
+      "bytes": 21154,
+      "path": "M19_DELTA_ONLY/paper/AGPM_M19_\u5171\u540c\u56e0\u5b50\u5206\u5c64\u96f6\u5316\u622a\u9762\u8207\u9000\u5316CAD\u8b49\u66f8_\u6b63\u5f0fUTF8.md",
+      "sha256": "2403fc48d8fab8c33832681b643f1e570a1536c33f2ac1fca46f4ddc1ffdf6e7"
+    },
+    {
+      "bytes": 7308,
+      "path": "M19_DELTA_ONLY/references/M18_PARENT_SHA256_PIN.json",
+      "sha256": "988fc7c945fee372bab8bd2833bf2c4412bf6b253aa01e3c420b555828257a0d"
+    },
+    {
+      "bytes": 175191,
+      "path": "M19_DELTA_ONLY/references/M18_REFERENCE_RECEIPTS.json",
+      "sha256": "b8df74a389d90c8f347081132c9327560d7548ff11d2a14ed344663857be85e7"
+    },
+    {
+      "bytes": 391,
+      "path": "M19_DELTA_ONLY/references/M18_UNKNOWN_RECEIPTS.json",
+      "sha256": "dd1369595321aa219892920c4edf7449c829850240fa4279784ccc44ac7a3285"
+    },
+    {
+      "bytes": 2668,
+      "path": "M19_DELTA_ONLY/scripts/build_reference.py",
+      "sha256": "79b9ec1fe47aaa1bd95d06cc48fc3a958060553ad5b1ce3714ce4a2e501aeeee"
+    },
+    {
+      "bytes": 759,
+      "path": "M19_DELTA_ONLY/scripts/check_determinism.py",
+      "sha256": "6cc4ed7310383d20d6c4b350710816ea4bf293a2fddbb7e401907fbc883314b0"
+    },
+    {
+      "bytes": 2558,
+      "path": "M19_DELTA_ONLY/scripts/check_independent.py",
+      "sha256": "e4bd39bcd1dbfaf23c3fc435014629338e40d25c8898559d6814eaf0a701f19d"
+    },
+    {
+      "bytes": 1990,
+      "path": "M19_DELTA_ONLY/scripts/check_m18_bridge.py",
+      "sha256": "661c1a885f3eb42ff5800aa02c24afc687b9a9299520999725da746a265b59d0"
+    },
+    {
+      "bytes": 741,
+      "path": "M19_DELTA_ONLY/scripts/check_stress.py",
+      "sha256": "cd0796f14310b9d94c18c7ec0d4a6cbdbc39de41ab0829b1fcfa2fbd4677e4eb"
+    },
+    {
+      "bytes": 4270,
+      "path": "M19_DELTA_ONLY/scripts/generate_fixtures.py",
+      "sha256": "fe63589550d1dbab3760ff62aeb46aa0613ff2a1d2d6049b3c8fef9e30b53924"
+    },
+    {
+      "bytes": 1365,
+      "path": "M19_DELTA_ONLY/scripts/optional_sympy_audit.py",
+      "sha256": "68235ea482d95563d6d4dc1da33c4545e8d31a755db1554a90d2dcaeb731a95c"
+    },
+    {
+      "bytes": 5824,
+      "path": "M19_DELTA_ONLY/scripts/run_local_validation.ps1",
+      "sha256": "4563abb6a2e0a1b3c3b247b54f39dc060abd854f0b3e0f11caa66d537d2cb22a"
+    },
+    {
+      "bytes": 3602,
+      "path": "M19_DELTA_ONLY/scripts/stress_falsification.py",
+      "sha256": "102a82c8333726997e5c35d8be0197eeb64a8518edd6ec52e8963543b998a6d8"
+    },
+    {
+      "bytes": 2846,
+      "path": "M19_DELTA_ONLY/scripts/verify_parent.py",
+      "sha256": "490a41ef6c557f1f3f717ec836ee0ddd77d2e68fe59d2a70e247c5e8a8a5c8fc"
+    },
+    {
+      "bytes": 0,
+      "path": "M19_DELTA_ONLY/src/agpm_m18/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 13074,
+      "path": "M19_DELTA_ONLY/src/agpm_m18/_m16_checker_ref.py",
+      "sha256": "d30b6812edbb11781a843c26c26a0f6c27edf09e4e75f685dcf062d6d589e435"
+    },
+    {
+      "bytes": 4529,
+      "path": "M19_DELTA_ONLY/src/agpm_m18/algebra.py",
+      "sha256": "6f4ae573a28649059d46e4aebc7ee46f960e192dcd7332d8014e4cc313519489"
+    },
+    {
+      "bytes": 15273,
+      "path": "M19_DELTA_ONLY/src/agpm_m18/engine.py",
+      "sha256": "6fbf8ea8114b3cecdf22a97a2c22f2b4d403bca9026e35bc1dd8306338bf03f2"
+    },
+    {
+      "bytes": 10763,
+      "path": "M19_DELTA_ONLY/src/agpm_m18/independent_checker.py",
+      "sha256": "e7c7e370dc75aad57562941110d6fd00af61fb827c1a06c59e7f91fecb0c9ed9"
+    },
+    {
+      "bytes": 1137,
+      "path": "M19_DELTA_ONLY/src/agpm_m18/producer.py",
+      "sha256": "efe7d89a28ace0b1ac6dd5f175314046e97e73303ac0206738899892f40773a3"
+    },
+    {
+      "bytes": 519,
+      "path": "M19_DELTA_ONLY/src/agpm_m18/producer_free_json.py",
+      "sha256": "169609efcbbf4debd30567aeef6bfe9959b2a712e76512fbd4766cc95e5c1cbe"
+    },
+    {
+      "bytes": 67,
+      "path": "M19_DELTA_ONLY/src/agpm_m19/__init__.py",
+      "sha256": "a53efd34a0a8c996c76eaab1d72a392b57b4355bdc8d575bedd5d8576a4f2f55"
+    },
+    {
+      "bytes": 8027,
+      "path": "M19_DELTA_ONLY/src/agpm_m19/independent_checker.py",
+      "sha256": "33b411366ea8e042df8021bd06e87b5ec72001cb95d9ad0d4f1849fd6b664ba9"
+    },
+    {
+      "bytes": 6502,
+      "path": "M19_DELTA_ONLY/src/agpm_m19/producer.py",
+      "sha256": "9476ac85faa78450cdfdf720974e3c023f1a2f34c1c5fe9fb4a21fe19028b685"
+    },
+    {
+      "bytes": 11068,
+      "path": "M19_DELTA_ONLY/tests/test_m19_degeneracy.py",
+      "sha256": "b473ca10d05b0a70ad4006607eb7d55c43be56572d9deb3ac9021613e928ec44"
+    },
+    {
+      "bytes": 2865,
+      "path": "README.md",
+      "sha256": "86620c908759a5ea1366b40d935e75c45584d0d86b436ca70f4e1d9a0ac7826d"
+    },
+    {
+      "bytes": 4173,
+      "path": "verify_release.py",
+      "sha256": "97188344de0317afa34f44311e2019922ad1eef0f33c3f4e7683d844361b9d57"
+    }
+  ],
+  "parent_commit": "9c428d4c0c105c6987249c711b0d3b6c851d116c",
+  "schema": "agpm-m19-degenerate-cad-add-only-release-sha256-v1",
+  "scope": {
+    "bsd_proved": false,
+    "general_cad": false,
+    "general_quantifier_elimination": false,
+    "grh_proved": false,
+    "lean_checked": false,
+    "rh_proved": false
+  },
+  "source_counts": {
+    "certified": 69,
+    "m18_historical_unknown_recaptured": 3,
+    "m18_originals": 41,
+    "m19_new": 28
+  }
+}

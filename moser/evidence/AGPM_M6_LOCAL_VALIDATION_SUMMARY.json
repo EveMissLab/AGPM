@@ -1,0 +1,26 @@
+{
+  "all_tests": 246,
+  "checker_depends_on_prior_independent_m5_checker": true,
+  "checker_independent_of_m6_producer": true,
+  "continuous_fiber_quantifier_elimination": false,
+  "date": "2026-11-11",
+  "github_actions_used": false,
+  "lean_coq_verified": false,
+  "m6_cases": 28,
+  "m6_tests": 60,
+  "m6_verdict_counts": {
+    "ACCEPTED_M6_ALL_BASE_ALL_FIBERS_PROVED": 4,
+    "ACCEPTED_M6_ALL_BASE_NO_FIBER_PROVED": 5,
+    "ACCEPTED_M6_ALL_BASE_SOME_FIBER_PROVED": 3,
+    "ACCEPTED_M6_EXISTS_BASE_ALL_FIBERS_PROVED": 1,
+    "ACCEPTED_M6_EXISTS_PAIR_PROVED": 3,
+    "UNRESOLVED_ONLY": 12
+  },
+  "prior_m0_to_m5_tests": 186,
+  "project": "AGPM",
+  "remote_repository_modified": false,
+  "rh_grh_proof_claim": false,
+  "testing_environment": "local container Python; NOT Windows Python 3.14",
+  "version": "M6",
+  "windows_local_validation": "NOT_RUN_THIS_TURN"
+}

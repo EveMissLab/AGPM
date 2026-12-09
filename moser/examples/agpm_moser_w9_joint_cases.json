@@ -1,0 +1,25 @@
+{
+  "schema": "agpm-moser-w9-examples-v1",
+  "cases": [
+    {
+      "id": "complete_joint_catalog",
+      "parent_w8_replay_sha256": "f33e005959a02aa6129de8e0ba49fa689c14a5f10e44bbdb818ce0d5b7c87827",
+      "parent_w8_main_certificate_sha256": "f36c97b978988f729b51cf84008fda365df7dee6d6797da6d93920bbd0d47645",
+      "support_inward_denominator": 65536,
+      "support_inward_steps": 35,
+      "normal_tilt_denominator": 32768,
+      "max_catalog_candidates": 17,
+      "search_policy": "BOUNDED_JOINT_NORMAL_RHS_WITH_EXACT_PATHWISE_TRANSLATION"
+    },
+    {
+      "id": "budget_4_joint_catalog",
+      "parent_w8_replay_sha256": "f33e005959a02aa6129de8e0ba49fa689c14a5f10e44bbdb818ce0d5b7c87827",
+      "parent_w8_main_certificate_sha256": "f36c97b978988f729b51cf84008fda365df7dee6d6797da6d93920bbd0d47645",
+      "support_inward_denominator": 65536,
+      "support_inward_steps": 35,
+      "normal_tilt_denominator": 32768,
+      "max_catalog_candidates": 4,
+      "search_policy": "BOUNDED_JOINT_NORMAL_RHS_WITH_EXACT_PATHWISE_TRANSLATION"
+    }
+  ]
+}

@@ -1,0 +1,478 @@
+{
+  "cases": {
+    "band_empty": {
+      "certificate": {
+        "box": [
+          [
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "claim": "EMPTY_PROVED",
+        "formula": {
+          "axis": 0,
+          "lower": "1",
+          "tag": "band",
+          "upper": "2"
+        },
+        "pi_terms": 12,
+        "proof": {
+          "rule": "ATOM"
+        },
+        "schema": "agpm-m1-cert-v1",
+        "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+        "witness": null
+      },
+      "check": {
+        "accepted": true,
+        "detail": "proof tree was independently rechecked",
+        "verdict": "ACCEPTED_EMPTY_PROVED"
+      }
+    },
+    "band_full": {
+      "certificate": {
+        "box": [
+          [
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "claim": "FULL_PROVED",
+        "formula": {
+          "axis": 0,
+          "lower": "0",
+          "tag": "band",
+          "upper": "1"
+        },
+        "pi_terms": 12,
+        "proof": {
+          "rule": "ATOM"
+        },
+        "schema": "agpm-m1-cert-v1",
+        "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+        "witness": null
+      },
+      "check": {
+        "accepted": true,
+        "detail": "proof tree was independently rechecked",
+        "verdict": "ACCEPTED_FULL_PROVED"
+      }
+    },
+    "false_overlap_same_cell": {
+      "certificate": {
+        "box": [
+          [
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "claim": "EMPTY_PROVED",
+        "formula": {
+          "left": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "1/2"
+          },
+          "right": {
+            "axis": 0,
+            "lower": "1/2",
+            "tag": "band",
+            "upper": "1"
+          },
+          "tag": "and"
+        },
+        "pi_terms": 12,
+        "proof": {
+          "rule": "BAND_DISJOINT"
+        },
+        "schema": "agpm-m1-cert-v1",
+        "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+        "witness": null
+      },
+      "check": {
+        "accepted": true,
+        "detail": "proof tree was independently rechecked",
+        "verdict": "ACCEPTED_EMPTY_PROVED"
+      }
+    },
+    "linear_empty": {
+      "certificate": {
+        "box": [
+          [
+            "2",
+            "3"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "claim": "EMPTY_PROVED",
+        "formula": {
+          "bias": "-1",
+          "coeffs": [
+            "1",
+            "0"
+          ],
+          "relation": "le",
+          "tag": "affine"
+        },
+        "pi_terms": 12,
+        "proof": {
+          "rule": "ATOM"
+        },
+        "schema": "agpm-m1-cert-v1",
+        "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+        "witness": null
+      },
+      "check": {
+        "accepted": true,
+        "detail": "proof tree was independently rechecked",
+        "verdict": "ACCEPTED_EMPTY_PROVED"
+      }
+    },
+    "pi_inner_empty": {
+      "certificate": {
+        "box": [
+          [
+            "0",
+            "1/4"
+          ],
+          [
+            "0",
+            "1/4"
+          ]
+        ],
+        "claim": "EMPTY_PROVED",
+        "formula": {
+          "center": [
+            "0",
+            "0"
+          ],
+          "radius": "1",
+          "shell": 1,
+          "tag": "inner_pi"
+        },
+        "pi_terms": 12,
+        "proof": {
+          "rule": "ATOM"
+        },
+        "schema": "agpm-m1-cert-v1",
+        "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+        "witness": null
+      },
+      "check": {
+        "accepted": true,
+        "detail": "proof tree was independently rechecked",
+        "verdict": "ACCEPTED_EMPTY_PROVED"
+      }
+    },
+    "pi_inner_full": {
+      "certificate": {
+        "box": [
+          [
+            "0",
+            "1/4"
+          ],
+          [
+            "0",
+            "1/4"
+          ]
+        ],
+        "claim": "FULL_PROVED",
+        "formula": {
+          "center": [
+            "0",
+            "0"
+          ],
+          "radius": "1",
+          "shell": 0,
+          "tag": "inner_pi"
+        },
+        "pi_terms": 12,
+        "proof": {
+          "rule": "ATOM"
+        },
+        "schema": "agpm-m1-cert-v1",
+        "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+        "witness": null
+      },
+      "check": {
+        "accepted": true,
+        "detail": "proof tree was independently rechecked",
+        "verdict": "ACCEPTED_FULL_PROVED"
+      }
+    },
+    "pi_outer_empty": {
+      "certificate": {
+        "box": [
+          [
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "claim": "EMPTY_PROVED",
+        "formula": {
+          "center": [
+            "0",
+            "0"
+          ],
+          "shell": 1,
+          "tag": "outer_pi"
+        },
+        "pi_terms": 12,
+        "proof": {
+          "rule": "ATOM"
+        },
+        "schema": "agpm-m1-cert-v1",
+        "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+        "witness": null
+      },
+      "check": {
+        "accepted": true,
+        "detail": "proof tree was independently rechecked",
+        "verdict": "ACCEPTED_EMPTY_PROVED"
+      }
+    },
+    "pi_outer_full": {
+      "certificate": {
+        "box": [
+          [
+            "4",
+            "5"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "claim": "FULL_PROVED",
+        "formula": {
+          "center": [
+            "0",
+            "0"
+          ],
+          "shell": 1,
+          "tag": "outer_pi"
+        },
+        "pi_terms": 12,
+        "proof": {
+          "rule": "ATOM"
+        },
+        "schema": "agpm-m1-cert-v1",
+        "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+        "witness": null
+      },
+      "check": {
+        "accepted": true,
+        "detail": "proof tree was independently rechecked",
+        "verdict": "ACCEPTED_FULL_PROVED"
+      }
+    },
+    "split_full_partition": {
+      "certificate": {
+        "box": [
+          [
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "claim": "FULL_PROVED",
+        "formula": {
+          "left": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "1/2"
+          },
+          "right": {
+            "axis": 0,
+            "lower": "1/2",
+            "tag": "band",
+            "upper": "1"
+          },
+          "tag": "or"
+        },
+        "pi_terms": 12,
+        "proof": {
+          "axis": 0,
+          "cut": "1/2",
+          "left": {
+            "child": {
+              "rule": "ATOM"
+            },
+            "rule": "OR_FULL_LEFT"
+          },
+          "right": {
+            "child": {
+              "rule": "ATOM"
+            },
+            "rule": "OR_FULL_RIGHT"
+          },
+          "rule": "SPLIT_FULL"
+        },
+        "schema": "agpm-m1-cert-v1",
+        "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+        "witness": null
+      },
+      "check": {
+        "accepted": true,
+        "detail": "proof tree was independently rechecked",
+        "verdict": "ACCEPTED_FULL_PROVED"
+      }
+    },
+    "tautology_unresolved_annulus": {
+      "certificate": {
+        "box": [
+          [
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "claim": "FULL_PROVED",
+        "formula": {
+          "left": {
+            "center": [
+              "0",
+              "0"
+            ],
+            "shell": 1,
+            "tag": "outer_pi"
+          },
+          "right": {
+            "child": {
+              "center": [
+                "0",
+                "0"
+              ],
+              "shell": 1,
+              "tag": "outer_pi"
+            },
+            "tag": "not"
+          },
+          "tag": "or"
+        },
+        "pi_terms": 12,
+        "proof": {
+          "rule": "TAUTOLOGY_COMPLEMENT"
+        },
+        "schema": "agpm-m1-cert-v1",
+        "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+        "witness": null
+      },
+      "check": {
+        "accepted": true,
+        "detail": "proof tree was independently rechecked",
+        "verdict": "ACCEPTED_FULL_PROVED"
+      }
+    },
+    "unknown_mixed_cell": {
+      "certificate": {
+        "box": [
+          [
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "claim": "UNKNOWN",
+        "formula": {
+          "axis": 0,
+          "lower": "0",
+          "tag": "band",
+          "upper": "1/2"
+        },
+        "pi_terms": 12,
+        "proof": null,
+        "schema": "agpm-m1-cert-v1",
+        "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+        "witness": null
+      },
+      "check": {
+        "accepted": true,
+        "detail": "no mathematical claim certified",
+        "verdict": "UNRESOLVED_ONLY"
+      }
+    },
+    "witness_compound": {
+      "certificate": {
+        "box": [
+          [
+            "4",
+            "8"
+          ],
+          [
+            "0",
+            "4"
+          ]
+        ],
+        "claim": "WITNESS_PROVED",
+        "formula": {
+          "left": {
+            "center": [
+              "0",
+              "0"
+            ],
+            "shell": 1,
+            "tag": "outer_pi"
+          },
+          "right": {
+            "axis": 0,
+            "lower": "4",
+            "tag": "band",
+            "upper": "8"
+          },
+          "tag": "and"
+        },
+        "pi_terms": 12,
+        "proof": null,
+        "schema": "agpm-m1-cert-v1",
+        "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+        "witness": [
+          "4",
+          "1"
+        ]
+      },
+      "check": {
+        "accepted": true,
+        "detail": "source rational witness independently checked",
+        "verdict": "ACCEPTED_WITNESS_PROVED"
+      }
+    }
+  },
+  "count": 12,
+  "mechanical_formal_proof": false,
+  "no_rh_or_grh_claim": true,
+  "offline_only": true,
+  "project": "EveMissLab Theory-to-Algorithm / AGPM-M1",
+  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+  "version": "2026-11-11-m1"
+}

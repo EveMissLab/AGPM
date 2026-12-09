@@ -1,0 +1,26 @@
+{
+  "schema": "agpm-moser-ads-r04-cases-v1",
+  "cases": [
+    {
+      "case_id": "wetzel_radial_delta_1_16",
+      "family_preset": "wetzel_wedge_11_radial",
+      "delta": "1/16",
+      "rho": "1/8",
+      "samples_per_segment": 4
+    },
+    {
+      "case_id": "wetzel_radial_delta_1_32",
+      "family_preset": "wetzel_wedge_11_radial",
+      "delta": "1/32",
+      "rho": "1/8",
+      "samples_per_segment": 6
+    },
+    {
+      "case_id": "wetzel_pinch_anisotropic_delta_1_16",
+      "family_preset": "wetzel_wedge_11_pinch_anisotropic",
+      "delta": "1/16",
+      "rho": "1/8",
+      "samples_per_segment": 4
+    }
+  ]
+}

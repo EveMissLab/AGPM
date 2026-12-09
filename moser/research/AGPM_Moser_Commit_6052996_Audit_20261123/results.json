@@ -1,0 +1,24 @@
+{
+  "commit": "605299624ed787b4f91af1094e69189a135df6ab",
+  "families": {
+    "narrow": {
+      "area_K_0": "277/1500",
+      "area_K_1": "29/50",
+      "area_K_h_lower": "17392807/40837500",
+      "compare": "A(K_h*) >= A(K_h_lower) > 11/42 > pi/12 >= alpha_conv",
+      "h_lower_bound": "94/165",
+      "strict_area_gap_over_11_over_42": "46880899/285862500"
+    },
+    "sleek": {
+      "area_K_0": "479/3000",
+      "area_K_1": "29/50",
+      "area_K_h_lower": "46825439/108300000",
+      "compare": "A(K_h*) >= A(K_h_lower) > 11/42 > pi/12 >= alpha_conv",
+      "h_lower_bound": "119/190",
+      "strict_area_gap_over_11_over_42": "129228073/758100000"
+    }
+  },
+  "forced_width_rational_lower_bound": "219/500",
+  "unit_broadworm_hull_vertices": 5,
+  "unit_broadworm_min_width_sq": "1075925150484804/5608231266015625"
+}

@@ -1,0 +1,99 @@
+{
+  "receipt": {
+    "claim": "NO_SOURCE_FEASIBLE_POINT_PROJECTS_INTO_TARGET",
+    "mode": "GLOBAL_DISJOINT",
+    "proof": {
+      "terms": [
+        {
+          "squares": [
+            {
+              "poly": [
+                {
+                  "coeff": "1",
+                  "exp": [
+                    0
+                  ]
+                }
+              ],
+              "weight": "1"
+            }
+          ],
+          "subset": [
+            0
+          ]
+        },
+        {
+          "squares": [
+            {
+              "poly": [
+                {
+                  "coeff": "1",
+                  "exp": [
+                    0
+                  ]
+                }
+              ],
+              "weight": "1"
+            }
+          ],
+          "subset": [
+            1
+          ]
+        }
+      ]
+    },
+    "schema": "agpm-m14-semi-proof-receipt-v1",
+    "scope_guards": {
+      "bsd_proved": false,
+      "complete_quantifier_elimination": false,
+      "general_nonlinear_theorem": false,
+      "grh_proved": false,
+      "lean_coq_checked": false,
+      "rh_proved": false
+    },
+    "source_sha256": "e16702b223cbfb493dcd4bbb262f0fb734182adbf38a7a0232b329a19d431c1b"
+  },
+  "source": {
+    "dimension": 1,
+    "projection": [
+      [
+        {
+          "coeff": "1",
+          "exp": [
+            1
+          ]
+        }
+      ]
+    ],
+    "schema": "agpm-m14-semi-source-v1",
+    "scope": "ALL_REAL_VECTORS",
+    "source_constraints": [
+      [
+        {
+          "coeff": "-1",
+          "exp": [
+            2
+          ]
+        }
+      ]
+    ],
+    "source_id": "QUADRATIC_DISJOINT",
+    "target_constraints": [
+      [
+        {
+          "coeff": "-1",
+          "exp": [
+            0
+          ]
+        },
+        {
+          "coeff": "1",
+          "exp": [
+            2
+          ]
+        }
+      ]
+    ],
+    "theory": "REAL_SEMIALGEBRAIC"
+  }
+}

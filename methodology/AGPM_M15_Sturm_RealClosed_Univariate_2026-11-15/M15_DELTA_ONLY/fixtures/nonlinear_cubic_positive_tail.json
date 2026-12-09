@@ -1,0 +1,1 @@
+{"expected_truth":true,"source":{"atoms":[{"coeffs":["0","-1","0","1"],"relation":">"}],"domain":{"lower":"2","lower_closed":true,"upper":null,"upper_closed":false},"formula":{"atom":0},"quantifier":"EXISTS","schema":"agpm-m15-univariate-source-v1","source_id":"NONLINEAR_CUBIC_POSITIVE_TAIL","variable":"x"}}

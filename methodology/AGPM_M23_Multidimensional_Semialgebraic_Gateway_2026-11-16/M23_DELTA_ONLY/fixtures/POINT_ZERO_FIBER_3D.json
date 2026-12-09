@@ -1,0 +1,1 @@
+{"mode":"SOURCE_WITNESS","source":{"base_atoms":[],"base_axes":[["-1","1"],["-1","1"],["-1","1"]],"grid_axes":[["-1","0","1"],["-1","0","1"],["-1","0","1"]],"schema":"agpm-m23-parametric-fiber-source-v1","source_id":"POINT_ZERO_FIBER_3D","z_atoms":[{"a":[],"b":[[0,0,0,"-5"],[0,0,2,"1"],[0,2,0,"1"],[2,0,0,"1"]],"op":"lt"}],"z_interval":["0","1"]},"witness":["0","0","0","0"]}

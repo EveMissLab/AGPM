@@ -1,0 +1,62 @@
+{
+  "schema": "agpm-m11-additive-sha256-v1",
+  "date": "2026-11-11",
+  "files": [
+    {
+      "path": "src/eml_t2a/agpm/m11_planner.py",
+      "sha256": "e258f5fb1e5c38568cb8135cc74df0ecc980f5a9870e1c62d99cb2442e8254c4"
+    },
+    {
+      "path": "src/eml_t2a/agpm/m11_checker.py",
+      "sha256": "81825647333d3cb433e2e41973b4b58859f557669e6233309a3f9f590015059c"
+    },
+    {
+      "path": "tests/test_agpm_m11.py",
+      "sha256": "397f488d028d1fc7dc6b4f0dd251d8add18d873ac57c63b81c074f671c753099"
+    },
+    {
+      "path": "scripts/profile_agpm_m11.py",
+      "sha256": "3b3cdee6eb66a9c7deb4472a854ef7ded5232a860872838245f3601a0c8703e6"
+    },
+    {
+      "path": "scripts/run_agpm_m11.py",
+      "sha256": "6999c84ca1640f9ae97d665b6ecc1cf04c465464d2fd7ca5b8ece7c8bfb044e4"
+    },
+    {
+      "path": "scripts/verify_agpm_m11_bundle.py",
+      "sha256": "8a809ea14443838b7bc1db11f1408f58c4526cbb8e1311238d891ef403cfc2ec"
+    },
+    {
+      "path": "scripts/verify_agpm_m11_delta_manifest.py",
+      "sha256": "c3ec2eedf82f2862a4d9610dc2b27346dd4008c54836944fc2139cb69cb2974b"
+    },
+    {
+      "path": "docs/agpm/AGPM_M11_EXECUTABLE_CONTRACT.md",
+      "sha256": "bde5e732bf76dbdddf4b5237dd59db359726f80444639ed468db6a970e4a87d2"
+    },
+    {
+      "path": "docs/agpm/AGPM_M11_VALIDATION_REPORT.md",
+      "sha256": "6386421c80943cad2ed8e2aea3e2c2da81da1969a6fbdf347ea91716b23501eb"
+    },
+    {
+      "path": "evidence/AGPM_M11_REFERENCE_REPLAY.json",
+      "sha256": "8ea5f7e21a5c05b3c92475d672e35a1fb079058dd85869753db49c9b720ccfd3"
+    },
+    {
+      "path": "evidence/AGPM_M11_LOCAL_VALIDATION_SUMMARY.json",
+      "sha256": "da2b571e5427b65f0f348c789f2dff8240e4fed3e17b234de59c2fef6dce620d"
+    },
+    {
+      "path": "run_m11_windows_local.bat",
+      "sha256": "689158a615dcecb37adfe9358ca42287c11676961fc79e250da44dabc429c77b"
+    },
+    {
+      "path": "run_m11_posix_local.sh",
+      "sha256": "51163614d3d771846ec5a5f5b7709d6af1b192849908e61d2b6e67fb2cfc5d0f"
+    },
+    {
+      "path": "M11_README.md",
+      "sha256": "fcac5900994e115011c74f9ae876e6d388578c49afb24d08249ce6a3e08f4366"
+    }
+  ]
+}

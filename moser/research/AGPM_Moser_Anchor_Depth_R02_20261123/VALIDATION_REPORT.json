@@ -1,0 +1,14 @@
+{
+  "project": "AGPM_Moser_Anchor_Depth_R02_20261123",
+  "version": "R02/v0.1.0",
+  "report_type": "source_bundle_self_tests",
+  "python_unit_tests": 20,
+  "python_unit_tests_passed": 20,
+  "cpp17_independent_finite_check": "passed",
+  "exact_examples_certificate": "regenerated-identically",
+  "markdown_canonical_math_delimiters": "passed",
+  "global_moser_optimality_verified": false,
+  "convex_moser_unique_minimizer_verified": false,
+  "full_analytic_theorem_kernel_formalized": false,
+  "research_conclusion": "finite forcing duality and escape-length reformulation reconstructed; matching lower bound, candidate universality, and equality rigidity remain open"
+}

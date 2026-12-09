@@ -1,0 +1,35 @@
+{
+  "case_id": "M25_QUAD_CONDITIONAL",
+  "expected_status": "CERTIFIED",
+  "hypothesis_value": false,
+  "m13_mode": null,
+  "m13_proof": null,
+  "m24_mode": null,
+  "m24_witness": null,
+  "source": {
+    "atoms": [
+      {
+        "coeffs": [
+          "-1",
+          "0",
+          "1"
+        ],
+        "relation": "<="
+      }
+    ],
+    "domain": {
+      "lower": "0",
+      "lower_closed": true,
+      "upper": "1",
+      "upper_closed": true
+    },
+    "formula": {
+      "atom": 0
+    },
+    "quantifier": "EXISTS",
+    "schema": "agpm-m15-univariate-source-v1",
+    "source_id": "M25_QUAD_CONDITIONAL",
+    "variable": "x"
+  },
+  "style": "CONDITIONAL"
+}

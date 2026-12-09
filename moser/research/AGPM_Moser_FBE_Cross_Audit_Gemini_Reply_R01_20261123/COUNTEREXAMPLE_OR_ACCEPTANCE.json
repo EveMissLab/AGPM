@@ -1,0 +1,19 @@
+{
+  "fbe_r02_receipt_sha256": "b804df93028f7682d653bacf9646bd8a7800bd8da55e1d3602f34e7ad9729d77",
+  "honest_open_status": {
+    "all_W1_universality_of_K_fbe2_proved": false,
+    "equality_shape_rigidity_unique_moser_cover_proved": false,
+    "exact_moser_convex_constant_alpha_c_solved": false,
+    "lean_coq_checked": false
+  },
+  "schema": "agpm-moser-cross-audit-r01-verdict-v1",
+  "tasks": {
+    "extension_all_o2_23leaf_farkas_proof_vs_fbe_r01": "PASS",
+    "task_1_source_hull_and_area_50485813_over_200000000": "PASS",
+    "task_2_exact_unit_length_worm_CrossAudit4_9_20": "PASS",
+    "task_3_independent_all_o2_4chart_27leaf_farkas_proof": "PASS",
+    "task_4_robustness_above_1_over_3000_and_float_keq_bridge": "PASS",
+    "task_5_enantiomer_complete_17curve_fbe_r02_upgrade": "PASS_FINITE_SUITE_ONLY"
+  },
+  "verdict": "ACCEPTED_EXACT_ALL_O2_UNSAT_AND_UPGRADED_TO_FBE_R02"
+}

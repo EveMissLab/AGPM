@@ -1,0 +1,98 @@
+{
+  "commands": [
+    {
+      "cmd": [
+        "/opt/pyvenv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "<PACKAGE_ROOT>/M20_DELTA_ONLY/tests",
+        "-p",
+        "test_*.py",
+        "-q"
+      ],
+      "returncode": 0,
+      "stderr_sha256": "6db50ea166e931188b8915437411560c8bef56d6076071bee21a433113c5be9e",
+      "stderr_tail": "----------------------------------------------------------------------\nRan 179 tests in 1.058s\n\nOK\n",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_tail": ""
+    },
+    {
+      "cmd": [
+        "/opt/pyvenv/bin/python",
+        "<PACKAGE_ROOT>/M20_DELTA_ONLY/scripts/check_independent.py"
+      ],
+      "returncode": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_tail": "",
+      "stdout_sha256": "6346d7f27196744d5683c52c9f968c11b41d5934eaa8522cb8c28155aec7aa11",
+      "stdout_tail": "M20_INDEPENDENT: PASS | certified=17 | UNKNOWN=4 | base_roots=13 | y_roots=76 | cells=195 | general_CAD=false\n"
+    },
+    {
+      "cmd": [
+        "/opt/pyvenv/bin/python",
+        "<PACKAGE_ROOT>/M20_DELTA_ONLY/scripts/check_determinism.py"
+      ],
+      "returncode": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_tail": "",
+      "stdout_sha256": "a12ca995925beaef2ff0af61f0b4a2f53228ef4b2fd5802fc4ac4e37b5894b3d",
+      "stdout_tail": "M20_DETERMINISM: PASS | source fixtures=21 | byte-identical=true\n"
+    },
+    {
+      "cmd": [
+        "/opt/pyvenv/bin/python",
+        "<PACKAGE_ROOT>/M20_DELTA_ONLY/scripts/check_stress.py"
+      ],
+      "returncode": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_tail": "",
+      "stdout_sha256": "ab65d8c6f7ff76c718c026815cebf1155c43786906b28990af6fc4bc27e9fa27",
+      "stdout_tail": "M20_STRESS_REPLAY: PASS | sources=60 | sampled=900 | not_proof=true\n"
+    },
+    {
+      "cmd": [
+        "/opt/pyvenv/bin/python",
+        "<PACKAGE_ROOT>/M20_DELTA_ONLY/scripts/verify_parent.py"
+      ],
+      "returncode": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_tail": "",
+      "stdout_sha256": "266551a8707c88d159bc6074fb18874856b8f569bbdf8579716f6234da187927",
+      "stdout_tail": "M20_M19_UPSTREAM: PRELOCAL_PIN_AVAILABLE | local_parent_NOT_RECHECKED\n"
+    }
+  ],
+  "counts": {
+    "base_real_critical_roots": 13,
+    "bsd_proved": false,
+    "general_cad": false,
+    "grh_proved": false,
+    "lean_coq_checked": false,
+    "rh_proved": false,
+    "schema": "agpm-m20-reference-index-v1",
+    "source_count": 21,
+    "source_of_truth": "M20_FIXTURES_AND_INDEPENDENT_REPLAY",
+    "status_counts": {
+      "CERTIFIED": 17,
+      "REJECTED_SOURCE": 0,
+      "UNKNOWN": 4
+    },
+    "two_dimensional_cells": 195,
+    "vertical_isolated_roots": 76
+  },
+  "environment": {
+    "python": "3.13.5",
+    "system": "Linux"
+  },
+  "schema": "agpm-m20-prelocal-validation-v1",
+  "scope": {
+    "bsd_proved": false,
+    "general_cad": false,
+    "grh_proved": false,
+    "lean_coq_checked": false,
+    "rh_proved": false
+  },
+  "tests": 179,
+  "windows_local": "NOT_EXECUTED_IN_THIS_PACKAGE"
+}

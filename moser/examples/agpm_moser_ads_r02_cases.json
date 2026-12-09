@@ -1,0 +1,26 @@
+{
+  "schema": "agpm-moser-ads-r02-cases-v1",
+  "cases": [
+    {
+      "case_id": "narrow_delta_1_16",
+      "family_preset": "pythagorean_5_12_13_narrow",
+      "delta": "1/16",
+      "rho": "1/8",
+      "samples_per_segment": 4
+    },
+    {
+      "case_id": "narrow_delta_1_32",
+      "family_preset": "pythagorean_5_12_13_narrow",
+      "delta": "1/32",
+      "rho": "1/8",
+      "samples_per_segment": 6
+    },
+    {
+      "case_id": "balanced_delta_1_16",
+      "family_preset": "pythagorean_5_12_13_balanced",
+      "delta": "1/16",
+      "rho": "1/8",
+      "samples_per_segment": 4
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "finite_sampling_is_proof": false,
+  "forged_rehashed_rejected": 160,
+  "large_graphs": [
+    {
+      "case": 0,
+      "core": 21,
+      "nodes": 22
+    },
+    {
+      "case": 1,
+      "core": 28,
+      "nodes": 40
+    },
+    {
+      "case": 2,
+      "core": 35,
+      "nodes": 58
+    },
+    {
+      "case": 3,
+      "core": 42,
+      "nodes": 76
+    },
+    {
+      "case": 4,
+      "core": 49,
+      "nodes": 94
+    },
+    {
+      "case": 5,
+      "core": 56,
+      "nodes": 112
+    },
+    {
+      "case": 6,
+      "core": 63,
+      "nodes": 130
+    },
+    {
+      "case": 7,
+      "core": 70,
+      "nodes": 148
+    },
+    {
+      "case": 8,
+      "core": 77,
+      "nodes": 166
+    },
+    {
+      "case": 9,
+      "core": 84,
+      "nodes": 184
+    },
+    {
+      "case": 10,
+      "core": 91,
+      "nodes": 202
+    },
+    {
+      "case": 11,
+      "core": 98,
+      "nodes": 220
+    },
+    {
+      "case": 12,
+      "core": 105,
+      "nodes": 238
+    },
+    {
+      "case": 13,
+      "core": 112,
+      "nodes": 256
+    },
+    {
+      "case": 14,
+      "core": 119,
+      "nodes": 274
+    },
+    {
+      "case": 15,
+      "core": 126,
+      "nodes": 292
+    },
+    {
+      "case": 16,
+      "core": 133,
+      "nodes": 310
+    },
+    {
+      "case": 17,
+      "core": 140,
+      "nodes": 328
+    },
+    {
+      "case": 18,
+      "core": 147,
+      "nodes": 346
+    },
+    {
+      "case": 19,
+      "core": 154,
+      "nodes": 364
+    },
+    {
+      "case": 20,
+      "core": 161,
+      "nodes": 382
+    },
+    {
+      "case": 21,
+      "core": 168,
+      "nodes": 400
+    },
+    {
+      "case": 22,
+      "core": 175,
+      "nodes": 418
+    },
+    {
+      "case": 23,
+      "core": 182,
+      "nodes": 436
+    },
+    {
+      "case": 24,
+      "core": 189,
+      "nodes": 454
+    },
+    {
+      "case": 25,
+      "core": 196,
+      "nodes": 472
+    },
+    {
+      "case": 26,
+      "core": 203,
+      "nodes": 490
+    },
+    {
+      "case": 27,
+      "core": 210,
+      "nodes": 508
+    },
+    {
+      "case": 28,
+      "core": 217,
+      "nodes": 526
+    },
+    {
+      "case": 29,
+      "core": 224,
+      "nodes": 544
+    }
+  ],
+  "max_nodes": 544,
+  "scale_graphs": 30,
+  "schema": "agpm-m26-stress-v1"
+}

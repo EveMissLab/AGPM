@@ -1,0 +1,1 @@
+{"expected_truth":true,"source":{"atoms":[{"coeffs":["-2","0","1"],"relation":"<"}],"domain":{"lower":"-1","lower_closed":true,"upper":"1","upper_closed":true},"formula":{"atom":0},"quantifier":"FORALL","schema":"agpm-m15-univariate-source-v1","source_id":"STRICT_GAP","variable":"x"}}

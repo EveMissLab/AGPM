@@ -1,0 +1,6 @@
+{
+  "name": "agpm",
+  "compatibility_date": "2026-07-24",
+  "assets": { "directory": "./dist" },
+  "routes": [{ "pattern": "agpm.evemisslab.com", "custom_domain": true }]
+}

@@ -1,0 +1,1 @@
+{"mode":"GLOBAL_INCLUDED","source":{"base_atoms":[],"base_axes":[["-1","1"],["-1","1"]],"grid_axes":[["-1","0","1"],["-1","0","1"]],"schema":"agpm-m23-parametric-fiber-source-v1","source_id":"UNKNOWN_CROSSING_2D","z_atoms":[{"a":[[0,0,"-1"]],"b":[[1,0,"1"]],"op":"lt"}],"z_interval":["0","1"]},"witness":null}

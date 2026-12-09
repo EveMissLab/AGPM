@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-15",
+  "fixed_receipts": 6,
+  "global_general_theorem_proved": false,
+  "grh_proved": false,
+  "independent_checker": "PASS",
+  "lean_recompiled": false,
+  "platform": "MODEL_CONTAINER_LINUX",
+  "producer_imported_in_checker": false,
+  "python_version": "3.13.5",
+  "rh_proved": false,
+  "schema": "agpm-m13-prelocal-validation-v1",
+  "source_sha256": "RECEIPT_SOURCE_RECOMPUTED",
+  "test_count": 49,
+  "unit_tests": "PASS",
+  "upstream_agpm_m12_windows": "NOT_REPLAYED_IN_MODEL_CONTAINER"
+}

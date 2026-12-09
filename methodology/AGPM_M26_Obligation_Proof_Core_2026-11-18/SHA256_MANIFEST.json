@@ -1,0 +1,502 @@
+{
+  "execution_status": "MODEL_CONTAINER_PRELOCAL_ONLY",
+  "files": [
+    {
+      "bytes": 394,
+      "path": "M26_DELTA_ONLY/DOWNLOAD_README.txt",
+      "sha256": "9e77c115ceddb26d722daa79b9fefd18d5de30cad473e54fe703cf3487639535"
+    },
+    {
+      "bytes": 811,
+      "path": "M26_DELTA_ONLY/README.md",
+      "sha256": "4fe3a642134af21e5101e3d0d139163d5e251bfc805cd1887fcd66c574cf1efa"
+    },
+    {
+      "bytes": 1434,
+      "path": "M26_DELTA_ONLY/docs/ASSUMPTION_LEDGER.md",
+      "sha256": "46eccdd2079439e82bb412c4ac88a8f1dc4db42debd796af90097b9148df20e8"
+    },
+    {
+      "bytes": 4907,
+      "path": "M26_DELTA_ONLY/docs/M26_EXECUTABLE_CONTRACT.md",
+      "sha256": "8af62db8fd8b328811280d41138588396a0fd4abd6ddb4f351363baf1fca3807"
+    },
+    {
+      "bytes": 865,
+      "path": "M26_DELTA_ONLY/docs/M26_GAP_LEDGER.md",
+      "sha256": "9c5d62a21aaaf797a01dfad396d33975861dcd69ef9506aa0b1554bc151899b2"
+    },
+    {
+      "bytes": 1873,
+      "path": "M26_DELTA_ONLY/docs/MINIMALITY_AND_COMPLETENESS.md",
+      "sha256": "a7d9008c347fdb16e7037fce38f1253d639c2ee08c189c6bdf171db33f5b2cd0"
+    },
+    {
+      "bytes": 1189,
+      "path": "M26_DELTA_ONLY/docs/TRUST_BOUNDARIES.md",
+      "sha256": "0d52eaeb99ed08f553bcc986b375e2842735e20a97b1abbb2002fc9d84aec4e6"
+    },
+    {
+      "bytes": 1065,
+      "path": "M26_DELTA_ONLY/docs/WINDOWS_LOCAL_ACCEPTANCE.md",
+      "sha256": "03b04ab277bf4c051f12bdbfa59fe334e17805e16002a074145b2b7afffc98d9"
+    },
+    {
+      "bytes": 12117,
+      "path": "M26_DELTA_ONLY/evidence/M26_CASE_INDEX.json",
+      "sha256": "f1142b2118be5ab0c37781f08415ac5ddf2909399b3a9628373715ddc2ec5f28"
+    },
+    {
+      "bytes": 881,
+      "path": "M26_DELTA_ONLY/evidence/M26_PRELOCAL_VALIDATION.json",
+      "sha256": "31b1dd87c77d295df9c2e857463f6924d4d6c3fa5ad501ac6051a44c2714e149"
+    },
+    {
+      "bytes": 2786788,
+      "path": "M26_DELTA_ONLY/evidence/M26_REFERENCE_RECEIPTS.json",
+      "sha256": "76b432119421395b48d914758c7fd205a449685ce4285aa57069639e5ef15f92"
+    },
+    {
+      "bytes": 2218,
+      "path": "M26_DELTA_ONLY/evidence/M26_STRESS_FALSIFICATION.json",
+      "sha256": "b41a6f16042ba2cc37e3760e01e7272dfb9209e60ce3383049f87befef1726bb"
+    },
+    {
+      "bytes": 126,
+      "path": "M26_DELTA_ONLY/evidence/M26_UNIT_TEST_LOG.txt",
+      "sha256": "5c34754a6f4c0bb3118b2fd2f5254d6b71b17a6ea6c715f71c05460edd6cb7d7"
+    },
+    {
+      "bytes": 27475,
+      "path": "M26_DELTA_ONLY/examples/M26_EXPORTED_CLOSED.json",
+      "sha256": "5ebd5fdbe41618c0829255ed83312cef03f36f650472343145a7ebe78faa7a4c"
+    },
+    {
+      "bytes": 6918,
+      "path": "M26_DELTA_ONLY/examples/M26_EXPORTED_CONDITIONAL.json",
+      "sha256": "3d54b264b2cfae5485b5f218693e5b02a10964b9c4b8cce5822d3c508b4d9a07"
+    },
+    {
+      "bytes": 115434,
+      "path": "M26_DELTA_ONLY/examples/M26_EXPORTED_LARGE_CORE.json",
+      "sha256": "20ba083f6dec6b8b78520ca526b0b58ba623d9fff608f1b28208acf24bea4b7b"
+    },
+    {
+      "bytes": 24961,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_CONST_FALSE.json",
+      "sha256": "1f63742ab7c86b27d268d27fee4d367e54d405c69900a14fb1815916deba18d3"
+    },
+    {
+      "bytes": 11859,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_CONST_FALSE_FORALL.json",
+      "sha256": "0bd4845a5eeeecced4b8e95cbd72df371e7417192cdfe25df56002043a73ba15"
+    },
+    {
+      "bytes": 11844,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_CONST_TRUE_FORALL.json",
+      "sha256": "174406a1a634f6e92a6982aaac37c995ed34c43edefe8f6e63ce50f2b29b84f2"
+    },
+    {
+      "bytes": 11834,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_EQ_ZERO_EXISTS.json",
+      "sha256": "408e130f92d0c5c4fbcdcef383032b4d7cfd7f873e518669fe1bfe9aa4bc483e"
+    },
+    {
+      "bytes": 11848,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_EQ_ZERO_FORALL.json",
+      "sha256": "6d835dd4e6515863c7e4e13ef2e4e0e7639d10f8c506b7ad3393bbc22ca70b94"
+    },
+    {
+      "bytes": 28055,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_GE_HALF.json",
+      "sha256": "5fd2373b71004f7b91ddfbda853cd840efb8de0bdb987a547816a4b14d8d5b05"
+    },
+    {
+      "bytes": 24874,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_GE_ONE.json",
+      "sha256": "de27b709d3a642270a5dcf887b34f195b1a1341d2f31819783e9d7f287938e17"
+    },
+    {
+      "bytes": 28087,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_GE_TWO.json",
+      "sha256": "7c7afb77862dae2fc87a5743c77852bea472f579267a3fbc53f1fc9de821c9c3"
+    },
+    {
+      "bytes": 24879,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_GE_ZERO.json",
+      "sha256": "b67f6c7246e77fca1b9fec383e009567c18b306eca5022e3d6dd35112414478a"
+    },
+    {
+      "bytes": 4643,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_GE_ZERO_CONDITIONAL.json",
+      "sha256": "b27d2b476951724729ea8fb29a26e6baa25738fd3f1e9877b3deb2eebda5d900"
+    },
+    {
+      "bytes": 11842,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_GE_ZERO_FORALL.json",
+      "sha256": "134d5912fac0fc1aec360852effc79319f1554c14ddc0ebc28d4fc5e599b0500"
+    },
+    {
+      "bytes": 22129,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_GT_ZERO.json",
+      "sha256": "acf33c33b62ad11baa63c8af9de48628e9a3d43f7b7339744409f42eee0f8a06"
+    },
+    {
+      "bytes": 28051,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_LE_HALF.json",
+      "sha256": "c507d74daa3eac7aa909331d8770e5ead1f7b7c8a820045a7fa4870dae87b68a"
+    },
+    {
+      "bytes": 13563,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_LE_HALF_FORALL.json",
+      "sha256": "67357a2a052c0b0260eb0feeb4759b872cbf0d0df5e91687f7d7e29c522313fe"
+    },
+    {
+      "bytes": 5769,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_LE_HALF_FORALL_IMPLIES.json",
+      "sha256": "e913a29bd1bcbc3b89ec458b13d14263ff6c727b64f24ba1fb9cc44d1f4048c3"
+    },
+    {
+      "bytes": 28139,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_LE_NEG_ONE.json",
+      "sha256": "dd9740aece505ab5ab658300bc2873a8b2132593cfb4a997116ca59a72bcdbde"
+    },
+    {
+      "bytes": 24901,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_LE_ONE.json",
+      "sha256": "c42f0888a9636b92a53e206c1200beaedfbbece5c0c24b41e3122c48264c90e8"
+    },
+    {
+      "bytes": 4635,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_LE_ONE_CONDITIONAL.json",
+      "sha256": "5d593ab7bdf774506e23463259e72d6d5e07c6a90a5d954f596380c3a420104e"
+    },
+    {
+      "bytes": 4655,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_LE_ONE_CONDITIONAL_TRUE.json",
+      "sha256": "72ea75e0141e7fde850cf024995efcaeb16a42ee7c34c720b45937cc98afdc6a"
+    },
+    {
+      "bytes": 5461,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_LE_ONE_IMPLIES.json",
+      "sha256": "4c07a7afb9622d7a041e9d64328225a58521da5a07488b62929671933d7a1913"
+    },
+    {
+      "bytes": 24831,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_LE_ZERO.json",
+      "sha256": "471f77ff8a8106ec0d14281f1a7fe023b72483f43f359fd983d5460578e377fc"
+    },
+    {
+      "bytes": 22154,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_LT_ONE.json",
+      "sha256": "6af992041061f40abbb388711e32b475b64a84d183f2e3409c216c54c89011bc"
+    },
+    {
+      "bytes": 22188,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_LT_ZERO.json",
+      "sha256": "424e045111dee267109ab608df318b496d9090b8ddf263bf232b4d857ba4614a"
+    },
+    {
+      "bytes": 11837,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_NE_ZERO_FORALL.json",
+      "sha256": "d7015062da3d9f56517af2a552783e3f0afb9c1de0b0c543c5d49061878ed080"
+    },
+    {
+      "bytes": 4893,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_QUAD_CONDITIONAL.json",
+      "sha256": "cffe82305b79d799ee9c52d9e9ce7c622f27502b99fba2b5fb2628a5e8a8dc3b"
+    },
+    {
+      "bytes": 25380,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_QUAD_GE_ONE.json",
+      "sha256": "7a7a7ed2acad045bfa69eb4b70104b6bf5671d6abb7af79fe7ff8e817dbcf3c3"
+    },
+    {
+      "bytes": 25409,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_QUAD_LE_ONE.json",
+      "sha256": "97ae24edb617fc1918f7f5f6ceb0f571e23f478bd5e9a30df5dfcf53b11e3ae7"
+    },
+    {
+      "bytes": 22247,
+      "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_QUAD_LE_ZERO.json",
+      "sha256": "bff5e169bf715aba29a031996dda80c6af11c7c15eb4f06bfcfa0d347c6899bf"
+    },
+    {
+      "bytes": 18596,
+      "path": "M26_DELTA_ONLY/paper/AGPM_M26_證明責任傳播假設解除完備性與跨域定理輸出契約_正式UTF8.md",
+      "sha256": "b4112ae387d9f763f87104a5e70cb3a54167a9a671df27414fc2fda18e8b819b"
+    },
+    {
+      "bytes": 9070,
+      "path": "M26_DELTA_ONLY/references/M25_PARENT_SHA256_PIN.json",
+      "sha256": "3be746b08a5f6fab12d3d880b4d5b3b175b6b339efc144cc64593ffc13ce9fce"
+    },
+    {
+      "bytes": 1282,
+      "path": "M26_DELTA_ONLY/scripts/build_manifest.py",
+      "sha256": "f183b5f2fc5def8541f5502ae00f82e2bc0ab67fc83cf13af46a1f39d018871c"
+    },
+    {
+      "bytes": 5322,
+      "path": "M26_DELTA_ONLY/scripts/build_reference.py",
+      "sha256": "8cbea952ed943c2536a4278bd36908069d65a04e63a7c82e782021c9d4b0b8a0"
+    },
+    {
+      "bytes": 1340,
+      "path": "M26_DELTA_ONLY/scripts/check_determinism.py",
+      "sha256": "25a9d0a51861e18b56fa20efefea8ea24003d8f64e8385617110eaa5bef40639"
+    },
+    {
+      "bytes": 579,
+      "path": "M26_DELTA_ONLY/scripts/check_export.py",
+      "sha256": "2a8d55268899e0ca9e532c74508dd8c8b0a2d82d0ce770575963fbdab3dd2bb0"
+    },
+    {
+      "bytes": 1535,
+      "path": "M26_DELTA_ONLY/scripts/check_independent.py",
+      "sha256": "772623553a3f9d2ec342e89a327cfb6e6f93623aab7a1fe4168aea5283e56f49"
+    },
+    {
+      "bytes": 3032,
+      "path": "M26_DELTA_ONLY/scripts/check_stress.py",
+      "sha256": "fa0262ffc64ad43f21fb61570bf2e1b2b985bc4c51a37658eddfd015b6138e25"
+    },
+    {
+      "bytes": 3139,
+      "path": "M26_DELTA_ONLY/scripts/run_local_validation.ps1",
+      "sha256": "2da7073ba5c019ee2bec369c6f81d1c1bfd504f4ca65270839532f01ba4f736e"
+    },
+    {
+      "bytes": 1647,
+      "path": "M26_DELTA_ONLY/scripts/validate_canonical_math.py",
+      "sha256": "4f1264fc16dfdfb12ce8602ae097a8a6fccfabeef08f3aa2112378b81fa723bc"
+    },
+    {
+      "bytes": 2307,
+      "path": "M26_DELTA_ONLY/scripts/verify_parent.py",
+      "sha256": "85820417fa5f3e690b10ce909ebd79b31803995b286ff4bd83095648af457058"
+    },
+    {
+      "bytes": 77,
+      "path": "M26_DELTA_ONLY/src/agpm_m26/__init__.py",
+      "sha256": "13652bf6620cd18c3e3f696c14a3a740c89ac4a8826557eeaf98d5f6c0f54c51"
+    },
+    {
+      "bytes": 722,
+      "path": "M26_DELTA_ONLY/src/agpm_m26/export_checker.py",
+      "sha256": "1110ffd618c254b89a51505eb28b6d8ce35e60b1c0fb0a4150a0c7d27cd3fe48"
+    },
+    {
+      "bytes": 11775,
+      "path": "M26_DELTA_ONLY/src/agpm_m26/independent_checker.py",
+      "sha256": "99e33bd9470b1e30f2d4addf17b04efeb560e4a738586df35677415bb6efce06"
+    },
+    {
+      "bytes": 5060,
+      "path": "M26_DELTA_ONLY/src/agpm_m26/producer.py",
+      "sha256": "7a767b218ab895fcc2147bacc7f76a2725c7beb67496776b0b4263dd5bfc155a"
+    },
+    {
+      "bytes": 9061,
+      "path": "M26_DELTA_ONLY/tests/test_m26.py",
+      "sha256": "33decf0c2684fbeeb53862cdcd421f3939c992e354003b729a1ba9c1166bdb99"
+    },
+    {
+      "bytes": 118,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m13/__init__.py",
+      "sha256": "49b10a97bc1acaa1dc4574c82c27ddb8fecba88b90f0f512e531bc4c821111c8"
+    },
+    {
+      "bytes": 8772,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m13/independent_checker.py",
+      "sha256": "cef48ada205981c7b157af232679665c786a46537a07a09f83c57459760b48e5"
+    },
+    {
+      "bytes": 3092,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m13/producer.py",
+      "sha256": "1157dbf4134469a471b3b53431fc0377a684b696e1f96f95e6fa76afbc079c47"
+    },
+    {
+      "bytes": 86,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m15/__init__.py",
+      "sha256": "6c00d9b9279c4fb3a4cceb61fcc8001f3858267ca5e7904f38b1262bb35cac8b"
+    },
+    {
+      "bytes": 3874,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m15/adapter_checker.py",
+      "sha256": "f7961d594f57d1a4fd30650306ba48dbb44ec8f963f05130891b11e3b345cce9"
+    },
+    {
+      "bytes": 3060,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m15/adapter_m14.py",
+      "sha256": "ba70198acf658b6a75651d93d3e24055c4ebbecfac3ac156a29035cc34d7d447"
+    },
+    {
+      "bytes": 12248,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m15/independent_checker.py",
+      "sha256": "94d17b034b5a7658f801ce761949d97060f3b8e77e122b1e3b7db24fef845b04"
+    },
+    {
+      "bytes": 9445,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m15/producer.py",
+      "sha256": "f361c947b499a8b1770cda834afe80e4fe991be4df2d86b02783a9fc8fe63c00"
+    },
+    {
+      "bytes": 72,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m20/__init__.py",
+      "sha256": "dbf1e7f3447a15fd2ab46d5bcbd810534cbfccef571412d71d031668bfd2df35"
+    },
+    {
+      "bytes": 8213,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m20/algebra.py",
+      "sha256": "b5c55f3397534198f38a26ae8179fa074175460ef83ea0c767fb9301649c0c8c"
+    },
+    {
+      "bytes": 10020,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m20/independent_checker.py",
+      "sha256": "932995b9fb65240db2e32c5b0b7e13bde307c599619604611850810e60c0262f"
+    },
+    {
+      "bytes": 4683,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m20/producer.py",
+      "sha256": "4a32729ef910b912d0c9654f386b5846c4f5e3e2fc89fc66f25964eab9149d44"
+    },
+    {
+      "bytes": 2678,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m20/projection.py",
+      "sha256": "a19107282c6d5eb2f31a83fdcdf2c1f21fa0333a460a56c50254656eb7f2be81"
+    },
+    {
+      "bytes": 3503,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m20/source.py",
+      "sha256": "6abc85d4beae9b59df897bbe5635524426ac5150a412c85b3b2493d5d039b6da"
+    },
+    {
+      "bytes": 63,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m21/__init__.py",
+      "sha256": "0d7d344e9f92065ef6c53b862bd5bced26e5288de1e76fbedef6654e0b9add9d"
+    },
+    {
+      "bytes": 9763,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m21/independent_checker.py",
+      "sha256": "a61152acd21bc24ed766f0da74f303d1b3653628a42131ce96184d045d8c0b2a"
+    },
+    {
+      "bytes": 7503,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m21/producer.py",
+      "sha256": "02c79d1b5f3d941d7a3798b7844a81b7881e21bf11c0f5100f60c1c29dae4c6a"
+    },
+    {
+      "bytes": 7864,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m21/quad_field.py",
+      "sha256": "373871d863af8be4864f9e07eb248ce03427626a1fc31368938267fe6f27bb8f"
+    },
+    {
+      "bytes": 0,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m22/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 3861,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m22/factors.py",
+      "sha256": "0366d62a8def0ac0b7407fa39b4c8c067a5d9ea01b6e0fe8b787c7456ccb505b"
+    },
+    {
+      "bytes": 9266,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m22/field.py",
+      "sha256": "04e9325afdf165f351a15adf7bed9b5bb85236b71c7e85c59d882d96c2fc8018"
+    },
+    {
+      "bytes": 10800,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m22/independent_checker.py",
+      "sha256": "6fa0096c91212e8761495bd9971af02db3514741ae6f1e46719d0288f5e28704"
+    },
+    {
+      "bytes": 8635,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m22/producer.py",
+      "sha256": "dad0ff321d935298a1e4320fd583031d9c88762ac9c97a66f44d3c89af51cea9"
+    },
+    {
+      "bytes": 99,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m23/__init__.py",
+      "sha256": "138ca8505dd260828649b9cb071ce0cd0f5b5d09c6c57ee0bbd802093133445e"
+    },
+    {
+      "bytes": 7173,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m23/independent_checker.py",
+      "sha256": "ed2406f00bdb9808b9f6ff1d0f48446e30b93291a92f784bdb314b725fe2883d"
+    },
+    {
+      "bytes": 5858,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m23/poly.py",
+      "sha256": "32e9c9af32d6f274eec2dde7e4fc2bf55eb286820f4e9dce9c63fde7549a0ee5"
+    },
+    {
+      "bytes": 5483,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m23/producer.py",
+      "sha256": "c7f4a61ac3a2c1a25fb99e1dd48e25ecff45e25f3f0b4f93ef99be18776c9330"
+    },
+    {
+      "bytes": 78,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m24/__init__.py",
+      "sha256": "b39c34a2e210d88930237d51304233fb0ecba44842e9a8d56fcc50096e5aa7b8"
+    },
+    {
+      "bytes": 8421,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m24/independent_checker.py",
+      "sha256": "5e8559a28f8f9aef2ed6688c2d37ac61f1b626defb50149aced24cd659cbd332"
+    },
+    {
+      "bytes": 4523,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m24/producer.py",
+      "sha256": "fccc34fda596075f13e4b785c6d4ba5d6a616141bab356c1eb40b4b6159ba1fe"
+    },
+    {
+      "bytes": 3560,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m24/semantics.py",
+      "sha256": "56557e79ae2651ff4b90c4d7aa156c7ef50566ea9fda7714b77bd8eacb99ca82"
+    },
+    {
+      "bytes": 59,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m25/__init__.py",
+      "sha256": "df290da4c9b6151ac7f322c257eaef13ec7056f6f81647969affb65e20595076"
+    },
+    {
+      "bytes": 10934,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m25/independent_checker.py",
+      "sha256": "80f12e8fe4ed87eed0403f9913bae948e49863e1606735d27ccfc7d44b5a2636"
+    },
+    {
+      "bytes": 4930,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m25/producer.py",
+      "sha256": "7b4e56a5ef72e20dcec7a4d34f4f163aa0681a9a215060764f6ae2ba938c81fc"
+    },
+    {
+      "bytes": 4720,
+      "path": "M26_DELTA_ONLY/vendor/agpm_m25/semantics.py",
+      "sha256": "81d3cff73462dbe218d6e7f870bd82e92597e19ac5fe9fd58bd2213f8e099f93"
+    },
+    {
+      "bytes": 3062,
+      "path": "verify_release.py",
+      "sha256": "7e38bcebc66e946b1150491c69fe6a67948cac170bedd993de0bdd4d850e3a10"
+    }
+  ],
+  "guards": {
+    "arbitrary_m25_extension": false,
+    "bsd_proved": false,
+    "complete_multivariate_qe": false,
+    "conditional_promoted_to_closed": false,
+    "finite_sampling_is_proof": false,
+    "general_cad": false,
+    "global_shortest_proof": false,
+    "grh_proved": false,
+    "hash_is_semantic_proof": false,
+    "lean_coq_checked": false,
+    "rh_proved": false,
+    "semantic_minimum_assumptions": false
+  },
+  "parent_commit": "947a6fe66ddb2b4a89751c7fc35e725d54c89c47",
+  "schema": "agpm-m26-obligation-proof-core-release-v1",
+  "scope": "RESTRICTED_M25_NATIVE_OBLIGATION_DAG_FIXED_DEPENDENCY_CORE"
+}

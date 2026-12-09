@@ -1,0 +1,17 @@
+{
+  "agpm_m1_integration_tests_skipped_missing_upstream": 10,
+  "agpm_m1_producer_checker_replay": "NOT_EXECUTED_IN_SANDBOX",
+  "date": "2026-11-15",
+  "external_bound_improvement": false,
+  "github_branch_modified": false,
+  "platform": "assistant sandbox Linux",
+  "python": "3.13.5",
+  "sample_case_count": 5,
+  "sample_polygon_area_exact": "1",
+  "sample_sha256": "33492c2310bb92848534dcd3f4615566f60722e48deb133d27ff7e077cfa3921",
+  "schema": "agpm-moser-w0-local-smoke-summary-v1",
+  "universal_moser_claim": false,
+  "w0_exact_core_tests_failed": 0,
+  "w0_exact_core_tests_passed": 19,
+  "windows_python_3145_acceptance": "NOT_EXECUTED"
+}

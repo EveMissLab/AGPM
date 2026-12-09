@@ -1,0 +1,62 @@
+{
+  "schema": "agpm-m10-sha256-delta-v1",
+  "excluded_manifest": "SHA256_MANIFEST_M10_DELTA.json",
+  "files": [
+    {
+      "path": "M10_README.md",
+      "sha256": "c6e5da57f4aca456dca61e40c0a7306d26621cb97abeb398b3864fdbb8b8d122"
+    },
+    {
+      "path": "docs/agpm/AGPM_M10_EXECUTABLE_CONTRACT.md",
+      "sha256": "6af5d875903523107b3e0d28024387589195bd5c8348a675cf342eae044638f9"
+    },
+    {
+      "path": "docs/agpm/AGPM_M10_VALIDATION_REPORT.md",
+      "sha256": "2b23541aa2f5250dca7f23af994630d9698ce01ae130bb9c49b136c381959360"
+    },
+    {
+      "path": "evidence/AGPM_M10_LOCAL_VALIDATION_SUMMARY.json",
+      "sha256": "aa4b0125f5face3f10b0aed45112bfde2d3d65763076eb537f3112a2837194b9"
+    },
+    {
+      "path": "evidence/AGPM_M10_REFERENCE_REPLAY.json",
+      "sha256": "28d094f545529330a45b8e43f5662abfffebe50caf5588ad3db88e32690d006a"
+    },
+    {
+      "path": "run_m10_posix_local.sh",
+      "sha256": "7fa5bd436b12b272bc6534baebf30735965ba055ff0247c98995f3f8534e7583"
+    },
+    {
+      "path": "run_m10_windows_local.bat",
+      "sha256": "558fc412faab83ee8a417cfd6b5dbfbd13a585817943a935e8ea87116fbbfbf9"
+    },
+    {
+      "path": "scripts/profile_agpm_m10.py",
+      "sha256": "70627ba8951959a1ab5e049ddf435f64543fde656080e8021de3e858202b18bb"
+    },
+    {
+      "path": "scripts/run_agpm_m10.py",
+      "sha256": "5b523458146b15ddcaba96826f9f099cb98e491f3b31d8bee3745301e3dfacd1"
+    },
+    {
+      "path": "scripts/verify_agpm_m10_bundle.py",
+      "sha256": "161a363e494cc51ace11eb665f8ef3b3ecc99f22a2d6e4eee843ae44cc24da89"
+    },
+    {
+      "path": "scripts/verify_agpm_m10_delta_manifest.py",
+      "sha256": "2de7ba6c6b8b6cf2378b0a28f7626c90d3d5f6a5248eefe4532f90b4edf2232b"
+    },
+    {
+      "path": "src/eml_t2a/agpm/m10_checker.py",
+      "sha256": "d31a872c613f93c86219d55538746e6c68a762ed3d6df90b2fd619e4674266d2"
+    },
+    {
+      "path": "src/eml_t2a/agpm/m10_tree.py",
+      "sha256": "f124b055a0671b9311c7f65ce1bed7a12695222937d3f7a60366573f972ce775"
+    },
+    {
+      "path": "tests/test_agpm_m10.py",
+      "sha256": "806d0e792f670c35a03c7c2e3bf14da6900caec6f1d88a18074fbb2f5c160ae8"
+    }
+  ]
+}

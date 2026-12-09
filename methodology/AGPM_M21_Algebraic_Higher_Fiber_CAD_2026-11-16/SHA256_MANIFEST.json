@@ -1,0 +1,413 @@
+{
+  "bsd_proved": false,
+  "execution_status": "MODEL_CONTAINER_PRELOCAL_ONLY",
+  "files": [
+    {
+      "bytes": 3707,
+      "path": "M21_DELTA_ONLY/docs/M21_EXECUTABLE_CONTRACT.md",
+      "sha256": "19c70ee1f82acb7f5a883a2e38ac4310cdf505ff979bed79abe8ab65c202d327"
+    },
+    {
+      "bytes": 2651,
+      "path": "M21_DELTA_ONLY/docs/M21_GAP_LEDGER.md",
+      "sha256": "7b4719602cf9fec52a4b66da2a3bfc67d854045bb6b6feeca17ae7a06a7c0328"
+    },
+    {
+      "bytes": 1719,
+      "path": "M21_DELTA_ONLY/docs/M21_TRUST_AND_INDEPENDENCE.md",
+      "sha256": "375d020d0f4452ac2d8ccb1361bababa956c98df928315a0995a8573a439b02b"
+    },
+    {
+      "bytes": 3073,
+      "path": "M21_DELTA_ONLY/docs/WINDOWS_LOCAL_ACCEPTANCE.md",
+      "sha256": "cc05308c7d8dbe6db3cc28e760eba4d34fbf24e03e70a45727b23821ea2ca0d1"
+    },
+    {
+      "bytes": 12464,
+      "path": "M21_DELTA_ONLY/evidence/M21_CASE_INDEX.json",
+      "sha256": "b7c5be0089452bfde95e5c4d61e7ad8759df9d827c270088f64751e5a92bc853"
+    },
+    {
+      "bytes": 3643,
+      "path": "M21_DELTA_ONLY/evidence/M21_OPTIONAL_SYMPY_AUDIT.json",
+      "sha256": "a64145318a797f98fa5bc1d1c7a5efe751eb461aa7980245082f2640dd10ba98"
+    },
+    {
+      "bytes": 1124,
+      "path": "M21_DELTA_ONLY/evidence/M21_PRELOCAL_VALIDATION.json",
+      "sha256": "9c823d9c4ec481275bbae4335783d1541bd2db2b45c80560f251cd211b9802f8"
+    },
+    {
+      "bytes": 738226,
+      "path": "M21_DELTA_ONLY/evidence/M21_REFERENCE_RECEIPTS.json",
+      "sha256": "4fd210c518e394f2f21084e524ee3f7c141e77e8ec9a25ccb2e0ca0574c54cc0"
+    },
+    {
+      "bytes": 301,
+      "path": "M21_DELTA_ONLY/evidence/M21_STRESS_FALSIFICATION.json",
+      "sha256": "9b26d8f2d102bc9ab4a9cf6a5d967c48da27061a225d9de11fd3ea5788362f6b"
+    },
+    {
+      "bytes": 99,
+      "path": "M21_DELTA_ONLY/evidence/M21_UNIT_TEST_LOG.txt",
+      "sha256": "9b2d18827ed3a2e2d0206c5bb82d4bb112b1cda7e7dc840f502f97f491ae78fa"
+    },
+    {
+      "bytes": 375,
+      "path": "M21_DELTA_ONLY/fixtures/m20_baseline/CUBIC_FORALL_FALSE.json",
+      "sha256": "89d8bf5748b05a146295507489307d37fdce849c571d4febc25d2aa2c85e387a"
+    },
+    {
+      "bytes": 385,
+      "path": "M21_DELTA_ONLY/fixtures/m20_baseline/CUBIC_FORALL_POSITIVE_Y_NONNEG.json",
+      "sha256": "9577a764f020da379ff445d316de5b3d652f75d9e112e35bd0daba21f6fd2ab7"
+    },
+    {
+      "bytes": 439,
+      "path": "M21_DELTA_ONLY/fixtures/m20_baseline/CUBIC_INTERSECT_Y_MINUS_ONE.json",
+      "sha256": "34e26e99f0bb774afac8524167dc96b57e14628f35a90b148e0f172a218dd0ea"
+    },
+    {
+      "bytes": 434,
+      "path": "M21_DELTA_ONLY/fixtures/m20_baseline/CUBIC_INTERSECT_Y_ONE.json",
+      "sha256": "669fc8f15dd81461f7178130ab91e0e9aada37560e95b82ed75794eb0b36465a"
+    },
+    {
+      "bytes": 371,
+      "path": "M21_DELTA_ONLY/fixtures/m20_baseline/CUBIC_NOT_EQ_ALL.json",
+      "sha256": "2d77285ef8b2a5a8dc8be96c815fb8d91706e5f943e54bd8be38f75abd893930"
+    },
+    {
+      "bytes": 393,
+      "path": "M21_DELTA_ONLY/fixtures/m20_baseline/CUBIC_REPEATED_GENERIC_UNKNOWN.json",
+      "sha256": "94fb69509c1928c36dc0f343fbbede631545447cd8d32a5fd24d869e9a266ea0"
+    },
+    {
+      "bytes": 440,
+      "path": "M21_DELTA_ONLY/fixtures/m20_baseline/CUBIC_X_CONSTRAINED_IMPOSSIBLE.json",
+      "sha256": "c88c938cac37c56d46e37b174c438a603a8815cf48fb37a2d2821da427fabb94"
+    },
+    {
+      "bytes": 370,
+      "path": "M21_DELTA_ONLY/fixtures/m20_baseline/CUBIC_Y3_EQ_2.json",
+      "sha256": "d1ebb8292fe7716f1a895b33cf3c07b4a26b6f898220fefec12fc742a0554754"
+    },
+    {
+      "bytes": 377,
+      "path": "M21_DELTA_ONLY/fixtures/m20_baseline/CUBIC_Y3_MINUS_X.json",
+      "sha256": "5b50d8708fb144b74aff285d527701b2c9a779a6db78e958f17beaf6065bea86"
+    },
+    {
+      "bytes": 382,
+      "path": "M21_DELTA_ONLY/fixtures/m20_baseline/QUARTIC_ALGEBRAIC_Y.json",
+      "sha256": "17c7999fc51e43f72df677158e16b3773b8aa51605e0ceecd320cee712a1d7dd"
+    },
+    {
+      "bytes": 463,
+      "path": "M21_DELTA_ONLY/fixtures/m20_baseline/QUARTIC_AND_CUBIC_RATIONAL_CROSS.json",
+      "sha256": "36f7c67667265b917a11f57cd516e0e6e88267ac594519ddc2c60371514ee14f"
+    },
+    {
+      "bytes": 388,
+      "path": "M21_DELTA_ONLY/fixtures/m20_baseline/QUARTIC_CRITICAL_DOMAIN_EDGE.json",
+      "sha256": "ae1bc41db66b90717e10b8f83ff3bbb0c13d8d5c015e61dc4638ac216b6a228e"
+    },
+    {
+      "bytes": 393,
+      "path": "M21_DELTA_ONLY/fixtures/m20_baseline/QUARTIC_DEGREE_DROP_AT_ZERO.json",
+      "sha256": "521c296a3b35e5c97789900e8549def6e43fe7a5cd0ca4e649550ca485676091"
+    },
+    {
+      "bytes": 389,
+      "path": "M21_DELTA_ONLY/fixtures/m20_baseline/QUARTIC_FORALL_NOT_LE_ONE.json",
+      "sha256": "79cb3a06e9d7db287e15b2e5a1016b1400fb40d318b62c7c39f590451c5ba89e"
+    },
+    {
+      "bytes": 393,
+      "path": "M21_DELTA_ONLY/fixtures/m20_baseline/QUARTIC_FORALL_POSITIVE.json",
+      "sha256": "f19d0396d869babc0cb542b154bbf9725d1a0b029a458533d6e2ae1275b0bef9"
+    },
+    {
+      "bytes": 399,
+      "path": "M21_DELTA_ONLY/fixtures/m20_baseline/QUARTIC_IRRATIONAL_X_UNKNOWN.json",
+      "sha256": "2bd79a9c7393a73c811a0851b395d8ff59e125832bc141da799a3166d4f12f57"
+    },
+    {
+      "bytes": 382,
+      "path": "M21_DELTA_ONLY/fixtures/m20_baseline/QUARTIC_NO_REAL_ROOT.json",
+      "sha256": "814b5256edcd4f6e700b69ab96e38174e7fbad3a93b988ec2941d127a933f376"
+    },
+    {
+      "bytes": 469,
+      "path": "M21_DELTA_ONLY/fixtures/m20_baseline/QUARTIC_SHARED_GENERIC_UNKNOWN.json",
+      "sha256": "595ea922b02ed41cdf9018de713ce6183d55b638f1fb8a6d54e427046d66b225"
+    },
+    {
+      "bytes": 430,
+      "path": "M21_DELTA_ONLY/fixtures/m20_baseline/QUARTIC_STRICT_OR.json",
+      "sha256": "c453d5cd6c99e141142c939b3d14077aa5e70e124d9092ab5c06e60e394f1733"
+    },
+    {
+      "bytes": 385,
+      "path": "M21_DELTA_ONLY/fixtures/m20_baseline/QUARTIC_Y4_MINUS_X.json",
+      "sha256": "f47bd8e5a76901018d7b5b2e92022946946692feca7436666d1f7c5a5799dd9c"
+    },
+    {
+      "bytes": 437,
+      "path": "M21_DELTA_ONLY/fixtures/m20_baseline/X_ONLY_NULLIFICATION_WITH_CUBIC.json",
+      "sha256": "1277c6e423cc9066399d20c441ecf7d48816281a7a301ffa8fc4b176c8071c9b"
+    },
+    {
+      "bytes": 372,
+      "path": "M21_DELTA_ONLY/fixtures/m21_new/IRR_CUBIC_DEGREE_DROP.json",
+      "sha256": "9fb8e2d882a9d26c13c711e27e553c2a80203cf36b9cb92796a778fac352db03"
+    },
+    {
+      "bytes": 380,
+      "path": "M21_DELTA_ONLY/fixtures/m21_new/IRR_NOT_BOOLEAN.json",
+      "sha256": "5aa4f6d5fe79678859d5eb172d548e381c25bc9321298c27ba8e9766dd35e964"
+    },
+    {
+      "bytes": 436,
+      "path": "M21_DELTA_ONLY/fixtures/m21_new/IRR_OR_BOOLEAN.json",
+      "sha256": "b43cd18ae09459e8d1fbe451b9a8ac855628f33fc51a9ee2d770ccc7e7b78c52"
+    },
+    {
+      "bytes": 393,
+      "path": "M21_DELTA_ONLY/fixtures/m21_new/IRR_QUARTIC_ALL_NONNEG_GLOBALLY.json",
+      "sha256": "c05321881fdd91a1ff2f3265d7b9fdb2f8952763ce433dc3be5cd189d85f026b"
+    },
+    {
+      "bytes": 387,
+      "path": "M21_DELTA_ONLY/fixtures/m21_new/IRR_QUARTIC_ALL_NONNEG_INSIDE.json",
+      "sha256": "2c1a3ab72bd7ce8f02dd5ab5216fae8db645a64c6c0b3e65001ab7c28843af46"
+    },
+    {
+      "bytes": 378,
+      "path": "M21_DELTA_ONLY/fixtures/m21_new/IRR_QUARTIC_CLOSED_Y_ZERO.json",
+      "sha256": "e134c5ca2822151d6876c5869d017951d8b1ca033f7d422bf2cb6d1007a6a2ba"
+    },
+    {
+      "bytes": 380,
+      "path": "M21_DELTA_ONLY/fixtures/m21_new/IRR_QUARTIC_NATURAL.json",
+      "sha256": "f45f479cb20e41029e6e4179725417ad4e432d5f9623aaa06280baaed1f94050"
+    },
+    {
+      "bytes": 387,
+      "path": "M21_DELTA_ONLY/fixtures/m21_new/IRR_QUARTIC_NOT_EQ_FORALL.json",
+      "sha256": "0c8e58e08e2b648f6305a5f428241e632c5dba9af8d8ffabbc24c2c3e2e11cfa"
+    },
+    {
+      "bytes": 388,
+      "path": "M21_DELTA_ONLY/fixtures/m21_new/IRR_QUARTIC_NO_ROOT_ON_X_WINDOW.json",
+      "sha256": "2d295ad80bdc33c7879c0e98bc7238c9915e8e92831bf9ff74511d21391a195f"
+    },
+    {
+      "bytes": 377,
+      "path": "M21_DELTA_ONLY/fixtures/m21_new/IRR_QUARTIC_OPEN_Y_ZERO.json",
+      "sha256": "0d833868f17ec360da2f53a55454ab6b8995337da97b5b997166e018900b62bc"
+    },
+    {
+      "bytes": 444,
+      "path": "M21_DELTA_ONLY/fixtures/m21_new/IRR_QUARTIC_WITH_YZERO.json",
+      "sha256": "27f0df05e95240f090d06454bfd6034c0ab20fd900e81cd586939bc9f271b7a2"
+    },
+    {
+      "bytes": 477,
+      "path": "M21_DELTA_ONLY/fixtures/m21_new/IRR_SHARED_YX_Y2.json",
+      "sha256": "afea7d6af0d94fb41c17ca0ec72d33c7f9f674e6c9d71f19fdf2985af0ec1ab8"
+    },
+    {
+      "bytes": 484,
+      "path": "M21_DELTA_ONLY/fixtures/m21_new/IRR_SHARED_YX_Y2_FORALL.json",
+      "sha256": "c64fce50238d6397ef79a004384056f23846922ab323043f95e9a93cc042ab01"
+    },
+    {
+      "bytes": 431,
+      "path": "M21_DELTA_ONLY/fixtures/m21_new/IRR_X_AND_CUBIC_ROOT.json",
+      "sha256": "8ad7c96733c2dd87edc0b3ac497c94cad5761dc8038ccf1752cc297f75154a80"
+    },
+    {
+      "bytes": 442,
+      "path": "M21_DELTA_ONLY/fixtures/m21_new/IRR_X_AND_QUARTIC_NEGATIVE.json",
+      "sha256": "91c65e37555fe33b937398950cc6cbfb977fc038e0f6894a26be790cdcaee9de"
+    },
+    {
+      "bytes": 443,
+      "path": "M21_DELTA_ONLY/fixtures/m21_new/IRR_X_AND_QUARTIC_POSITIVE.json",
+      "sha256": "eaa0ba9d0192c87d2316c5ee3f3d7f499047cbefe5936fd9bf8fdb38a95c6163"
+    },
+    {
+      "bytes": 442,
+      "path": "M21_DELTA_ONLY/fixtures/m21_new/IRR_X_AND_QUARTIC_ROOT_BOUND.json",
+      "sha256": "626f1ddf29bc5584ec845c7cc25b32a10d994a447a736609e66f4772d968f407"
+    },
+    {
+      "bytes": 442,
+      "path": "M21_DELTA_ONLY/fixtures/m21_new/IRR_X_AND_QUARTIC_ROOT_CLOSED.json",
+      "sha256": "b7832380c01e1798d8d915e9bede353f51b81b633becf714049f41a1142f8073"
+    },
+    {
+      "bytes": 421,
+      "path": "M21_DELTA_ONLY/fixtures/m21_new/IRR_X_BOUNDARY_FALSE.json",
+      "sha256": "59d8f65b337082a66fc160cb432070f19a4b982c7a7fd6c42f6fd2511756af0b"
+    },
+    {
+      "bytes": 436,
+      "path": "M21_DELTA_ONLY/fixtures/m21_new/IRR_X_GOLDEN_RATIO.json",
+      "sha256": "8c8ce9909d47ef40a5fd49e4fbe046032edb42806a7b545fcb94d6fc6f8d4e13"
+    },
+    {
+      "bytes": 429,
+      "path": "M21_DELTA_ONLY/fixtures/m21_new/IRR_X_NOT_DOMAIN.json",
+      "sha256": "569d9db9f925328c495900de2a6169ae7440b70bee16a975be6bf963afe0e3b3"
+    },
+    {
+      "bytes": 417,
+      "path": "M21_DELTA_ONLY/fixtures/m21_new/IRR_X_ROOT_3.json",
+      "sha256": "dacfa500bfd13a31542d655aa9fd1ec9068ca5755bdd3c99b83a9783905935e4"
+    },
+    {
+      "bytes": 448,
+      "path": "M21_DELTA_ONLY/fixtures/m21_new/IRR_X_SECTION_NULLIFICATION.json",
+      "sha256": "e16d0bd9b98940412ae3df6e78c6e4310f1bf2b575fcb174f70a6685dfbcad2b"
+    },
+    {
+      "bytes": 430,
+      "path": "M21_DELTA_ONLY/fixtures/m21_new/IRR_X_SQUARE_HALF.json",
+      "sha256": "3ffab39c31f6c94fc63914d368ff7fb353158aae1ac39b5c4b9d0913a23cf749"
+    },
+    {
+      "bytes": 447,
+      "path": "M21_DELTA_ONLY/fixtures/m21_new/UNSUPPORTED_CUBIC_X_CRITICAL.json",
+      "sha256": "3a8c3b5a508dbec8af075f8a35fac3b0c067d5d90a59cfeaa40f82b7d43d9061"
+    },
+    {
+      "bytes": 24598,
+      "path": "M21_DELTA_ONLY/paper/AGPM_M21_\u4e8c\u6b21\u4ee3\u6578\u57fa\u5e95\u9ad8\u6b21\u7e96\u7dad\u8207\u7cbe\u78ba\u7b26\u865f\u6c7a\u5b9a\u8b49\u66f8_\u6b63\u5f0fUTF8.md",
+      "sha256": "f6b984292e40333de6cbea63a0f086d21c7cd0414116f60891a09cd8070ddf24"
+    },
+    {
+      "bytes": 6884,
+      "path": "M21_DELTA_ONLY/references/M20_UPSTREAM_PIN.json",
+      "sha256": "a6bb40f112f9f0c714cafc482b53a924036863e9d76239ec156d664aa20cc1fa"
+    },
+    {
+      "bytes": 3188,
+      "path": "M21_DELTA_ONLY/scripts/build_reference.py",
+      "sha256": "79797d74a3e6a1aaae080dd731f611d08a4d0bd1847529b421e5ac74d82473f7"
+    },
+    {
+      "bytes": 685,
+      "path": "M21_DELTA_ONLY/scripts/check_determinism.py",
+      "sha256": "a3b2e48ccbf667f3d0fc98489cfb84519a047c34adf9cd102c836a22ea124fb1"
+    },
+    {
+      "bytes": 1973,
+      "path": "M21_DELTA_ONLY/scripts/check_independent.py",
+      "sha256": "385071eb7d884cb1f848cc6c36d7b557fdd8a17b08cb8a5bb1801a33ea834a08"
+    },
+    {
+      "bytes": 654,
+      "path": "M21_DELTA_ONLY/scripts/check_stress.py",
+      "sha256": "a03c87dc484b5a9b8a7bc65286875e7f71fa7a9d4aeaff09ce29b9da2f56b3ff"
+    },
+    {
+      "bytes": 3574,
+      "path": "M21_DELTA_ONLY/scripts/generate_fixtures.py",
+      "sha256": "ecba071d7d0a78828d722d2a44ab06f3477c49247434a534ac4096486f220bc0"
+    },
+    {
+      "bytes": 2155,
+      "path": "M21_DELTA_ONLY/scripts/optional_sympy_audit.py",
+      "sha256": "5ec8f339c202e2ca0efa125f0440a7a64eba24c6d10965977ee20c20d1fe4076"
+    },
+    {
+      "bytes": 6814,
+      "path": "M21_DELTA_ONLY/scripts/run_local_validation.ps1",
+      "sha256": "05f78851b918e701421e8ef0b21d2319f80d3b316ef1084168db7f240e6c0a88"
+    },
+    {
+      "bytes": 2706,
+      "path": "M21_DELTA_ONLY/scripts/stress_falsification.py",
+      "sha256": "1818f7ef1bd0d533a7d2266d2b679646a0999d6dd0a0628ead1d30c563fec25c"
+    },
+    {
+      "bytes": 2497,
+      "path": "M21_DELTA_ONLY/scripts/verify_parent.py",
+      "sha256": "944f62f15c7179cc979e7cc40aa27103c9d49e4c6fb4f1f8979c7de50bbfceae"
+    },
+    {
+      "bytes": 72,
+      "path": "M21_DELTA_ONLY/src/agpm_m20/__init__.py",
+      "sha256": "dbf1e7f3447a15fd2ab46d5bcbd810534cbfccef571412d71d031668bfd2df35"
+    },
+    {
+      "bytes": 8213,
+      "path": "M21_DELTA_ONLY/src/agpm_m20/algebra.py",
+      "sha256": "b5c55f3397534198f38a26ae8179fa074175460ef83ea0c767fb9301649c0c8c"
+    },
+    {
+      "bytes": 10020,
+      "path": "M21_DELTA_ONLY/src/agpm_m20/independent_checker.py",
+      "sha256": "932995b9fb65240db2e32c5b0b7e13bde307c599619604611850810e60c0262f"
+    },
+    {
+      "bytes": 4683,
+      "path": "M21_DELTA_ONLY/src/agpm_m20/producer.py",
+      "sha256": "4a32729ef910b912d0c9654f386b5846c4f5e3e2fc89fc66f25964eab9149d44"
+    },
+    {
+      "bytes": 2678,
+      "path": "M21_DELTA_ONLY/src/agpm_m20/projection.py",
+      "sha256": "a19107282c6d5eb2f31a83fdcdf2c1f21fa0333a460a56c50254656eb7f2be81"
+    },
+    {
+      "bytes": 3503,
+      "path": "M21_DELTA_ONLY/src/agpm_m20/source.py",
+      "sha256": "6abc85d4beae9b59df897bbe5635524426ac5150a412c85b3b2493d5d039b6da"
+    },
+    {
+      "bytes": 63,
+      "path": "M21_DELTA_ONLY/src/agpm_m21/__init__.py",
+      "sha256": "0d7d344e9f92065ef6c53b862bd5bced26e5288de1e76fbedef6654e0b9add9d"
+    },
+    {
+      "bytes": 9763,
+      "path": "M21_DELTA_ONLY/src/agpm_m21/independent_checker.py",
+      "sha256": "a61152acd21bc24ed766f0da74f303d1b3653628a42131ce96184d045d8c0b2a"
+    },
+    {
+      "bytes": 7503,
+      "path": "M21_DELTA_ONLY/src/agpm_m21/producer.py",
+      "sha256": "02c79d1b5f3d941d7a3798b7844a81b7881e21bf11c0f5100f60c1c29dae4c6a"
+    },
+    {
+      "bytes": 7864,
+      "path": "M21_DELTA_ONLY/src/agpm_m21/quad_field.py",
+      "sha256": "373871d863af8be4864f9e07eb248ce03427626a1fc31368938267fe6f27bb8f"
+    },
+    {
+      "bytes": 15767,
+      "path": "M21_DELTA_ONLY/tests/test_m21_algebraic.py",
+      "sha256": "1a1c403ae4ddb0984564a8ff2d0b765dc182a8bfd3d141a3d1954e11c2ba556f"
+    },
+    {
+      "bytes": 2956,
+      "path": "README.md",
+      "sha256": "a22e769bfffe3fb04dde1401769c27d4a108ed806ef46ab81993372ff099c150"
+    },
+    {
+      "bytes": 2562,
+      "path": "verify_release.py",
+      "sha256": "2be87e9e6bd3ae602511daca67b0d13dc1027953847a8dfbfb606a38d2863621"
+    }
+  ],
+  "general_cad": false,
+  "grh_proved": false,
+  "lean_coq_checked": false,
+  "parent_commit": "0114f9eb0c19f9a332abdef1fe053c4a4c042740",
+  "rh_proved": false,
+  "schema": "agpm-m21-quadratic-algebraic-base-release-v1",
+  "scope": "APPEND_ONLY_M21_RESTRICTED_QUADRATIC_BASE_HIGHER_FIBER_NO_GENERAL_CAD"
+}

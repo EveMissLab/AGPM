@@ -1,0 +1,33 @@
+{
+  "schema":"agpm-moser-w17-source-list-v1",
+  "cases":[
+    {
+      "id":"complete_directional_mesh_tubes",
+      "parent_w15_receipt_sha256":"0a57f889fab603305a30c3b4269edb02f6554f699370913c6ed1e42e6c7373ec",
+      "parent_w16_receipt_sha256":"ed35914a866e6dfd7e230951c200ce51af3eccad96c3a0fc89f1ea1a2b2732d3",
+      "parent_w16_commit":"e0037d5813285ec48d8a7848bd0d2bd17a0c6512",
+      "norm_grid_bits":12,
+      "mesh_intervals":2,
+      "grid_step":"1/4",
+      "rounding_halfwidth":"1/8",
+      "parent_error_policy":"HALF_L1_ALL_FACETS",
+      "new_error_policy":"ROTATION_SAFE_QUARTER_PLUS_SQRT2_EIGHTH_L2",
+      "max_liftable_paths":677,
+      "orientation_group":"SE2"
+    },
+    {
+      "id":"budget_40_directional_prefix",
+      "parent_w15_receipt_sha256":"0a57f889fab603305a30c3b4269edb02f6554f699370913c6ed1e42e6c7373ec",
+      "parent_w16_receipt_sha256":"ed35914a866e6dfd7e230951c200ce51af3eccad96c3a0fc89f1ea1a2b2732d3",
+      "parent_w16_commit":"e0037d5813285ec48d8a7848bd0d2bd17a0c6512",
+      "norm_grid_bits":4,
+      "mesh_intervals":2,
+      "grid_step":"1/4",
+      "rounding_halfwidth":"1/8",
+      "parent_error_policy":"HALF_L1_ALL_FACETS",
+      "new_error_policy":"ROTATION_SAFE_QUARTER_PLUS_SQRT2_EIGHTH_L2",
+      "max_liftable_paths":40,
+      "orientation_group":"SE2"
+    }
+  ]
+}

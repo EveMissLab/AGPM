@@ -1,0 +1,19 @@
+{
+  "files": {
+    "M9_README.md": "a36fab349cc66f40a965eec672745090930cbe155dfe166adec2d1333f2fd2e6",
+    "docs/agpm/AGPM_M9_EXECUTABLE_CONTRACT.md": "dd37e4a0fe75f764735e9244fd70420b29f12b81ebc99646f78c41d91c299291",
+    "docs/agpm/AGPM_M9_VALIDATION_REPORT.md": "b54782e6215a8acf90b80254af90cfd7b5f6dde5762c1f05d50ef2b38310471a",
+    "evidence/AGPM_M9_LOCAL_VALIDATION_SUMMARY.json": "c2123b1751fcf471e5ccff48c42eb270a42d5e73429d29cc8a47da3c27ffd28e",
+    "evidence/AGPM_M9_REFERENCE_REPLAY.json": "8022e9f1f25cd77598011530b0428587ec2f9696d258f96cda2f49d7e369c38d",
+    "run_m9_posix_local.sh": "3f95556b838e2fc41894136d31eb2f126b361bc8b0bd66739f4d76a25de8392d",
+    "run_m9_windows_local.bat": "d93cf1114f0bc78a61db0b3714cd3807ed00d4e070357e7e59d9b2bfc8e68f51",
+    "scripts/run_agpm_m9.py": "b9867c3e451afd369898ca6bed8aa157edb486fbceb3214d2128b16558f17f74",
+    "scripts/verify_agpm_m9_bundle.py": "976acdacc604080cfe9f6ea0dd2a6d23367f50b74e91bb97d68e416c043f88b1",
+    "scripts/verify_agpm_m9_delta_manifest.py": "629be37be77e946b1a1979ca2bac2aab00c05e34195af2afad94ee0780334e7b",
+    "src/eml_t2a/agpm/m9_checker.py": "4aaf8781a4906adbe48ffcec0d207a83ae15a994d831dd252faaaa8bad33974b",
+    "src/eml_t2a/agpm/m9_mixed.py": "b762dd301ccbc4a5c2d096512e4376a8816ca7c6cbf4fff6b4410f61935f98dc",
+    "tests/test_agpm_m9.py": "ed96c0cb2e115ffdef6bf6f126f12805c567d01728f0c712bd27883c770f8771"
+  },
+  "hash_algorithm": "SHA-256",
+  "scope": "AGPM-M9 additive files; this manifest excluded"
+}

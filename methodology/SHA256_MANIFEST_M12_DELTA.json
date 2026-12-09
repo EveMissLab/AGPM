@@ -1,0 +1,80 @@
+{
+  "base_commit": "06cc703",
+  "canonical_runtime_data": false,
+  "files": [
+    {
+      "path": "M12_README.md",
+      "sha256": "97c69f0b5bd6aad49e3ebbefddec64042dc626f31acd486f3e782d4cba2c8e59",
+      "size_bytes": 1873
+    },
+    {
+      "path": "src/eml_t2a/agpm/m12_cost_audit.py",
+      "sha256": "9ff1125e4ed5bb7c20f402b0f371903eda6ccc6918b5c3362b1fab2b9a3c6b22",
+      "size_bytes": 6155
+    },
+    {
+      "path": "src/eml_t2a/agpm/m12_checker.py",
+      "sha256": "76436ab9d9c8a8b8dd979749021fb119293ceb4fdb818522e88e19ddc66edbf2",
+      "size_bytes": 7813
+    },
+    {
+      "path": "tests/test_agpm_m12.py",
+      "sha256": "5058239e850146d4dd866f4ccfe608b49385e5f5898ec012f472f3c4cfd5aa97",
+      "size_bytes": 8963
+    },
+    {
+      "path": "scripts/run_agpm_m12.py",
+      "sha256": "760056694fb173470b009884e4f458b687e909bba9f7bef83f2e2a15faccaaf8",
+      "size_bytes": 3985
+    },
+    {
+      "path": "scripts/verify_agpm_m12_bundle.py",
+      "sha256": "4631f90dad236af04a5831b7878e31e7918f0905d41022349e0eeaf3634a06cc",
+      "size_bytes": 1809
+    },
+    {
+      "path": "scripts/verify_agpm_m12_delta_manifest.py",
+      "sha256": "8fe6ebc34c56de80651c68c8ceeaa522048bdeb90c4c0b64c49bde400a3043ae",
+      "size_bytes": 1869
+    },
+    {
+      "path": "scripts/profile_agpm_m12.py",
+      "sha256": "87264b66fc44516388fa31066ae8ad2f4f618902686216661dcda126c81f63f4",
+      "size_bytes": 6367
+    },
+    {
+      "path": "docs/agpm/AGPM_M12_EXECUTABLE_CONTRACT.md",
+      "sha256": "984c1a39e0ad02865a85cbbe5fca435f3f4be99c9902dec8a2cb59eb2d90a9ef",
+      "size_bytes": 9053
+    },
+    {
+      "path": "docs/agpm/AGPM_M12_VALIDATION_REPORT.md",
+      "sha256": "2a608843dab7ce97e399701aa2115eaa64b24ab43798a081408a75305659302a",
+      "size_bytes": 6421
+    },
+    {
+      "path": "evidence/AGPM_M12_REFERENCE_REPLAY.json",
+      "sha256": "7f3297b55c89c0c04b7b30a52299cd4de0d8180e4157f1272eb756c22c880165",
+      "size_bytes": 1604903
+    },
+    {
+      "path": "evidence/AGPM_M12_LOCAL_VALIDATION_SUMMARY.json",
+      "sha256": "85fabd1c3e6e1aac52f0dfdb555ff3c135ef9f51bb615203067ce0a2ac999b27",
+      "size_bytes": 906
+    },
+    {
+      "path": "run_m12_windows_local.bat",
+      "sha256": "481e2a130590ed77c55ac78607a42b422f8e88dec4f7e438b620aac4d80b93c8",
+      "size_bytes": 705
+    },
+    {
+      "path": "run_m12_posix_local.sh",
+      "sha256": "998912014394b1ccb491750b4a5e6958741f857f14d1a7089cace04f16f3a76a",
+      "size_bytes": 360
+    }
+  ],
+  "main_modified": false,
+  "new_branch_suggestion": "feat/agpm-m12-cross-strategy-cost-audit",
+  "papers_modified": false,
+  "schema": "agpm-m12-additive-sha256-v1"
+}

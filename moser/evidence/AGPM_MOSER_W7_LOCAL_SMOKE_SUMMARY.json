@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-15",
+  "formal_source_bytes": 11732,
+  "formal_source_display_blocks": 23,
+  "global_moser_optimum_proved": false,
+  "independent_replays_accepted": 2,
+  "lean_machine_checked": false,
+  "new_competitive_moser_bound_proved": false,
+  "python": "Linux CPython 3.13.5",
+  "schema": "agpm-moser-w7-linux-local-smoke-v1",
+  "source_utf8_canonical_delimiters": true,
+  "test_counts": {
+    "W0": 29,
+    "W1": 46,
+    "W2": 62,
+    "W3": 78,
+    "W4": 89,
+    "W5": 119,
+    "W6": 62,
+    "W7_core": 38,
+    "W7_integration": 40
+  },
+  "tests_failed": 0,
+  "tests_passed": 563,
+  "tests_skipped": 0,
+  "total_tests": 563,
+  "upstream_agpm_files_mutated": false,
+  "upstream_rh_branches_mutated": false,
+  "w7_pushed_to_github": false,
+  "w7_receipt_profiles": 2,
+  "w7_receipt_sha256": "c4a78d19abb1035534eec6d2e50769738ff7c208055dd496f3449e16a78412b3",
+  "w7_windows_3145_verified": false,
+  "winning_case": {
+    "all_w5_paths": 1089,
+    "area_after": "527387769/134217728",
+    "area_before": "529834305/134217728",
+    "area_reduction": "305817/16777216",
+    "greedy_moves": 335,
+    "m1_midpoint_witnesses": 79,
+    "offset_steps": [
+      56,
+      96,
+      11,
+      46,
+      0,
+      35,
+      0,
+      91
+    ],
+    "orientation_policy": "SE2_ONLY",
+    "relative_reduction": "815512/176611435"
+  }
+}

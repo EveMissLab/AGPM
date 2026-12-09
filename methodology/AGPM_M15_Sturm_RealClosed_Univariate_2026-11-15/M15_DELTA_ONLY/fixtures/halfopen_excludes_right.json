@@ -1,0 +1,1 @@
+{"expected_truth":false,"source":{"atoms":[{"coeffs":["-1","1"],"relation":"="}],"domain":{"lower":"0","lower_closed":true,"upper":"1","upper_closed":false},"formula":{"atom":0},"quantifier":"EXISTS","schema":"agpm-m15-univariate-source-v1","source_id":"HALFOPEN_EXCLUDES_RIGHT","variable":"x"}}

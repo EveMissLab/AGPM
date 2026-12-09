@@ -1,0 +1,37 @@
+# AGPM — Algebraic-Geometric Proof Methodology
+
+幾何代數證明方法論 · by [EveMissLab](https://evemisslab.com/) · website: <https://agpm.evemisslab.com/> (launching)
+
+AGPM is a research framework for translating mathematical statements into geometric and algebraic constraints, producing replayable certificates, and composing proof obligations across domains. Everything here is exact (rational arithmetic, `Fraction`) and checked by independent checkers.
+
+## What is in this repository
+
+| Folder | What it is | Source line |
+|---|---|---|
+| [`methodology/`](methodology/) | The methodology, milestones M0–M28: proof domains, symbolic bridges, micro-cell intersections, adaptive hyperbox search, fiber quantifiers, CAD (cylindrical algebraic decomposition) stages, cross-domain proof graphs, obligation proof core, incremental recertification and a formal IR kernel bridge. | M28 |
+| [`moser/`](moser/) | Application to Moser's worm problem (convex universal covers): exact finite placement, robust tubes, net exhaustion, Cayley-interval search (W0–W20), and the Kakeya-transfer research round KT-R01 with its cross-audits. | Moser KT-R01 |
+| [`site/`](site/) | Source of the website (static, Python standard library). `python build.py` builds it into `site/dist/`. | — |
+
+Each folder is a complete snapshot of its line and runs on its own; `methodology/` and `moser/` share the M0–M12 base, so that part appears in both.
+
+## Running the tests
+
+```sh
+cd methodology    # or: cd moser
+python -m pytest -q tests
+```
+
+Python 3.10+; the core uses only the standard library. See each folder's own README for its replay and verification scripts.
+
+## What is not here yet
+
+- **Papers and manuscripts.** The papers are withheld until the second, independent verification is complete; some READMEs still list their titles.
+- **Release archives (`.zip`).** The packaged releases duplicate the source and are not included.
+- **The Moser record certificate (sub-0.2457, HYB50).** Its certificate package is released after the independent replay. The website shows its status.
+- **Other application lines** are kept private for now.
+
+See [PUBLIC_EDITION.md](PUBLIC_EDITION.md) for exactly how this public edition was derived.
+
+## License
+
+No license has been chosen yet. Until one is added, the usual copyright applies: you may read and run the code, but not redistribute or reuse it.

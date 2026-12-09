@@ -1,0 +1,488 @@
+{
+  "bsd_proved": false,
+  "execution_status": "MODEL_CONTAINER_PRELOCAL_ONLY",
+  "files": [
+    {
+      "bytes": 5562,
+      "path": "M22_DELTA_ONLY/docs/M22_EXECUTABLE_CONTRACT.md",
+      "sha256": "6e7da10fba5fe546ca13e61a53a901b03a3df59bec5ba9fe8e2a0351f41cdd57"
+    },
+    {
+      "bytes": 2290,
+      "path": "M22_DELTA_ONLY/docs/M22_GAP_LEDGER.md",
+      "sha256": "a881fb9c19b343e08ab5c2265bdd498c78f558a4ad890851536be350d602d298"
+    },
+    {
+      "bytes": 2042,
+      "path": "M22_DELTA_ONLY/docs/TRUST_BOUNDARIES.md",
+      "sha256": "1cd039fffd53421643162db56c136344dd81750b92b6178fce8b7af6bfdac073"
+    },
+    {
+      "bytes": 2191,
+      "path": "M22_DELTA_ONLY/docs/WINDOWS_LOCAL_ACCEPTANCE.md",
+      "sha256": "71e9d5d75742f12f39bc0bcf5a6084d6b41e65bdd1e2bd3075474d56cdeb72b3"
+    },
+    {
+      "bytes": 10629,
+      "path": "M22_DELTA_ONLY/evidence/M22_CASE_INDEX.json",
+      "sha256": "db62a1e927364797b76deeb312d13e0788edbba44388ef176ea76543aa9d8dd7"
+    },
+    {
+      "bytes": 1232,
+      "path": "M22_DELTA_ONLY/evidence/M22_OPTIONAL_SYMPY_AUDIT.json",
+      "sha256": "3f12d718f8c0e2161d53f91be5b90532e8282e995d03201da49a8c2fb36cbe83"
+    },
+    {
+      "bytes": 650,
+      "path": "M22_DELTA_ONLY/evidence/M22_PRELOCAL_VALIDATION.json",
+      "sha256": "b8f3656337f94914a65306484ec2f9f98050af3ddcc486aa353cd0e5751a6f24"
+    },
+    {
+      "bytes": 377636,
+      "path": "M22_DELTA_ONLY/evidence/M22_REFERENCE_RECEIPTS.json",
+      "sha256": "732955e61263b75e1aaf7a17cc97b2e41c88afab2dfbd2b82afd68ad5ff2e0fb"
+    },
+    {
+      "bytes": 210,
+      "path": "M22_DELTA_ONLY/evidence/M22_STRESS_FALSIFICATION.json",
+      "sha256": "d68ad361e55f26f3c189961e0ac5a5cec5bb69464b6350eccb54f8a65911d764"
+    },
+    {
+      "bytes": 105,
+      "path": "M22_DELTA_ONLY/evidence/M22_UNIT_TEST_LOG.txt",
+      "sha256": "5e0635252515630d1f36e2b3779f3fc7f52c355026102078b83374574cf2e929"
+    },
+    {
+      "bytes": 375,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/CUBIC_FORALL_FALSE.json",
+      "sha256": "89d8bf5748b05a146295507489307d37fdce849c571d4febc25d2aa2c85e387a"
+    },
+    {
+      "bytes": 385,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/CUBIC_FORALL_POSITIVE_Y_NONNEG.json",
+      "sha256": "9577a764f020da379ff445d316de5b3d652f75d9e112e35bd0daba21f6fd2ab7"
+    },
+    {
+      "bytes": 439,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/CUBIC_INTERSECT_Y_MINUS_ONE.json",
+      "sha256": "34e26e99f0bb774afac8524167dc96b57e14628f35a90b148e0f172a218dd0ea"
+    },
+    {
+      "bytes": 434,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/CUBIC_INTERSECT_Y_ONE.json",
+      "sha256": "669fc8f15dd81461f7178130ab91e0e9aada37560e95b82ed75794eb0b36465a"
+    },
+    {
+      "bytes": 371,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/CUBIC_NOT_EQ_ALL.json",
+      "sha256": "2d77285ef8b2a5a8dc8be96c815fb8d91706e5f943e54bd8be38f75abd893930"
+    },
+    {
+      "bytes": 393,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/CUBIC_REPEATED_GENERIC_UNKNOWN.json",
+      "sha256": "94fb69509c1928c36dc0f343fbbede631545447cd8d32a5fd24d869e9a266ea0"
+    },
+    {
+      "bytes": 440,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/CUBIC_X_CONSTRAINED_IMPOSSIBLE.json",
+      "sha256": "c88c938cac37c56d46e37b174c438a603a8815cf48fb37a2d2821da427fabb94"
+    },
+    {
+      "bytes": 370,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/CUBIC_Y3_EQ_2.json",
+      "sha256": "d1ebb8292fe7716f1a895b33cf3c07b4a26b6f898220fefec12fc742a0554754"
+    },
+    {
+      "bytes": 377,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/CUBIC_Y3_MINUS_X.json",
+      "sha256": "5b50d8708fb144b74aff285d527701b2c9a779a6db78e958f17beaf6065bea86"
+    },
+    {
+      "bytes": 372,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/IRR_CUBIC_DEGREE_DROP.json",
+      "sha256": "9fb8e2d882a9d26c13c711e27e553c2a80203cf36b9cb92796a778fac352db03"
+    },
+    {
+      "bytes": 380,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/IRR_NOT_BOOLEAN.json",
+      "sha256": "5aa4f6d5fe79678859d5eb172d548e381c25bc9321298c27ba8e9766dd35e964"
+    },
+    {
+      "bytes": 436,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/IRR_OR_BOOLEAN.json",
+      "sha256": "b43cd18ae09459e8d1fbe451b9a8ac855628f33fc51a9ee2d770ccc7e7b78c52"
+    },
+    {
+      "bytes": 393,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/IRR_QUARTIC_ALL_NONNEG_GLOBALLY.json",
+      "sha256": "c05321881fdd91a1ff2f3265d7b9fdb2f8952763ce433dc3be5cd189d85f026b"
+    },
+    {
+      "bytes": 387,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/IRR_QUARTIC_ALL_NONNEG_INSIDE.json",
+      "sha256": "2c1a3ab72bd7ce8f02dd5ab5216fae8db645a64c6c0b3e65001ab7c28843af46"
+    },
+    {
+      "bytes": 378,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/IRR_QUARTIC_CLOSED_Y_ZERO.json",
+      "sha256": "e134c5ca2822151d6876c5869d017951d8b1ca033f7d422bf2cb6d1007a6a2ba"
+    },
+    {
+      "bytes": 380,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/IRR_QUARTIC_NATURAL.json",
+      "sha256": "f45f479cb20e41029e6e4179725417ad4e432d5f9623aaa06280baaed1f94050"
+    },
+    {
+      "bytes": 387,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/IRR_QUARTIC_NOT_EQ_FORALL.json",
+      "sha256": "0c8e58e08e2b648f6305a5f428241e632c5dba9af8d8ffabbc24c2c3e2e11cfa"
+    },
+    {
+      "bytes": 388,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/IRR_QUARTIC_NO_ROOT_ON_X_WINDOW.json",
+      "sha256": "2d295ad80bdc33c7879c0e98bc7238c9915e8e92831bf9ff74511d21391a195f"
+    },
+    {
+      "bytes": 377,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/IRR_QUARTIC_OPEN_Y_ZERO.json",
+      "sha256": "0d833868f17ec360da2f53a55454ab6b8995337da97b5b997166e018900b62bc"
+    },
+    {
+      "bytes": 444,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/IRR_QUARTIC_WITH_YZERO.json",
+      "sha256": "27f0df05e95240f090d06454bfd6034c0ab20fd900e81cd586939bc9f271b7a2"
+    },
+    {
+      "bytes": 477,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/IRR_SHARED_YX_Y2.json",
+      "sha256": "afea7d6af0d94fb41c17ca0ec72d33c7f9f674e6c9d71f19fdf2985af0ec1ab8"
+    },
+    {
+      "bytes": 484,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/IRR_SHARED_YX_Y2_FORALL.json",
+      "sha256": "c64fce50238d6397ef79a004384056f23846922ab323043f95e9a93cc042ab01"
+    },
+    {
+      "bytes": 431,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/IRR_X_AND_CUBIC_ROOT.json",
+      "sha256": "8ad7c96733c2dd87edc0b3ac497c94cad5761dc8038ccf1752cc297f75154a80"
+    },
+    {
+      "bytes": 442,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/IRR_X_AND_QUARTIC_NEGATIVE.json",
+      "sha256": "91c65e37555fe33b937398950cc6cbfb977fc038e0f6894a26be790cdcaee9de"
+    },
+    {
+      "bytes": 443,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/IRR_X_AND_QUARTIC_POSITIVE.json",
+      "sha256": "eaa0ba9d0192c87d2316c5ee3f3d7f499047cbefe5936fd9bf8fdb38a95c6163"
+    },
+    {
+      "bytes": 442,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/IRR_X_AND_QUARTIC_ROOT_BOUND.json",
+      "sha256": "626f1ddf29bc5584ec845c7cc25b32a10d994a447a736609e66f4772d968f407"
+    },
+    {
+      "bytes": 442,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/IRR_X_AND_QUARTIC_ROOT_CLOSED.json",
+      "sha256": "b7832380c01e1798d8d915e9bede353f51b81b633becf714049f41a1142f8073"
+    },
+    {
+      "bytes": 421,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/IRR_X_BOUNDARY_FALSE.json",
+      "sha256": "59d8f65b337082a66fc160cb432070f19a4b982c7a7fd6c42f6fd2511756af0b"
+    },
+    {
+      "bytes": 436,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/IRR_X_GOLDEN_RATIO.json",
+      "sha256": "8c8ce9909d47ef40a5fd49e4fbe046032edb42806a7b545fcb94d6fc6f8d4e13"
+    },
+    {
+      "bytes": 429,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/IRR_X_NOT_DOMAIN.json",
+      "sha256": "569d9db9f925328c495900de2a6169ae7440b70bee16a975be6bf963afe0e3b3"
+    },
+    {
+      "bytes": 417,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/IRR_X_ROOT_3.json",
+      "sha256": "dacfa500bfd13a31542d655aa9fd1ec9068ca5755bdd3c99b83a9783905935e4"
+    },
+    {
+      "bytes": 448,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/IRR_X_SECTION_NULLIFICATION.json",
+      "sha256": "e16d0bd9b98940412ae3df6e78c6e4310f1bf2b575fcb174f70a6685dfbcad2b"
+    },
+    {
+      "bytes": 430,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/IRR_X_SQUARE_HALF.json",
+      "sha256": "3ffab39c31f6c94fc63914d368ff7fb353158aae1ac39b5c4b9d0913a23cf749"
+    },
+    {
+      "bytes": 382,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/QUARTIC_ALGEBRAIC_Y.json",
+      "sha256": "17c7999fc51e43f72df677158e16b3773b8aa51605e0ceecd320cee712a1d7dd"
+    },
+    {
+      "bytes": 463,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/QUARTIC_AND_CUBIC_RATIONAL_CROSS.json",
+      "sha256": "36f7c67667265b917a11f57cd516e0e6e88267ac594519ddc2c60371514ee14f"
+    },
+    {
+      "bytes": 388,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/QUARTIC_CRITICAL_DOMAIN_EDGE.json",
+      "sha256": "ae1bc41db66b90717e10b8f83ff3bbb0c13d8d5c015e61dc4638ac216b6a228e"
+    },
+    {
+      "bytes": 393,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/QUARTIC_DEGREE_DROP_AT_ZERO.json",
+      "sha256": "521c296a3b35e5c97789900e8549def6e43fe7a5cd0ca4e649550ca485676091"
+    },
+    {
+      "bytes": 389,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/QUARTIC_FORALL_NOT_LE_ONE.json",
+      "sha256": "79cb3a06e9d7db287e15b2e5a1016b1400fb40d318b62c7c39f590451c5ba89e"
+    },
+    {
+      "bytes": 393,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/QUARTIC_FORALL_POSITIVE.json",
+      "sha256": "f19d0396d869babc0cb542b154bbf9725d1a0b029a458533d6e2ae1275b0bef9"
+    },
+    {
+      "bytes": 399,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/QUARTIC_IRRATIONAL_X_UNKNOWN.json",
+      "sha256": "2bd79a9c7393a73c811a0851b395d8ff59e125832bc141da799a3166d4f12f57"
+    },
+    {
+      "bytes": 382,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/QUARTIC_NO_REAL_ROOT.json",
+      "sha256": "814b5256edcd4f6e700b69ab96e38174e7fbad3a93b988ec2941d127a933f376"
+    },
+    {
+      "bytes": 469,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/QUARTIC_SHARED_GENERIC_UNKNOWN.json",
+      "sha256": "595ea922b02ed41cdf9018de713ce6183d55b638f1fb8a6d54e427046d66b225"
+    },
+    {
+      "bytes": 430,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/QUARTIC_STRICT_OR.json",
+      "sha256": "c453d5cd6c99e141142c939b3d14077aa5e70e124d9092ab5c06e60e394f1733"
+    },
+    {
+      "bytes": 385,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/QUARTIC_Y4_MINUS_X.json",
+      "sha256": "f47bd8e5a76901018d7b5b2e92022946946692feca7436666d1f7c5a5799dd9c"
+    },
+    {
+      "bytes": 447,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/UNSUPPORTED_CUBIC_X_CRITICAL.json",
+      "sha256": "3a8c3b5a508dbec8af075f8a35fac3b0c067d5d90a59cfeaa40f82b7d43d9061"
+    },
+    {
+      "bytes": 437,
+      "path": "M22_DELTA_ONLY/fixtures/legacy/X_ONLY_NULLIFICATION_WITH_CUBIC.json",
+      "sha256": "1277c6e423cc9066399d20c441ecf7d48816281a7a301ffa8fc4b176c8071c9b"
+    },
+    {
+      "bytes": 471,
+      "path": "M22_DELTA_ONLY/fixtures/m22_new/CUBIC_ALGEBRAIC_BASE_CLOSED.json",
+      "sha256": "682d9e4ea274d60bd856b34fef1f909aaafcf6bcb2b7ae9834b5f5882b1fc23e"
+    },
+    {
+      "bytes": 472,
+      "path": "M22_DELTA_ONLY/fixtures/m22_new/CUBIC_ALGEBRAIC_BASE_EMPTY.json",
+      "sha256": "74f4c8f88daa270022f031bdf311c17963eb89c1b291398be75c63ce1dac367c"
+    },
+    {
+      "bytes": 538,
+      "path": "M22_DELTA_ONLY/fixtures/m22_new/GENERIC_REPEATED_VARIABLE_EXISTS.json",
+      "sha256": "1c7f61c84335af5c5e5201ddf3d1d905a9addedc002de97699c2d648a1c6a250"
+    },
+    {
+      "bytes": 539,
+      "path": "M22_DELTA_ONLY/fixtures/m22_new/GENERIC_REPEATED_VARIABLE_FORALL.json",
+      "sha256": "37301f3443fabcec95f228fa91e285d4a546378e17873d5712a31a40772a5934"
+    },
+    {
+      "bytes": 706,
+      "path": "M22_DELTA_ONLY/fixtures/m22_new/GENERIC_SHARED_Y2_X_EXISTS.json",
+      "sha256": "cc8f81259eee457fcaf25d68e142618be9098fe3015a4ba57b7449f138253a2d"
+    },
+    {
+      "bytes": 706,
+      "path": "M22_DELTA_ONLY/fixtures/m22_new/GENERIC_SHARED_Y2_X_FORALL.json",
+      "sha256": "391aa64d6a3e90a5447a023c6b48d8b657a30750825d35501f94a66f976f77d9"
+    },
+    {
+      "bytes": 487,
+      "path": "M22_DELTA_ONLY/fixtures/m22_new/QUARTIC_ALGEBRAIC_BASE_EMPTY.json",
+      "sha256": "6aa8af9781af71c8daf89e00990b736e2c0b3723bcec498c3585f020f589d13c"
+    },
+    {
+      "bytes": 491,
+      "path": "M22_DELTA_ONLY/fixtures/m22_new/QUARTIC_ALGEBRAIC_BASE_EXISTS.json",
+      "sha256": "d015ec5069e8e67233607d74a7d442d235ca549ddcf9beff183210ff33f06ac3"
+    },
+    {
+      "bytes": 27009,
+      "path": "M22_DELTA_ONLY/paper/AGPM_M22_高次代數基底泛型共同因子與統一次結果式證書_正式UTF8.md",
+      "sha256": "45d165512306b260b639d91db19790ff828812aa8f4005ca4421524a1a01158d"
+    },
+    {
+      "bytes": 2557,
+      "path": "M22_DELTA_ONLY/references/M21_PARENT_PIN.json",
+      "sha256": "ff1c8492dec5d7696efcf525a4f510b7f21b34c3969ad5ff9ec7555822e312a7"
+    },
+    {
+      "bytes": 1510,
+      "path": "M22_DELTA_ONLY/scripts/build_manifest.py",
+      "sha256": "22000f21e27d216154a76f30d17da3f4e8cc0c11db58a56f84ccc30e77818fe5"
+    },
+    {
+      "bytes": 2998,
+      "path": "M22_DELTA_ONLY/scripts/build_new_cases.py",
+      "sha256": "a6e3ff5a8211864dca38b337650f5014e9b42a6dbd0eb08917832604269ad80a"
+    },
+    {
+      "bytes": 3124,
+      "path": "M22_DELTA_ONLY/scripts/build_reference.py",
+      "sha256": "e4f089d943217749ca48d688dcac7aa6d1567e4c9e66ae53fbb04ba7b1e92972"
+    },
+    {
+      "bytes": 954,
+      "path": "M22_DELTA_ONLY/scripts/check_determinism.py",
+      "sha256": "8679c348ef50323a65db95598391a556800c6ef2687a7f05351873b1c4938951"
+    },
+    {
+      "bytes": 1457,
+      "path": "M22_DELTA_ONLY/scripts/check_independent.py",
+      "sha256": "1af8b75e145f06484a7112bd7c4a88fad4400c20f93a4a1cea75ba8c14472b28"
+    },
+    {
+      "bytes": 1371,
+      "path": "M22_DELTA_ONLY/scripts/check_m21_bridge.py",
+      "sha256": "310150533a06b35716b7683b290de579838da34782c1e87080407a0047a81690"
+    },
+    {
+      "bytes": 2849,
+      "path": "M22_DELTA_ONLY/scripts/check_stress.py",
+      "sha256": "b07d8ae722f9206af79ab02ace36404684fb9cc72c84cee222db2c4998e09d85"
+    },
+    {
+      "bytes": 1545,
+      "path": "M22_DELTA_ONLY/scripts/optional_sympy_audit.py",
+      "sha256": "341f510dbc7e37fe01477d345831cd781a86e2d56768a83d4edd67aa4040ca42"
+    },
+    {
+      "bytes": 5124,
+      "path": "M22_DELTA_ONLY/scripts/run_local_validation.ps1",
+      "sha256": "3ce204fd249dab8c3e0becd589023d200bd7973b76d0e00ac34a47d7946b4e58"
+    },
+    {
+      "bytes": 2107,
+      "path": "M22_DELTA_ONLY/scripts/validate_canonical_math.py",
+      "sha256": "3982f9c14843ab8b7777041d94a765da480f1c5809f2a73895cba8b5afc873eb"
+    },
+    {
+      "bytes": 2033,
+      "path": "M22_DELTA_ONLY/scripts/verify_parent.py",
+      "sha256": "e0c0c00e84e80703eb37ea84ce030f14e680ebad09ff35fd2aa637f42bdd7f8d"
+    },
+    {
+      "bytes": 0,
+      "path": "M22_DELTA_ONLY/src/agpm_m22/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 3861,
+      "path": "M22_DELTA_ONLY/src/agpm_m22/factors.py",
+      "sha256": "0366d62a8def0ac0b7407fa39b4c8c067a5d9ea01b6e0fe8b787c7456ccb505b"
+    },
+    {
+      "bytes": 9266,
+      "path": "M22_DELTA_ONLY/src/agpm_m22/field.py",
+      "sha256": "04e9325afdf165f351a15adf7bed9b5bb85236b71c7e85c59d882d96c2fc8018"
+    },
+    {
+      "bytes": 10800,
+      "path": "M22_DELTA_ONLY/src/agpm_m22/independent_checker.py",
+      "sha256": "6fa0096c91212e8761495bd9971af02db3514741ae6f1e46719d0288f5e28704"
+    },
+    {
+      "bytes": 8635,
+      "path": "M22_DELTA_ONLY/src/agpm_m22/producer.py",
+      "sha256": "dad0ff321d935298a1e4320fd583031d9c88762ac9c97a66f44d3c89af51cea9"
+    },
+    {
+      "bytes": 8146,
+      "path": "M22_DELTA_ONLY/tests/test_m22.py",
+      "sha256": "e60912e1738fe18175e28d0df78a85476238177341594ecdcb0d54a311586e9e"
+    },
+    {
+      "bytes": 72,
+      "path": "M22_DELTA_ONLY/vendor/agpm_m20/__init__.py",
+      "sha256": "dbf1e7f3447a15fd2ab46d5bcbd810534cbfccef571412d71d031668bfd2df35"
+    },
+    {
+      "bytes": 8213,
+      "path": "M22_DELTA_ONLY/vendor/agpm_m20/algebra.py",
+      "sha256": "b5c55f3397534198f38a26ae8179fa074175460ef83ea0c767fb9301649c0c8c"
+    },
+    {
+      "bytes": 10020,
+      "path": "M22_DELTA_ONLY/vendor/agpm_m20/independent_checker.py",
+      "sha256": "932995b9fb65240db2e32c5b0b7e13bde307c599619604611850810e60c0262f"
+    },
+    {
+      "bytes": 4683,
+      "path": "M22_DELTA_ONLY/vendor/agpm_m20/producer.py",
+      "sha256": "4a32729ef910b912d0c9654f386b5846c4f5e3e2fc89fc66f25964eab9149d44"
+    },
+    {
+      "bytes": 2678,
+      "path": "M22_DELTA_ONLY/vendor/agpm_m20/projection.py",
+      "sha256": "a19107282c6d5eb2f31a83fdcdf2c1f21fa0333a460a56c50254656eb7f2be81"
+    },
+    {
+      "bytes": 3503,
+      "path": "M22_DELTA_ONLY/vendor/agpm_m20/source.py",
+      "sha256": "6abc85d4beae9b59df897bbe5635524426ac5150a412c85b3b2493d5d039b6da"
+    },
+    {
+      "bytes": 63,
+      "path": "M22_DELTA_ONLY/vendor/agpm_m21/__init__.py",
+      "sha256": "0d7d344e9f92065ef6c53b862bd5bced26e5288de1e76fbedef6654e0b9add9d"
+    },
+    {
+      "bytes": 9763,
+      "path": "M22_DELTA_ONLY/vendor/agpm_m21/independent_checker.py",
+      "sha256": "a61152acd21bc24ed766f0da74f303d1b3653628a42131ce96184d045d8c0b2a"
+    },
+    {
+      "bytes": 7503,
+      "path": "M22_DELTA_ONLY/vendor/agpm_m21/producer.py",
+      "sha256": "02c79d1b5f3d941d7a3798b7844a81b7881e21bf11c0f5100f60c1c29dae4c6a"
+    },
+    {
+      "bytes": 7864,
+      "path": "M22_DELTA_ONLY/vendor/agpm_m21/quad_field.py",
+      "sha256": "373871d863af8be4864f9e07eb248ce03427626a1fc31368938267fe6f27bb8f"
+    },
+    {
+      "bytes": 3412,
+      "path": "README.md",
+      "sha256": "a2b2d3129c32d0dc0388de729a0b4c600bc1825bd75257788dcb90557c9de239"
+    },
+    {
+      "bytes": 2419,
+      "path": "verify_release.py",
+      "sha256": "ddf78a525757e26fd4d211dfbd42f088236be6adfa00398014b7990ab561a727"
+    }
+  ],
+  "general_cad": false,
+  "grh_proved": false,
+  "lean_coq_checked": false,
+  "parent_commit": "1342e2f8bd64ec1204bda515d2141c411507e712",
+  "rh_proved": false,
+  "schema": "agpm-m22-validated-additive-release-v1",
+  "scope": "RESTRICTED_BIVARIATE_FACTOR_NORMALIZED_CAD_UP_TO_QUARTIC_ALGEBRAIC_BASE_AND_Y_FOUR"
+}

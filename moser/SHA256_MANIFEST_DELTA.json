@@ -1,0 +1,19 @@
+{
+  "files": {
+    "M8_README.md": "9c973c53a71e581c34c112a94014d5f9571dee100daa90078bb6daa9a2aad324",
+    "docs/agpm/AGPM_M8_EXECUTABLE_CONTRACT.md": "26d4332bd6c4d3cfe1b11bfa1219628eda27c34c91c89b0c98466e41a344ae1d",
+    "docs/agpm/AGPM_M8_VALIDATION_REPORT.md": "47aaddc8b55f028ca4adfcffe8e6e6c0c8a4230b42c209e65700ce15705dbd4f",
+    "evidence/AGPM_M8_LOCAL_VALIDATION_SUMMARY.json": "b210b7b324d1a72bf5423d0244bc04f3b58bb574234431dd27cd7dc5a769e664",
+    "evidence/AGPM_M8_REFERENCE_REPLAY.json": "9a9061f4c70cd54fee9b12f78af9ab6e0deedb5033c294de2e062d2aef62737c",
+    "run_m8_posix_local.sh": "0301b591decd9d0950c036826555303f37bce48fb9a670b803ac7acf7fb8ab9b",
+    "run_m8_windows_local.bat": "07ae243eaa8ec3a11c055f5f2d0e730656ad6e300a17c6c89f581df8ba184f4a",
+    "scripts/run_agpm_m8.py": "b42bd13ab3ade913c647e797c9fe0c2cef9f7a64b93de9282c7ce3e891e38e0c",
+    "scripts/verify_agpm_m8_bundle.py": "9fda96bcebe8b6249ffbd093e3952a4fc7c601c3c4870114735a76cfbb89bdb4",
+    "scripts/verify_agpm_m8_delta_manifest.py": "76455783a9550ee32117802da282d3070cd65338566ee88d63cacb3da87b3b08",
+    "src/eml_t2a/agpm/m8_checker.py": "f8dec2289ec418f8b3aabbae0af295995260ce9ecc2e1f1f2093c87223ebabf7",
+    "src/eml_t2a/agpm/m8_elimination.py": "744bb30070b5f71bf157c01d68a14bf031ea783fcc74a96ea404457a63a1b2dc",
+    "tests/test_agpm_m8.py": "4b29322d3638cfb3c2edd441d1c2c673a7521b54bdf75e047a4d8cabd5b5e0d6"
+  },
+  "hash_algorithm": "SHA-256",
+  "scope": "AGPM-M8 additive files; excludes this manifest"
+}

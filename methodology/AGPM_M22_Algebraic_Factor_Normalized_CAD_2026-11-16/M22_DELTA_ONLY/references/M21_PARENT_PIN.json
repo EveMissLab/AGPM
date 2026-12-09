@@ -1,0 +1,31 @@
+{
+  "parent_commit": "1342e2f8bd64ec1204bda515d2141c411507e712",
+  "parent_worktree_sha256": {
+    "M21_DELTA_ONLY/src/agpm_m20/__init__.py": "dbf1e7f3447a15fd2ab46d5bcbd810534cbfccef571412d71d031668bfd2df35",
+    "M21_DELTA_ONLY/src/agpm_m20/algebra.py": "b5c55f3397534198f38a26ae8179fa074175460ef83ea0c767fb9301649c0c8c",
+    "M21_DELTA_ONLY/src/agpm_m20/independent_checker.py": "932995b9fb65240db2e32c5b0b7e13bde307c599619604611850810e60c0262f",
+    "M21_DELTA_ONLY/src/agpm_m20/producer.py": "4a32729ef910b912d0c9654f386b5846c4f5e3e2fc89fc66f25964eab9149d44",
+    "M21_DELTA_ONLY/src/agpm_m20/projection.py": "a19107282c6d5eb2f31a83fdcdf2c1f21fa0333a460a56c50254656eb7f2be81",
+    "M21_DELTA_ONLY/src/agpm_m20/source.py": "6abc85d4beae9b59df897bbe5635524426ac5150a412c85b3b2493d5d039b6da",
+    "M21_DELTA_ONLY/src/agpm_m21/__init__.py": "0d7d344e9f92065ef6c53b862bd5bced26e5288de1e76fbedef6654e0b9add9d",
+    "M21_DELTA_ONLY/src/agpm_m21/independent_checker.py": "a61152acd21bc24ed766f0da74f303d1b3653628a42131ce96184d045d8c0b2a",
+    "M21_DELTA_ONLY/src/agpm_m21/producer.py": "02c79d1b5f3d941d7a3798b7844a81b7881e21bf11c0f5100f60c1c29dae4c6a",
+    "M21_DELTA_ONLY/src/agpm_m21/quad_field.py": "373871d863af8be4864f9e07eb248ce03427626a1fc31368938267fe6f27bb8f",
+    "verify_release.py": "2be87e9e6bd3ae602511daca67b0d13dc1027953847a8dfbfb606a38d2863621"
+  },
+  "schema": "agpm-m22-m21-patched-parent-pin-v1",
+  "upstream_branch": "feat/agpm-m21-quadratic-algebraic-higher-fiber-cad",
+  "upstream_repository": "kakon77777-commits/AGPM",
+  "vendor_files_sha256": {
+    "agpm_m20/__init__.py": "dbf1e7f3447a15fd2ab46d5bcbd810534cbfccef571412d71d031668bfd2df35",
+    "agpm_m20/algebra.py": "b5c55f3397534198f38a26ae8179fa074175460ef83ea0c767fb9301649c0c8c",
+    "agpm_m20/independent_checker.py": "932995b9fb65240db2e32c5b0b7e13bde307c599619604611850810e60c0262f",
+    "agpm_m20/producer.py": "4a32729ef910b912d0c9654f386b5846c4f5e3e2fc89fc66f25964eab9149d44",
+    "agpm_m20/projection.py": "a19107282c6d5eb2f31a83fdcdf2c1f21fa0333a460a56c50254656eb7f2be81",
+    "agpm_m20/source.py": "6abc85d4beae9b59df897bbe5635524426ac5150a412c85b3b2493d5d039b6da",
+    "agpm_m21/__init__.py": "0d7d344e9f92065ef6c53b862bd5bced26e5288de1e76fbedef6654e0b9add9d",
+    "agpm_m21/independent_checker.py": "a61152acd21bc24ed766f0da74f303d1b3653628a42131ce96184d045d8c0b2a",
+    "agpm_m21/producer.py": "02c79d1b5f3d941d7a3798b7844a81b7881e21bf11c0f5100f60c1c29dae4c6a",
+    "agpm_m21/quad_field.py": "373871d863af8be4864f9e07eb248ce03427626a1fc31368938267fe6f27bb8f"
+  }
+}

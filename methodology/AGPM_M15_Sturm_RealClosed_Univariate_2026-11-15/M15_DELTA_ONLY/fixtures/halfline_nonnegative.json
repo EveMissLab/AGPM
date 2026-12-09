@@ -1,0 +1,1 @@
+{"expected_truth":true,"source":{"atoms":[{"coeffs":["0","0","1"],"relation":">="}],"domain":{"lower":"0","lower_closed":true,"upper":null,"upper_closed":false},"formula":{"atom":0},"quantifier":"FORALL","schema":"agpm-m15-univariate-source-v1","source_id":"HALFLINE_NONNEGATIVE","variable":"x"}}

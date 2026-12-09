@@ -1,0 +1,28 @@
+{
+  "all_moser_test_passed": 304,
+  "analytic_continuum_bridge_written_not_machine_formalized": true,
+  "date": "2026-11-15",
+  "environment": "Linux Python 3.13.5",
+  "example_profiles": 4,
+  "full_E2_reflected_M1_witnesses": 81,
+  "full_E2_reflected_paths": 1089,
+  "full_SE2_area_exact": "63/16",
+  "full_SE2_paths": 1089,
+  "full_SE2_rotation_histogram": [
+    957,
+    116,
+    8,
+    8
+  ],
+  "full_SE2_unique_M1_witnesses": 79,
+  "github_modified": false,
+  "new_w4_core_and_integration_tests": 89,
+  "no_moser_optimum_or_competitive_result": true,
+  "old_w0_w1_w2_w3_tests": 215,
+  "schema": "agpm-moser-w4-local-smoke-v1",
+  "source_displays": 12,
+  "source_utf8_validated": true,
+  "upstream_files_untouched": true,
+  "w4_reference_receipt_sha256": "060b9fabd0547e3656234f54e84306fd13146484ceb076367777aca219dd5c8c",
+  "w4_windows_verified": false
+}

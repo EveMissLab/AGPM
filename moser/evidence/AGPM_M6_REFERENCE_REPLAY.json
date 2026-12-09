@@ -1,0 +1,5864 @@
+{
+  "cases": {
+    "01_all_pair_no_affine": {
+      "certificate": {
+        "claim": "ALL_BASE_ALL_FIBERS_PROVED",
+        "finite_fiber_only": true,
+        "mode": "ALL_PAIR",
+        "proof": {
+          "records": [
+            {
+              "fiber": "0",
+              "m5": {
+                "claim": "FULL_PROVED",
+                "mode": "FULL",
+                "proof": {
+                  "m4": {
+                    "claim": "FULL_PROVED",
+                    "evidence": {
+                      "m1": {
+                        "box": [
+                          [
+                            "1",
+                            "2"
+                          ],
+                          [
+                            "1",
+                            "2"
+                          ]
+                        ],
+                        "claim": "FULL_PROVED",
+                        "formula": {
+                          "axis": 0,
+                          "lower": "0",
+                          "tag": "band",
+                          "upper": "4"
+                        },
+                        "pi_terms": 12,
+                        "proof": {
+                          "rule": "ATOM"
+                        },
+                        "schema": "agpm-m1-cert-v1",
+                        "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                        "witness": null
+                      },
+                      "micro_indices": [
+                        0
+                      ],
+                      "rule": "SOURCE_AND_ALL_MICRO_FULL"
+                    },
+                    "mode": "FULL",
+                    "schema": "agpm-m4-joint-certified-grid-micro-v1",
+                    "scope": "R2_IDENTITY_EXACT_RATIONAL_JOINT_NO_RH",
+                    "source": {
+                      "formula": {
+                        "axis": 0,
+                        "lower": "0",
+                        "tag": "band",
+                        "upper": "4"
+                      },
+                      "grid": {
+                        "base": [
+                          "1",
+                          "1"
+                        ],
+                        "key": [
+                          0,
+                          0
+                        ],
+                        "level": 0,
+                        "step": [
+                          "1",
+                          "1"
+                        ]
+                      },
+                      "microcells": [
+                        {
+                          "angular_index": 0,
+                          "angular_level": 2,
+                          "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                          "center": [
+                            "0",
+                            "0"
+                          ],
+                          "kind": "PI_MICRO",
+                          "radial_index": 0,
+                          "radial_level": 0,
+                          "shell": 0
+                        }
+                      ],
+                      "pi_terms": 12,
+                      "target_center": [
+                        "0",
+                        "0"
+                      ],
+                      "target_radius": "1"
+                    },
+                    "transport": {
+                      "added_boundary_witness": false,
+                      "homeomorphism_lemma": "PAPER_PROOF_DEPENDENCY_NOT_LEAN_CHECKED",
+                      "native_inner_micro_index": "NOT_CERTIFIED",
+                      "numeric_target_coordinates": null,
+                      "rule": "SYMBOLIC_H_IMAGE_OF_SAME_SOURCE_JOINT_SET",
+                      "symbolic_point": null,
+                      "target_claim": "FULL_PROVED",
+                      "target_region": "SYMBOLIC_H(Q_INTERSECT_FORMULA_INTERSECT_MICROCELLS)",
+                      "target_space": "OPEN_DISC_ONLY"
+                    },
+                    "witness": null
+                  },
+                  "rule": "ALL_LINEAR_AND_M4_FULL"
+                },
+                "schema": "agpm-m5-adaptive-hyperbox-joint-v1",
+                "scope": "RATIONAL_R2_MICROCELL_X_EXTRA_AXES_AFFINE_NO_RH",
+                "search_depth": 2,
+                "source": {
+                  "axes": [
+                    [
+                      "1",
+                      "2"
+                    ],
+                    [
+                      "1",
+                      "2"
+                    ]
+                  ],
+                  "constraints": [],
+                  "formula": {
+                    "axis": 0,
+                    "lower": "0",
+                    "tag": "band",
+                    "upper": "4"
+                  },
+                  "microcells": [
+                    {
+                      "angular_index": 0,
+                      "angular_level": 2,
+                      "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                      "center": [
+                        "0",
+                        "0"
+                      ],
+                      "kind": "PI_MICRO",
+                      "radial_index": 0,
+                      "radial_level": 0,
+                      "shell": 0
+                    }
+                  ],
+                  "pi_terms": 12
+                },
+                "transport": {
+                  "added_boundary_witness": false,
+                  "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+                  "map": "H_ON_FIRST_TWO_AXES_ID_ON_REST",
+                  "native_inner_micro_index": "NOT_CERTIFIED",
+                  "numeric_target_coordinates": null,
+                  "rule": "SYMBOLIC_H_TIMES_ID",
+                  "source_claim": "FULL_PROVED",
+                  "symbolic_witness": null,
+                  "target_claim": "FULL_PROVED",
+                  "target_domain": "OPEN_DISC_X_REST",
+                  "target_region": "SYMBOLIC_IMAGE_OF_SOURCE_JOINT_SET"
+                },
+                "witness": null
+              }
+            },
+            {
+              "fiber": "1",
+              "m5": {
+                "claim": "FULL_PROVED",
+                "mode": "FULL",
+                "proof": {
+                  "m4": {
+                    "claim": "FULL_PROVED",
+                    "evidence": {
+                      "m1": {
+                        "box": [
+                          [
+                            "1",
+                            "2"
+                          ],
+                          [
+                            "1",
+                            "2"
+                          ]
+                        ],
+                        "claim": "FULL_PROVED",
+                        "formula": {
+                          "axis": 0,
+                          "lower": "0",
+                          "tag": "band",
+                          "upper": "4"
+                        },
+                        "pi_terms": 12,
+                        "proof": {
+                          "rule": "ATOM"
+                        },
+                        "schema": "agpm-m1-cert-v1",
+                        "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                        "witness": null
+                      },
+                      "micro_indices": [
+                        0
+                      ],
+                      "rule": "SOURCE_AND_ALL_MICRO_FULL"
+                    },
+                    "mode": "FULL",
+                    "schema": "agpm-m4-joint-certified-grid-micro-v1",
+                    "scope": "R2_IDENTITY_EXACT_RATIONAL_JOINT_NO_RH",
+                    "source": {
+                      "formula": {
+                        "axis": 0,
+                        "lower": "0",
+                        "tag": "band",
+                        "upper": "4"
+                      },
+                      "grid": {
+                        "base": [
+                          "1",
+                          "1"
+                        ],
+                        "key": [
+                          0,
+                          0
+                        ],
+                        "level": 0,
+                        "step": [
+                          "1",
+                          "1"
+                        ]
+                      },
+                      "microcells": [
+                        {
+                          "angular_index": 0,
+                          "angular_level": 2,
+                          "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                          "center": [
+                            "0",
+                            "0"
+                          ],
+                          "kind": "PI_MICRO",
+                          "radial_index": 0,
+                          "radial_level": 0,
+                          "shell": 0
+                        }
+                      ],
+                      "pi_terms": 12,
+                      "target_center": [
+                        "0",
+                        "0"
+                      ],
+                      "target_radius": "1"
+                    },
+                    "transport": {
+                      "added_boundary_witness": false,
+                      "homeomorphism_lemma": "PAPER_PROOF_DEPENDENCY_NOT_LEAN_CHECKED",
+                      "native_inner_micro_index": "NOT_CERTIFIED",
+                      "numeric_target_coordinates": null,
+                      "rule": "SYMBOLIC_H_IMAGE_OF_SAME_SOURCE_JOINT_SET",
+                      "symbolic_point": null,
+                      "target_claim": "FULL_PROVED",
+                      "target_region": "SYMBOLIC_H(Q_INTERSECT_FORMULA_INTERSECT_MICROCELLS)",
+                      "target_space": "OPEN_DISC_ONLY"
+                    },
+                    "witness": null
+                  },
+                  "rule": "ALL_LINEAR_AND_M4_FULL"
+                },
+                "schema": "agpm-m5-adaptive-hyperbox-joint-v1",
+                "scope": "RATIONAL_R2_MICROCELL_X_EXTRA_AXES_AFFINE_NO_RH",
+                "search_depth": 2,
+                "source": {
+                  "axes": [
+                    [
+                      "1",
+                      "2"
+                    ],
+                    [
+                      "1",
+                      "2"
+                    ]
+                  ],
+                  "constraints": [],
+                  "formula": {
+                    "axis": 0,
+                    "lower": "0",
+                    "tag": "band",
+                    "upper": "4"
+                  },
+                  "microcells": [
+                    {
+                      "angular_index": 0,
+                      "angular_level": 2,
+                      "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                      "center": [
+                        "0",
+                        "0"
+                      ],
+                      "kind": "PI_MICRO",
+                      "radial_index": 0,
+                      "radial_level": 0,
+                      "shell": 0
+                    }
+                  ],
+                  "pi_terms": 12
+                },
+                "transport": {
+                  "added_boundary_witness": false,
+                  "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+                  "map": "H_ON_FIRST_TWO_AXES_ID_ON_REST",
+                  "native_inner_micro_index": "NOT_CERTIFIED",
+                  "numeric_target_coordinates": null,
+                  "rule": "SYMBOLIC_H_TIMES_ID",
+                  "source_claim": "FULL_PROVED",
+                  "symbolic_witness": null,
+                  "target_claim": "FULL_PROVED",
+                  "target_domain": "OPEN_DISC_X_REST",
+                  "target_region": "SYMBOLIC_IMAGE_OF_SOURCE_JOINT_SET"
+                },
+                "witness": null
+              }
+            }
+          ],
+          "rule": "FINITE_FIBER_ALL"
+        },
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 2,
+        "source": {
+          "base_axes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "constraints": [],
+          "fiber_values": [
+            "0",
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": null
+      },
+      "checker_verdict": "ACCEPTED_M6_ALL_BASE_ALL_FIBERS_PROVED"
+    },
+    "02_all_pair_safe_affine": {
+      "certificate": {
+        "claim": "ALL_BASE_ALL_FIBERS_PROVED",
+        "finite_fiber_only": true,
+        "mode": "ALL_PAIR",
+        "proof": {
+          "records": [
+            {
+              "fiber": "0",
+              "m5": {
+                "claim": "FULL_PROVED",
+                "mode": "FULL",
+                "proof": {
+                  "m4": {
+                    "claim": "FULL_PROVED",
+                    "evidence": {
+                      "m1": {
+                        "box": [
+                          [
+                            "1",
+                            "2"
+                          ],
+                          [
+                            "1",
+                            "2"
+                          ]
+                        ],
+                        "claim": "FULL_PROVED",
+                        "formula": {
+                          "axis": 0,
+                          "lower": "0",
+                          "tag": "band",
+                          "upper": "4"
+                        },
+                        "pi_terms": 12,
+                        "proof": {
+                          "rule": "ATOM"
+                        },
+                        "schema": "agpm-m1-cert-v1",
+                        "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                        "witness": null
+                      },
+                      "micro_indices": [
+                        0
+                      ],
+                      "rule": "SOURCE_AND_ALL_MICRO_FULL"
+                    },
+                    "mode": "FULL",
+                    "schema": "agpm-m4-joint-certified-grid-micro-v1",
+                    "scope": "R2_IDENTITY_EXACT_RATIONAL_JOINT_NO_RH",
+                    "source": {
+                      "formula": {
+                        "axis": 0,
+                        "lower": "0",
+                        "tag": "band",
+                        "upper": "4"
+                      },
+                      "grid": {
+                        "base": [
+                          "1",
+                          "1"
+                        ],
+                        "key": [
+                          0,
+                          0
+                        ],
+                        "level": 0,
+                        "step": [
+                          "1",
+                          "1"
+                        ]
+                      },
+                      "microcells": [
+                        {
+                          "angular_index": 0,
+                          "angular_level": 2,
+                          "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                          "center": [
+                            "0",
+                            "0"
+                          ],
+                          "kind": "PI_MICRO",
+                          "radial_index": 0,
+                          "radial_level": 0,
+                          "shell": 0
+                        }
+                      ],
+                      "pi_terms": 12,
+                      "target_center": [
+                        "0",
+                        "0"
+                      ],
+                      "target_radius": "1"
+                    },
+                    "transport": {
+                      "added_boundary_witness": false,
+                      "homeomorphism_lemma": "PAPER_PROOF_DEPENDENCY_NOT_LEAN_CHECKED",
+                      "native_inner_micro_index": "NOT_CERTIFIED",
+                      "numeric_target_coordinates": null,
+                      "rule": "SYMBOLIC_H_IMAGE_OF_SAME_SOURCE_JOINT_SET",
+                      "symbolic_point": null,
+                      "target_claim": "FULL_PROVED",
+                      "target_region": "SYMBOLIC_H(Q_INTERSECT_FORMULA_INTERSECT_MICROCELLS)",
+                      "target_space": "OPEN_DISC_ONLY"
+                    },
+                    "witness": null
+                  },
+                  "rule": "ALL_LINEAR_AND_M4_FULL"
+                },
+                "schema": "agpm-m5-adaptive-hyperbox-joint-v1",
+                "scope": "RATIONAL_R2_MICROCELL_X_EXTRA_AXES_AFFINE_NO_RH",
+                "search_depth": 2,
+                "source": {
+                  "axes": [
+                    [
+                      "1",
+                      "2"
+                    ],
+                    [
+                      "1",
+                      "2"
+                    ]
+                  ],
+                  "constraints": [
+                    {
+                      "bias": "-3",
+                      "coeffs": [
+                        "1",
+                        "0"
+                      ],
+                      "relation": "le"
+                    }
+                  ],
+                  "formula": {
+                    "axis": 0,
+                    "lower": "0",
+                    "tag": "band",
+                    "upper": "4"
+                  },
+                  "microcells": [
+                    {
+                      "angular_index": 0,
+                      "angular_level": 2,
+                      "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                      "center": [
+                        "0",
+                        "0"
+                      ],
+                      "kind": "PI_MICRO",
+                      "radial_index": 0,
+                      "radial_level": 0,
+                      "shell": 0
+                    }
+                  ],
+                  "pi_terms": 12
+                },
+                "transport": {
+                  "added_boundary_witness": false,
+                  "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+                  "map": "H_ON_FIRST_TWO_AXES_ID_ON_REST",
+                  "native_inner_micro_index": "NOT_CERTIFIED",
+                  "numeric_target_coordinates": null,
+                  "rule": "SYMBOLIC_H_TIMES_ID",
+                  "source_claim": "FULL_PROVED",
+                  "symbolic_witness": null,
+                  "target_claim": "FULL_PROVED",
+                  "target_domain": "OPEN_DISC_X_REST",
+                  "target_region": "SYMBOLIC_IMAGE_OF_SOURCE_JOINT_SET"
+                },
+                "witness": null
+              }
+            },
+            {
+              "fiber": "1",
+              "m5": {
+                "claim": "FULL_PROVED",
+                "mode": "FULL",
+                "proof": {
+                  "m4": {
+                    "claim": "FULL_PROVED",
+                    "evidence": {
+                      "m1": {
+                        "box": [
+                          [
+                            "1",
+                            "2"
+                          ],
+                          [
+                            "1",
+                            "2"
+                          ]
+                        ],
+                        "claim": "FULL_PROVED",
+                        "formula": {
+                          "axis": 0,
+                          "lower": "0",
+                          "tag": "band",
+                          "upper": "4"
+                        },
+                        "pi_terms": 12,
+                        "proof": {
+                          "rule": "ATOM"
+                        },
+                        "schema": "agpm-m1-cert-v1",
+                        "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                        "witness": null
+                      },
+                      "micro_indices": [
+                        0
+                      ],
+                      "rule": "SOURCE_AND_ALL_MICRO_FULL"
+                    },
+                    "mode": "FULL",
+                    "schema": "agpm-m4-joint-certified-grid-micro-v1",
+                    "scope": "R2_IDENTITY_EXACT_RATIONAL_JOINT_NO_RH",
+                    "source": {
+                      "formula": {
+                        "axis": 0,
+                        "lower": "0",
+                        "tag": "band",
+                        "upper": "4"
+                      },
+                      "grid": {
+                        "base": [
+                          "1",
+                          "1"
+                        ],
+                        "key": [
+                          0,
+                          0
+                        ],
+                        "level": 0,
+                        "step": [
+                          "1",
+                          "1"
+                        ]
+                      },
+                      "microcells": [
+                        {
+                          "angular_index": 0,
+                          "angular_level": 2,
+                          "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                          "center": [
+                            "0",
+                            "0"
+                          ],
+                          "kind": "PI_MICRO",
+                          "radial_index": 0,
+                          "radial_level": 0,
+                          "shell": 0
+                        }
+                      ],
+                      "pi_terms": 12,
+                      "target_center": [
+                        "0",
+                        "0"
+                      ],
+                      "target_radius": "1"
+                    },
+                    "transport": {
+                      "added_boundary_witness": false,
+                      "homeomorphism_lemma": "PAPER_PROOF_DEPENDENCY_NOT_LEAN_CHECKED",
+                      "native_inner_micro_index": "NOT_CERTIFIED",
+                      "numeric_target_coordinates": null,
+                      "rule": "SYMBOLIC_H_IMAGE_OF_SAME_SOURCE_JOINT_SET",
+                      "symbolic_point": null,
+                      "target_claim": "FULL_PROVED",
+                      "target_region": "SYMBOLIC_H(Q_INTERSECT_FORMULA_INTERSECT_MICROCELLS)",
+                      "target_space": "OPEN_DISC_ONLY"
+                    },
+                    "witness": null
+                  },
+                  "rule": "ALL_LINEAR_AND_M4_FULL"
+                },
+                "schema": "agpm-m5-adaptive-hyperbox-joint-v1",
+                "scope": "RATIONAL_R2_MICROCELL_X_EXTRA_AXES_AFFINE_NO_RH",
+                "search_depth": 2,
+                "source": {
+                  "axes": [
+                    [
+                      "1",
+                      "2"
+                    ],
+                    [
+                      "1",
+                      "2"
+                    ]
+                  ],
+                  "constraints": [
+                    {
+                      "bias": "-3",
+                      "coeffs": [
+                        "1",
+                        "0"
+                      ],
+                      "relation": "le"
+                    }
+                  ],
+                  "formula": {
+                    "axis": 0,
+                    "lower": "0",
+                    "tag": "band",
+                    "upper": "4"
+                  },
+                  "microcells": [
+                    {
+                      "angular_index": 0,
+                      "angular_level": 2,
+                      "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                      "center": [
+                        "0",
+                        "0"
+                      ],
+                      "kind": "PI_MICRO",
+                      "radial_index": 0,
+                      "radial_level": 0,
+                      "shell": 0
+                    }
+                  ],
+                  "pi_terms": 12
+                },
+                "transport": {
+                  "added_boundary_witness": false,
+                  "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+                  "map": "H_ON_FIRST_TWO_AXES_ID_ON_REST",
+                  "native_inner_micro_index": "NOT_CERTIFIED",
+                  "numeric_target_coordinates": null,
+                  "rule": "SYMBOLIC_H_TIMES_ID",
+                  "source_claim": "FULL_PROVED",
+                  "symbolic_witness": null,
+                  "target_claim": "FULL_PROVED",
+                  "target_domain": "OPEN_DISC_X_REST",
+                  "target_region": "SYMBOLIC_IMAGE_OF_SOURCE_JOINT_SET"
+                },
+                "witness": null
+              }
+            }
+          ],
+          "rule": "FINITE_FIBER_ALL"
+        },
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 2,
+        "source": {
+          "base_axes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "constraints": [
+            {
+              "bias": "-3",
+              "coeffs": [
+                "1",
+                "0",
+                "0"
+              ],
+              "relation": "le"
+            }
+          ],
+          "fiber_values": [
+            "0",
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": null
+      },
+      "checker_verdict": "ACCEPTED_M6_ALL_BASE_ALL_FIBERS_PROVED"
+    },
+    "03_all_pair_one_fiber_fails": {
+      "certificate": {
+        "claim": "UNKNOWN",
+        "finite_fiber_only": true,
+        "mode": "ALL_PAIR",
+        "proof": null,
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 2,
+        "source": {
+          "base_axes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "constraints": [
+            {
+              "bias": "-1/2",
+              "coeffs": [
+                "0",
+                "0",
+                "1"
+              ],
+              "relation": "le"
+            }
+          ],
+          "fiber_values": [
+            "0",
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": null
+      },
+      "checker_verdict": "UNRESOLVED_ONLY"
+    },
+    "04_all_pair_strict_unknown": {
+      "certificate": {
+        "claim": "UNKNOWN",
+        "finite_fiber_only": true,
+        "mode": "ALL_PAIR",
+        "proof": null,
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 2,
+        "source": {
+          "base_axes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "constraints": [
+            {
+              "bias": "-2",
+              "coeffs": [
+                "1",
+                "0",
+                "0"
+              ],
+              "relation": "lt"
+            }
+          ],
+          "fiber_values": [
+            "0",
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": null
+      },
+      "checker_verdict": "UNRESOLVED_ONLY"
+    },
+    "05_no_pair_all_affine_empty": {
+      "certificate": {
+        "claim": "ALL_BASE_NO_FIBER_PROVED",
+        "finite_fiber_only": true,
+        "mode": "NO_PAIR",
+        "proof": {
+          "records": [
+            {
+              "fiber": "0",
+              "m5": {
+                "claim": "EMPTY_PROVED",
+                "mode": "EMPTY",
+                "proof": {
+                  "index": 0,
+                  "rule": "LINEAR_EMPTY"
+                },
+                "schema": "agpm-m5-adaptive-hyperbox-joint-v1",
+                "scope": "RATIONAL_R2_MICROCELL_X_EXTRA_AXES_AFFINE_NO_RH",
+                "search_depth": 2,
+                "source": {
+                  "axes": [
+                    [
+                      "1",
+                      "2"
+                    ],
+                    [
+                      "1",
+                      "2"
+                    ]
+                  ],
+                  "constraints": [
+                    {
+                      "bias": "1",
+                      "coeffs": [
+                        "0",
+                        "0"
+                      ],
+                      "relation": "le"
+                    }
+                  ],
+                  "formula": {
+                    "axis": 0,
+                    "lower": "0",
+                    "tag": "band",
+                    "upper": "4"
+                  },
+                  "microcells": [
+                    {
+                      "angular_index": 0,
+                      "angular_level": 2,
+                      "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                      "center": [
+                        "0",
+                        "0"
+                      ],
+                      "kind": "PI_MICRO",
+                      "radial_index": 0,
+                      "radial_level": 0,
+                      "shell": 0
+                    }
+                  ],
+                  "pi_terms": 12
+                },
+                "transport": {
+                  "added_boundary_witness": false,
+                  "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+                  "map": "H_ON_FIRST_TWO_AXES_ID_ON_REST",
+                  "native_inner_micro_index": "NOT_CERTIFIED",
+                  "numeric_target_coordinates": null,
+                  "rule": "SYMBOLIC_H_TIMES_ID",
+                  "source_claim": "EMPTY_PROVED",
+                  "symbolic_witness": null,
+                  "target_claim": "EMPTY_PROVED",
+                  "target_domain": "OPEN_DISC_X_REST",
+                  "target_region": "SYMBOLIC_IMAGE_OF_SOURCE_JOINT_SET"
+                },
+                "witness": null
+              }
+            },
+            {
+              "fiber": "1",
+              "m5": {
+                "claim": "EMPTY_PROVED",
+                "mode": "EMPTY",
+                "proof": {
+                  "index": 0,
+                  "rule": "LINEAR_EMPTY"
+                },
+                "schema": "agpm-m5-adaptive-hyperbox-joint-v1",
+                "scope": "RATIONAL_R2_MICROCELL_X_EXTRA_AXES_AFFINE_NO_RH",
+                "search_depth": 2,
+                "source": {
+                  "axes": [
+                    [
+                      "1",
+                      "2"
+                    ],
+                    [
+                      "1",
+                      "2"
+                    ]
+                  ],
+                  "constraints": [
+                    {
+                      "bias": "2",
+                      "coeffs": [
+                        "0",
+                        "0"
+                      ],
+                      "relation": "le"
+                    }
+                  ],
+                  "formula": {
+                    "axis": 0,
+                    "lower": "0",
+                    "tag": "band",
+                    "upper": "4"
+                  },
+                  "microcells": [
+                    {
+                      "angular_index": 0,
+                      "angular_level": 2,
+                      "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                      "center": [
+                        "0",
+                        "0"
+                      ],
+                      "kind": "PI_MICRO",
+                      "radial_index": 0,
+                      "radial_level": 0,
+                      "shell": 0
+                    }
+                  ],
+                  "pi_terms": 12
+                },
+                "transport": {
+                  "added_boundary_witness": false,
+                  "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+                  "map": "H_ON_FIRST_TWO_AXES_ID_ON_REST",
+                  "native_inner_micro_index": "NOT_CERTIFIED",
+                  "numeric_target_coordinates": null,
+                  "rule": "SYMBOLIC_H_TIMES_ID",
+                  "source_claim": "EMPTY_PROVED",
+                  "symbolic_witness": null,
+                  "target_claim": "EMPTY_PROVED",
+                  "target_domain": "OPEN_DISC_X_REST",
+                  "target_region": "SYMBOLIC_IMAGE_OF_SOURCE_JOINT_SET"
+                },
+                "witness": null
+              }
+            }
+          ],
+          "rule": "FINITE_FIBER_NONE"
+        },
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 2,
+        "source": {
+          "base_axes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "constraints": [
+            {
+              "bias": "1",
+              "coeffs": [
+                "0",
+                "0",
+                "1"
+              ],
+              "relation": "le"
+            }
+          ],
+          "fiber_values": [
+            "0",
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": null
+      },
+      "checker_verdict": "ACCEPTED_M6_ALL_BASE_NO_FIBER_PROVED"
+    },
+    "06_no_pair_all_geometry_empty": {
+      "certificate": {
+        "claim": "ALL_BASE_NO_FIBER_PROVED",
+        "finite_fiber_only": true,
+        "mode": "NO_PAIR",
+        "proof": {
+          "records": [
+            {
+              "fiber": "0",
+              "m5": {
+                "claim": "EMPTY_PROVED",
+                "mode": "EMPTY",
+                "proof": {
+                  "m4": {
+                    "claim": "EMPTY_PROVED",
+                    "evidence": {
+                      "m1": {
+                        "box": [
+                          [
+                            "20",
+                            "21"
+                          ],
+                          [
+                            "0",
+                            "1"
+                          ]
+                        ],
+                        "claim": "EMPTY_PROVED",
+                        "formula": {
+                          "axis": 0,
+                          "lower": "0",
+                          "tag": "band",
+                          "upper": "4"
+                        },
+                        "pi_terms": 12,
+                        "proof": {
+                          "rule": "ATOM"
+                        },
+                        "schema": "agpm-m1-cert-v1",
+                        "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                        "witness": null
+                      },
+                      "rule": "SOURCE_FORMULA_EMPTY"
+                    },
+                    "mode": "EMPTY",
+                    "schema": "agpm-m4-joint-certified-grid-micro-v1",
+                    "scope": "R2_IDENTITY_EXACT_RATIONAL_JOINT_NO_RH",
+                    "source": {
+                      "formula": {
+                        "axis": 0,
+                        "lower": "0",
+                        "tag": "band",
+                        "upper": "4"
+                      },
+                      "grid": {
+                        "base": [
+                          "20",
+                          "0"
+                        ],
+                        "key": [
+                          0,
+                          0
+                        ],
+                        "level": 0,
+                        "step": [
+                          "1",
+                          "1"
+                        ]
+                      },
+                      "microcells": [
+                        {
+                          "angular_index": 0,
+                          "angular_level": 2,
+                          "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                          "center": [
+                            "0",
+                            "0"
+                          ],
+                          "kind": "PI_MICRO",
+                          "radial_index": 0,
+                          "radial_level": 0,
+                          "shell": 0
+                        }
+                      ],
+                      "pi_terms": 12,
+                      "target_center": [
+                        "0",
+                        "0"
+                      ],
+                      "target_radius": "1"
+                    },
+                    "transport": {
+                      "added_boundary_witness": false,
+                      "homeomorphism_lemma": "PAPER_PROOF_DEPENDENCY_NOT_LEAN_CHECKED",
+                      "native_inner_micro_index": "NOT_CERTIFIED",
+                      "numeric_target_coordinates": null,
+                      "rule": "SYMBOLIC_H_IMAGE_OF_SAME_SOURCE_JOINT_SET",
+                      "symbolic_point": null,
+                      "target_claim": "EMPTY_PROVED",
+                      "target_region": "SYMBOLIC_H(Q_INTERSECT_FORMULA_INTERSECT_MICROCELLS)",
+                      "target_space": "OPEN_DISC_ONLY"
+                    },
+                    "witness": null
+                  },
+                  "rule": "M4_PROJECTED_EMPTY"
+                },
+                "schema": "agpm-m5-adaptive-hyperbox-joint-v1",
+                "scope": "RATIONAL_R2_MICROCELL_X_EXTRA_AXES_AFFINE_NO_RH",
+                "search_depth": 2,
+                "source": {
+                  "axes": [
+                    [
+                      "20",
+                      "21"
+                    ],
+                    [
+                      "0",
+                      "1"
+                    ]
+                  ],
+                  "constraints": [],
+                  "formula": {
+                    "axis": 0,
+                    "lower": "0",
+                    "tag": "band",
+                    "upper": "4"
+                  },
+                  "microcells": [
+                    {
+                      "angular_index": 0,
+                      "angular_level": 2,
+                      "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                      "center": [
+                        "0",
+                        "0"
+                      ],
+                      "kind": "PI_MICRO",
+                      "radial_index": 0,
+                      "radial_level": 0,
+                      "shell": 0
+                    }
+                  ],
+                  "pi_terms": 12
+                },
+                "transport": {
+                  "added_boundary_witness": false,
+                  "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+                  "map": "H_ON_FIRST_TWO_AXES_ID_ON_REST",
+                  "native_inner_micro_index": "NOT_CERTIFIED",
+                  "numeric_target_coordinates": null,
+                  "rule": "SYMBOLIC_H_TIMES_ID",
+                  "source_claim": "EMPTY_PROVED",
+                  "symbolic_witness": null,
+                  "target_claim": "EMPTY_PROVED",
+                  "target_domain": "OPEN_DISC_X_REST",
+                  "target_region": "SYMBOLIC_IMAGE_OF_SOURCE_JOINT_SET"
+                },
+                "witness": null
+              }
+            },
+            {
+              "fiber": "1",
+              "m5": {
+                "claim": "EMPTY_PROVED",
+                "mode": "EMPTY",
+                "proof": {
+                  "m4": {
+                    "claim": "EMPTY_PROVED",
+                    "evidence": {
+                      "m1": {
+                        "box": [
+                          [
+                            "20",
+                            "21"
+                          ],
+                          [
+                            "0",
+                            "1"
+                          ]
+                        ],
+                        "claim": "EMPTY_PROVED",
+                        "formula": {
+                          "axis": 0,
+                          "lower": "0",
+                          "tag": "band",
+                          "upper": "4"
+                        },
+                        "pi_terms": 12,
+                        "proof": {
+                          "rule": "ATOM"
+                        },
+                        "schema": "agpm-m1-cert-v1",
+                        "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                        "witness": null
+                      },
+                      "rule": "SOURCE_FORMULA_EMPTY"
+                    },
+                    "mode": "EMPTY",
+                    "schema": "agpm-m4-joint-certified-grid-micro-v1",
+                    "scope": "R2_IDENTITY_EXACT_RATIONAL_JOINT_NO_RH",
+                    "source": {
+                      "formula": {
+                        "axis": 0,
+                        "lower": "0",
+                        "tag": "band",
+                        "upper": "4"
+                      },
+                      "grid": {
+                        "base": [
+                          "20",
+                          "0"
+                        ],
+                        "key": [
+                          0,
+                          0
+                        ],
+                        "level": 0,
+                        "step": [
+                          "1",
+                          "1"
+                        ]
+                      },
+                      "microcells": [
+                        {
+                          "angular_index": 0,
+                          "angular_level": 2,
+                          "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                          "center": [
+                            "0",
+                            "0"
+                          ],
+                          "kind": "PI_MICRO",
+                          "radial_index": 0,
+                          "radial_level": 0,
+                          "shell": 0
+                        }
+                      ],
+                      "pi_terms": 12,
+                      "target_center": [
+                        "0",
+                        "0"
+                      ],
+                      "target_radius": "1"
+                    },
+                    "transport": {
+                      "added_boundary_witness": false,
+                      "homeomorphism_lemma": "PAPER_PROOF_DEPENDENCY_NOT_LEAN_CHECKED",
+                      "native_inner_micro_index": "NOT_CERTIFIED",
+                      "numeric_target_coordinates": null,
+                      "rule": "SYMBOLIC_H_IMAGE_OF_SAME_SOURCE_JOINT_SET",
+                      "symbolic_point": null,
+                      "target_claim": "EMPTY_PROVED",
+                      "target_region": "SYMBOLIC_H(Q_INTERSECT_FORMULA_INTERSECT_MICROCELLS)",
+                      "target_space": "OPEN_DISC_ONLY"
+                    },
+                    "witness": null
+                  },
+                  "rule": "M4_PROJECTED_EMPTY"
+                },
+                "schema": "agpm-m5-adaptive-hyperbox-joint-v1",
+                "scope": "RATIONAL_R2_MICROCELL_X_EXTRA_AXES_AFFINE_NO_RH",
+                "search_depth": 2,
+                "source": {
+                  "axes": [
+                    [
+                      "20",
+                      "21"
+                    ],
+                    [
+                      "0",
+                      "1"
+                    ]
+                  ],
+                  "constraints": [],
+                  "formula": {
+                    "axis": 0,
+                    "lower": "0",
+                    "tag": "band",
+                    "upper": "4"
+                  },
+                  "microcells": [
+                    {
+                      "angular_index": 0,
+                      "angular_level": 2,
+                      "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                      "center": [
+                        "0",
+                        "0"
+                      ],
+                      "kind": "PI_MICRO",
+                      "radial_index": 0,
+                      "radial_level": 0,
+                      "shell": 0
+                    }
+                  ],
+                  "pi_terms": 12
+                },
+                "transport": {
+                  "added_boundary_witness": false,
+                  "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+                  "map": "H_ON_FIRST_TWO_AXES_ID_ON_REST",
+                  "native_inner_micro_index": "NOT_CERTIFIED",
+                  "numeric_target_coordinates": null,
+                  "rule": "SYMBOLIC_H_TIMES_ID",
+                  "source_claim": "EMPTY_PROVED",
+                  "symbolic_witness": null,
+                  "target_claim": "EMPTY_PROVED",
+                  "target_domain": "OPEN_DISC_X_REST",
+                  "target_region": "SYMBOLIC_IMAGE_OF_SOURCE_JOINT_SET"
+                },
+                "witness": null
+              }
+            }
+          ],
+          "rule": "FINITE_FIBER_NONE"
+        },
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 2,
+        "source": {
+          "base_axes": [
+            [
+              "20",
+              "21"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "constraints": [],
+          "fiber_values": [
+            "0",
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": null
+      },
+      "checker_verdict": "ACCEPTED_M6_ALL_BASE_NO_FIBER_PROVED"
+    },
+    "07_no_pair_only_one_empty_unknown": {
+      "certificate": {
+        "claim": "UNKNOWN",
+        "finite_fiber_only": true,
+        "mode": "NO_PAIR",
+        "proof": null,
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 2,
+        "source": {
+          "base_axes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "constraints": [
+            {
+              "bias": "-1/2",
+              "coeffs": [
+                "0",
+                "0",
+                "1"
+              ],
+              "relation": "le"
+            }
+          ],
+          "fiber_values": [
+            "0",
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": null
+      },
+      "checker_verdict": "UNRESOLVED_ONLY"
+    },
+    "08_some_pair_y1_witness": {
+      "certificate": {
+        "claim": "EXISTS_PAIR_PROVED",
+        "finite_fiber_only": true,
+        "mode": "SOME_PAIR",
+        "proof": {
+          "m5": {
+            "claim": "WITNESS_PROVED",
+            "mode": "WITNESS",
+            "proof": {
+              "m4": {
+                "claim": "WITNESS_PROVED",
+                "evidence": {
+                  "m1": {
+                    "box": [
+                      [
+                        "1",
+                        "2"
+                      ],
+                      [
+                        "1",
+                        "2"
+                      ]
+                    ],
+                    "claim": "WITNESS_PROVED",
+                    "formula": {
+                      "axis": 0,
+                      "lower": "0",
+                      "tag": "band",
+                      "upper": "4"
+                    },
+                    "pi_terms": 12,
+                    "proof": null,
+                    "schema": "agpm-m1-cert-v1",
+                    "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                    "witness": [
+                      "3/2",
+                      "3/2"
+                    ]
+                  },
+                  "m3": {
+                    "cells": [
+                      {
+                        "angular_index": 0,
+                        "angular_level": 2,
+                        "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                        "center": [
+                          "0",
+                          "0"
+                        ],
+                        "kind": "PI_MICRO",
+                        "radial_index": 0,
+                        "radial_level": 0,
+                        "shell": 0
+                      }
+                    ],
+                    "claim": "WITNESS_PROVED",
+                    "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+                    "indices": [],
+                    "inner_transport": {
+                      "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+                      "native_inner_micro_index": "NOT_CERTIFIED",
+                      "new_boundary_point_witness": false
+                    },
+                    "mode": "JOINT_WITNESS",
+                    "pi_terms": 12,
+                    "point": [
+                      "3/2",
+                      "3/2"
+                    ],
+                    "rule": "SOURCE_POINT_ALL_CELLS",
+                    "schema": "agpm-m3-rational-microcell-v1",
+                    "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+                    "weights": null
+                  },
+                  "rule": "SAME_SOURCE_POINT"
+                },
+                "mode": "WITNESS",
+                "schema": "agpm-m4-joint-certified-grid-micro-v1",
+                "scope": "R2_IDENTITY_EXACT_RATIONAL_JOINT_NO_RH",
+                "source": {
+                  "formula": {
+                    "axis": 0,
+                    "lower": "0",
+                    "tag": "band",
+                    "upper": "4"
+                  },
+                  "grid": {
+                    "base": [
+                      "1",
+                      "1"
+                    ],
+                    "key": [
+                      0,
+                      0
+                    ],
+                    "level": 0,
+                    "step": [
+                      "1",
+                      "1"
+                    ]
+                  },
+                  "microcells": [
+                    {
+                      "angular_index": 0,
+                      "angular_level": 2,
+                      "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                      "center": [
+                        "0",
+                        "0"
+                      ],
+                      "kind": "PI_MICRO",
+                      "radial_index": 0,
+                      "radial_level": 0,
+                      "shell": 0
+                    }
+                  ],
+                  "pi_terms": 12,
+                  "target_center": [
+                    "0",
+                    "0"
+                  ],
+                  "target_radius": "1"
+                },
+                "transport": {
+                  "added_boundary_witness": false,
+                  "homeomorphism_lemma": "PAPER_PROOF_DEPENDENCY_NOT_LEAN_CHECKED",
+                  "native_inner_micro_index": "NOT_CERTIFIED",
+                  "numeric_target_coordinates": null,
+                  "rule": "SYMBOLIC_H_IMAGE_OF_SAME_SOURCE_JOINT_SET",
+                  "symbolic_point": {
+                    "kind": "H_OF_SOURCE_WITNESS",
+                    "source": [
+                      "3/2",
+                      "3/2"
+                    ]
+                  },
+                  "target_claim": "WITNESS_PROVED",
+                  "target_region": "SYMBOLIC_H(Q_INTERSECT_FORMULA_INTERSECT_MICROCELLS)",
+                  "target_space": "OPEN_DISC_ONLY"
+                },
+                "witness": [
+                  "3/2",
+                  "3/2"
+                ]
+              },
+              "rule": "SOURCE_WITNESS_AND_M4"
+            },
+            "schema": "agpm-m5-adaptive-hyperbox-joint-v1",
+            "scope": "RATIONAL_R2_MICROCELL_X_EXTRA_AXES_AFFINE_NO_RH",
+            "search_depth": 0,
+            "source": {
+              "axes": [
+                [
+                  "1",
+                  "2"
+                ],
+                [
+                  "1",
+                  "2"
+                ]
+              ],
+              "constraints": [],
+              "formula": {
+                "axis": 0,
+                "lower": "0",
+                "tag": "band",
+                "upper": "4"
+              },
+              "microcells": [
+                {
+                  "angular_index": 0,
+                  "angular_level": 2,
+                  "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                  "center": [
+                    "0",
+                    "0"
+                  ],
+                  "kind": "PI_MICRO",
+                  "radial_index": 0,
+                  "radial_level": 0,
+                  "shell": 0
+                }
+              ],
+              "pi_terms": 12
+            },
+            "transport": {
+              "added_boundary_witness": false,
+              "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+              "map": "H_ON_FIRST_TWO_AXES_ID_ON_REST",
+              "native_inner_micro_index": "NOT_CERTIFIED",
+              "numeric_target_coordinates": null,
+              "rule": "SYMBOLIC_H_TIMES_ID",
+              "source_claim": "WITNESS_PROVED",
+              "symbolic_witness": {
+                "kind": "H_TIMES_ID_SOURCE_POINT",
+                "source": [
+                  "3/2",
+                  "3/2"
+                ]
+              },
+              "target_claim": "WITNESS_PROVED",
+              "target_domain": "OPEN_DISC_X_REST",
+              "target_region": "SYMBOLIC_IMAGE_OF_SOURCE_JOINT_SET"
+            },
+            "witness": [
+              "3/2",
+              "3/2"
+            ]
+          },
+          "rule": "EXPLICIT_PAIR_WITNESS"
+        },
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 2,
+        "source": {
+          "base_axes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "constraints": [],
+          "fiber_values": [
+            "0",
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": {
+          "base_point": [
+            "3/2",
+            "3/2"
+          ],
+          "fiber": "1"
+        }
+      },
+      "checker_verdict": "ACCEPTED_M6_EXISTS_PAIR_PROVED"
+    },
+    "09_some_pair_y0_witness": {
+      "certificate": {
+        "claim": "EXISTS_PAIR_PROVED",
+        "finite_fiber_only": true,
+        "mode": "SOME_PAIR",
+        "proof": {
+          "m5": {
+            "claim": "WITNESS_PROVED",
+            "mode": "WITNESS",
+            "proof": {
+              "m4": {
+                "claim": "WITNESS_PROVED",
+                "evidence": {
+                  "m1": {
+                    "box": [
+                      [
+                        "1",
+                        "2"
+                      ],
+                      [
+                        "1",
+                        "2"
+                      ]
+                    ],
+                    "claim": "WITNESS_PROVED",
+                    "formula": {
+                      "axis": 0,
+                      "lower": "0",
+                      "tag": "band",
+                      "upper": "4"
+                    },
+                    "pi_terms": 12,
+                    "proof": null,
+                    "schema": "agpm-m1-cert-v1",
+                    "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                    "witness": [
+                      "3/2",
+                      "3/2"
+                    ]
+                  },
+                  "m3": {
+                    "cells": [
+                      {
+                        "angular_index": 0,
+                        "angular_level": 2,
+                        "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                        "center": [
+                          "0",
+                          "0"
+                        ],
+                        "kind": "PI_MICRO",
+                        "radial_index": 0,
+                        "radial_level": 0,
+                        "shell": 0
+                      }
+                    ],
+                    "claim": "WITNESS_PROVED",
+                    "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+                    "indices": [],
+                    "inner_transport": {
+                      "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+                      "native_inner_micro_index": "NOT_CERTIFIED",
+                      "new_boundary_point_witness": false
+                    },
+                    "mode": "JOINT_WITNESS",
+                    "pi_terms": 12,
+                    "point": [
+                      "3/2",
+                      "3/2"
+                    ],
+                    "rule": "SOURCE_POINT_ALL_CELLS",
+                    "schema": "agpm-m3-rational-microcell-v1",
+                    "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+                    "weights": null
+                  },
+                  "rule": "SAME_SOURCE_POINT"
+                },
+                "mode": "WITNESS",
+                "schema": "agpm-m4-joint-certified-grid-micro-v1",
+                "scope": "R2_IDENTITY_EXACT_RATIONAL_JOINT_NO_RH",
+                "source": {
+                  "formula": {
+                    "axis": 0,
+                    "lower": "0",
+                    "tag": "band",
+                    "upper": "4"
+                  },
+                  "grid": {
+                    "base": [
+                      "1",
+                      "1"
+                    ],
+                    "key": [
+                      0,
+                      0
+                    ],
+                    "level": 0,
+                    "step": [
+                      "1",
+                      "1"
+                    ]
+                  },
+                  "microcells": [
+                    {
+                      "angular_index": 0,
+                      "angular_level": 2,
+                      "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                      "center": [
+                        "0",
+                        "0"
+                      ],
+                      "kind": "PI_MICRO",
+                      "radial_index": 0,
+                      "radial_level": 0,
+                      "shell": 0
+                    }
+                  ],
+                  "pi_terms": 12,
+                  "target_center": [
+                    "0",
+                    "0"
+                  ],
+                  "target_radius": "1"
+                },
+                "transport": {
+                  "added_boundary_witness": false,
+                  "homeomorphism_lemma": "PAPER_PROOF_DEPENDENCY_NOT_LEAN_CHECKED",
+                  "native_inner_micro_index": "NOT_CERTIFIED",
+                  "numeric_target_coordinates": null,
+                  "rule": "SYMBOLIC_H_IMAGE_OF_SAME_SOURCE_JOINT_SET",
+                  "symbolic_point": {
+                    "kind": "H_OF_SOURCE_WITNESS",
+                    "source": [
+                      "3/2",
+                      "3/2"
+                    ]
+                  },
+                  "target_claim": "WITNESS_PROVED",
+                  "target_region": "SYMBOLIC_H(Q_INTERSECT_FORMULA_INTERSECT_MICROCELLS)",
+                  "target_space": "OPEN_DISC_ONLY"
+                },
+                "witness": [
+                  "3/2",
+                  "3/2"
+                ]
+              },
+              "rule": "SOURCE_WITNESS_AND_M4"
+            },
+            "schema": "agpm-m5-adaptive-hyperbox-joint-v1",
+            "scope": "RATIONAL_R2_MICROCELL_X_EXTRA_AXES_AFFINE_NO_RH",
+            "search_depth": 0,
+            "source": {
+              "axes": [
+                [
+                  "1",
+                  "2"
+                ],
+                [
+                  "1",
+                  "2"
+                ]
+              ],
+              "constraints": [],
+              "formula": {
+                "axis": 0,
+                "lower": "0",
+                "tag": "band",
+                "upper": "4"
+              },
+              "microcells": [
+                {
+                  "angular_index": 0,
+                  "angular_level": 2,
+                  "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                  "center": [
+                    "0",
+                    "0"
+                  ],
+                  "kind": "PI_MICRO",
+                  "radial_index": 0,
+                  "radial_level": 0,
+                  "shell": 0
+                }
+              ],
+              "pi_terms": 12
+            },
+            "transport": {
+              "added_boundary_witness": false,
+              "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+              "map": "H_ON_FIRST_TWO_AXES_ID_ON_REST",
+              "native_inner_micro_index": "NOT_CERTIFIED",
+              "numeric_target_coordinates": null,
+              "rule": "SYMBOLIC_H_TIMES_ID",
+              "source_claim": "WITNESS_PROVED",
+              "symbolic_witness": {
+                "kind": "H_TIMES_ID_SOURCE_POINT",
+                "source": [
+                  "3/2",
+                  "3/2"
+                ]
+              },
+              "target_claim": "WITNESS_PROVED",
+              "target_domain": "OPEN_DISC_X_REST",
+              "target_region": "SYMBOLIC_IMAGE_OF_SOURCE_JOINT_SET"
+            },
+            "witness": [
+              "3/2",
+              "3/2"
+            ]
+          },
+          "rule": "EXPLICIT_PAIR_WITNESS"
+        },
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 2,
+        "source": {
+          "base_axes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "constraints": [],
+          "fiber_values": [
+            "0",
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": {
+          "base_point": [
+            "3/2",
+            "3/2"
+          ],
+          "fiber": "0"
+        }
+      },
+      "checker_verdict": "ACCEPTED_M6_EXISTS_PAIR_PROVED"
+    },
+    "10_some_pair_rejected_by_affine": {
+      "certificate": {
+        "claim": "UNKNOWN",
+        "finite_fiber_only": true,
+        "mode": "SOME_PAIR",
+        "proof": null,
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 2,
+        "source": {
+          "base_axes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "constraints": [
+            {
+              "bias": "0",
+              "coeffs": [
+                "0",
+                "0",
+                "1"
+              ],
+              "relation": "lt"
+            }
+          ],
+          "fiber_values": [
+            "0",
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": null
+      },
+      "checker_verdict": "UNRESOLVED_ONLY"
+    },
+    "11_some_pair_upper_edge_missing": {
+      "certificate": {
+        "claim": "UNKNOWN",
+        "finite_fiber_only": true,
+        "mode": "SOME_PAIR",
+        "proof": null,
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 2,
+        "source": {
+          "base_axes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "constraints": [],
+          "fiber_values": [
+            "0",
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": null
+      },
+      "checker_verdict": "UNRESOLVED_ONLY"
+    },
+    "12_some_all_valid_shared_witness": {
+      "certificate": {
+        "claim": "EXISTS_BASE_ALL_FIBERS_PROVED",
+        "finite_fiber_only": true,
+        "mode": "SOME_ALL",
+        "proof": {
+          "records": [
+            {
+              "fiber": "0",
+              "m5": {
+                "claim": "WITNESS_PROVED",
+                "mode": "WITNESS",
+                "proof": {
+                  "m4": {
+                    "claim": "WITNESS_PROVED",
+                    "evidence": {
+                      "m1": {
+                        "box": [
+                          [
+                            "1",
+                            "2"
+                          ],
+                          [
+                            "1",
+                            "2"
+                          ]
+                        ],
+                        "claim": "WITNESS_PROVED",
+                        "formula": {
+                          "axis": 0,
+                          "lower": "0",
+                          "tag": "band",
+                          "upper": "4"
+                        },
+                        "pi_terms": 12,
+                        "proof": null,
+                        "schema": "agpm-m1-cert-v1",
+                        "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                        "witness": [
+                          "3/2",
+                          "3/2"
+                        ]
+                      },
+                      "m3": {
+                        "cells": [
+                          {
+                            "angular_index": 0,
+                            "angular_level": 2,
+                            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                            "center": [
+                              "0",
+                              "0"
+                            ],
+                            "kind": "PI_MICRO",
+                            "radial_index": 0,
+                            "radial_level": 0,
+                            "shell": 0
+                          }
+                        ],
+                        "claim": "WITNESS_PROVED",
+                        "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+                        "indices": [],
+                        "inner_transport": {
+                          "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+                          "native_inner_micro_index": "NOT_CERTIFIED",
+                          "new_boundary_point_witness": false
+                        },
+                        "mode": "JOINT_WITNESS",
+                        "pi_terms": 12,
+                        "point": [
+                          "3/2",
+                          "3/2"
+                        ],
+                        "rule": "SOURCE_POINT_ALL_CELLS",
+                        "schema": "agpm-m3-rational-microcell-v1",
+                        "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+                        "weights": null
+                      },
+                      "rule": "SAME_SOURCE_POINT"
+                    },
+                    "mode": "WITNESS",
+                    "schema": "agpm-m4-joint-certified-grid-micro-v1",
+                    "scope": "R2_IDENTITY_EXACT_RATIONAL_JOINT_NO_RH",
+                    "source": {
+                      "formula": {
+                        "axis": 0,
+                        "lower": "0",
+                        "tag": "band",
+                        "upper": "4"
+                      },
+                      "grid": {
+                        "base": [
+                          "1",
+                          "1"
+                        ],
+                        "key": [
+                          0,
+                          0
+                        ],
+                        "level": 0,
+                        "step": [
+                          "1",
+                          "1"
+                        ]
+                      },
+                      "microcells": [
+                        {
+                          "angular_index": 0,
+                          "angular_level": 2,
+                          "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                          "center": [
+                            "0",
+                            "0"
+                          ],
+                          "kind": "PI_MICRO",
+                          "radial_index": 0,
+                          "radial_level": 0,
+                          "shell": 0
+                        }
+                      ],
+                      "pi_terms": 12,
+                      "target_center": [
+                        "0",
+                        "0"
+                      ],
+                      "target_radius": "1"
+                    },
+                    "transport": {
+                      "added_boundary_witness": false,
+                      "homeomorphism_lemma": "PAPER_PROOF_DEPENDENCY_NOT_LEAN_CHECKED",
+                      "native_inner_micro_index": "NOT_CERTIFIED",
+                      "numeric_target_coordinates": null,
+                      "rule": "SYMBOLIC_H_IMAGE_OF_SAME_SOURCE_JOINT_SET",
+                      "symbolic_point": {
+                        "kind": "H_OF_SOURCE_WITNESS",
+                        "source": [
+                          "3/2",
+                          "3/2"
+                        ]
+                      },
+                      "target_claim": "WITNESS_PROVED",
+                      "target_region": "SYMBOLIC_H(Q_INTERSECT_FORMULA_INTERSECT_MICROCELLS)",
+                      "target_space": "OPEN_DISC_ONLY"
+                    },
+                    "witness": [
+                      "3/2",
+                      "3/2"
+                    ]
+                  },
+                  "rule": "SOURCE_WITNESS_AND_M4"
+                },
+                "schema": "agpm-m5-adaptive-hyperbox-joint-v1",
+                "scope": "RATIONAL_R2_MICROCELL_X_EXTRA_AXES_AFFINE_NO_RH",
+                "search_depth": 0,
+                "source": {
+                  "axes": [
+                    [
+                      "1",
+                      "2"
+                    ],
+                    [
+                      "1",
+                      "2"
+                    ]
+                  ],
+                  "constraints": [],
+                  "formula": {
+                    "axis": 0,
+                    "lower": "0",
+                    "tag": "band",
+                    "upper": "4"
+                  },
+                  "microcells": [
+                    {
+                      "angular_index": 0,
+                      "angular_level": 2,
+                      "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                      "center": [
+                        "0",
+                        "0"
+                      ],
+                      "kind": "PI_MICRO",
+                      "radial_index": 0,
+                      "radial_level": 0,
+                      "shell": 0
+                    }
+                  ],
+                  "pi_terms": 12
+                },
+                "transport": {
+                  "added_boundary_witness": false,
+                  "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+                  "map": "H_ON_FIRST_TWO_AXES_ID_ON_REST",
+                  "native_inner_micro_index": "NOT_CERTIFIED",
+                  "numeric_target_coordinates": null,
+                  "rule": "SYMBOLIC_H_TIMES_ID",
+                  "source_claim": "WITNESS_PROVED",
+                  "symbolic_witness": {
+                    "kind": "H_TIMES_ID_SOURCE_POINT",
+                    "source": [
+                      "3/2",
+                      "3/2"
+                    ]
+                  },
+                  "target_claim": "WITNESS_PROVED",
+                  "target_domain": "OPEN_DISC_X_REST",
+                  "target_region": "SYMBOLIC_IMAGE_OF_SOURCE_JOINT_SET"
+                },
+                "witness": [
+                  "3/2",
+                  "3/2"
+                ]
+              }
+            },
+            {
+              "fiber": "1",
+              "m5": {
+                "claim": "WITNESS_PROVED",
+                "mode": "WITNESS",
+                "proof": {
+                  "m4": {
+                    "claim": "WITNESS_PROVED",
+                    "evidence": {
+                      "m1": {
+                        "box": [
+                          [
+                            "1",
+                            "2"
+                          ],
+                          [
+                            "1",
+                            "2"
+                          ]
+                        ],
+                        "claim": "WITNESS_PROVED",
+                        "formula": {
+                          "axis": 0,
+                          "lower": "0",
+                          "tag": "band",
+                          "upper": "4"
+                        },
+                        "pi_terms": 12,
+                        "proof": null,
+                        "schema": "agpm-m1-cert-v1",
+                        "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                        "witness": [
+                          "3/2",
+                          "3/2"
+                        ]
+                      },
+                      "m3": {
+                        "cells": [
+                          {
+                            "angular_index": 0,
+                            "angular_level": 2,
+                            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                            "center": [
+                              "0",
+                              "0"
+                            ],
+                            "kind": "PI_MICRO",
+                            "radial_index": 0,
+                            "radial_level": 0,
+                            "shell": 0
+                          }
+                        ],
+                        "claim": "WITNESS_PROVED",
+                        "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+                        "indices": [],
+                        "inner_transport": {
+                          "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+                          "native_inner_micro_index": "NOT_CERTIFIED",
+                          "new_boundary_point_witness": false
+                        },
+                        "mode": "JOINT_WITNESS",
+                        "pi_terms": 12,
+                        "point": [
+                          "3/2",
+                          "3/2"
+                        ],
+                        "rule": "SOURCE_POINT_ALL_CELLS",
+                        "schema": "agpm-m3-rational-microcell-v1",
+                        "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+                        "weights": null
+                      },
+                      "rule": "SAME_SOURCE_POINT"
+                    },
+                    "mode": "WITNESS",
+                    "schema": "agpm-m4-joint-certified-grid-micro-v1",
+                    "scope": "R2_IDENTITY_EXACT_RATIONAL_JOINT_NO_RH",
+                    "source": {
+                      "formula": {
+                        "axis": 0,
+                        "lower": "0",
+                        "tag": "band",
+                        "upper": "4"
+                      },
+                      "grid": {
+                        "base": [
+                          "1",
+                          "1"
+                        ],
+                        "key": [
+                          0,
+                          0
+                        ],
+                        "level": 0,
+                        "step": [
+                          "1",
+                          "1"
+                        ]
+                      },
+                      "microcells": [
+                        {
+                          "angular_index": 0,
+                          "angular_level": 2,
+                          "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                          "center": [
+                            "0",
+                            "0"
+                          ],
+                          "kind": "PI_MICRO",
+                          "radial_index": 0,
+                          "radial_level": 0,
+                          "shell": 0
+                        }
+                      ],
+                      "pi_terms": 12,
+                      "target_center": [
+                        "0",
+                        "0"
+                      ],
+                      "target_radius": "1"
+                    },
+                    "transport": {
+                      "added_boundary_witness": false,
+                      "homeomorphism_lemma": "PAPER_PROOF_DEPENDENCY_NOT_LEAN_CHECKED",
+                      "native_inner_micro_index": "NOT_CERTIFIED",
+                      "numeric_target_coordinates": null,
+                      "rule": "SYMBOLIC_H_IMAGE_OF_SAME_SOURCE_JOINT_SET",
+                      "symbolic_point": {
+                        "kind": "H_OF_SOURCE_WITNESS",
+                        "source": [
+                          "3/2",
+                          "3/2"
+                        ]
+                      },
+                      "target_claim": "WITNESS_PROVED",
+                      "target_region": "SYMBOLIC_H(Q_INTERSECT_FORMULA_INTERSECT_MICROCELLS)",
+                      "target_space": "OPEN_DISC_ONLY"
+                    },
+                    "witness": [
+                      "3/2",
+                      "3/2"
+                    ]
+                  },
+                  "rule": "SOURCE_WITNESS_AND_M4"
+                },
+                "schema": "agpm-m5-adaptive-hyperbox-joint-v1",
+                "scope": "RATIONAL_R2_MICROCELL_X_EXTRA_AXES_AFFINE_NO_RH",
+                "search_depth": 0,
+                "source": {
+                  "axes": [
+                    [
+                      "1",
+                      "2"
+                    ],
+                    [
+                      "1",
+                      "2"
+                    ]
+                  ],
+                  "constraints": [],
+                  "formula": {
+                    "axis": 0,
+                    "lower": "0",
+                    "tag": "band",
+                    "upper": "4"
+                  },
+                  "microcells": [
+                    {
+                      "angular_index": 0,
+                      "angular_level": 2,
+                      "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                      "center": [
+                        "0",
+                        "0"
+                      ],
+                      "kind": "PI_MICRO",
+                      "radial_index": 0,
+                      "radial_level": 0,
+                      "shell": 0
+                    }
+                  ],
+                  "pi_terms": 12
+                },
+                "transport": {
+                  "added_boundary_witness": false,
+                  "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+                  "map": "H_ON_FIRST_TWO_AXES_ID_ON_REST",
+                  "native_inner_micro_index": "NOT_CERTIFIED",
+                  "numeric_target_coordinates": null,
+                  "rule": "SYMBOLIC_H_TIMES_ID",
+                  "source_claim": "WITNESS_PROVED",
+                  "symbolic_witness": {
+                    "kind": "H_TIMES_ID_SOURCE_POINT",
+                    "source": [
+                      "3/2",
+                      "3/2"
+                    ]
+                  },
+                  "target_claim": "WITNESS_PROVED",
+                  "target_domain": "OPEN_DISC_X_REST",
+                  "target_region": "SYMBOLIC_IMAGE_OF_SOURCE_JOINT_SET"
+                },
+                "witness": [
+                  "3/2",
+                  "3/2"
+                ]
+              }
+            }
+          ],
+          "rule": "SAME_BASE_WITNESS_ALL_FIBERS"
+        },
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 2,
+        "source": {
+          "base_axes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "constraints": [],
+          "fiber_values": [
+            "0",
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": {
+          "base_point": [
+            "3/2",
+            "3/2"
+          ]
+        }
+      },
+      "checker_verdict": "ACCEPTED_M6_EXISTS_BASE_ALL_FIBERS_PROVED"
+    },
+    "13_some_all_one_fiber_conflict": {
+      "certificate": {
+        "claim": "UNKNOWN",
+        "finite_fiber_only": true,
+        "mode": "SOME_ALL",
+        "proof": null,
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 2,
+        "source": {
+          "base_axes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "constraints": [
+            {
+              "bias": "-1/2",
+              "coeffs": [
+                "0",
+                "0",
+                "1"
+              ],
+              "relation": "le"
+            }
+          ],
+          "fiber_values": [
+            "0",
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": null
+      },
+      "checker_verdict": "UNRESOLVED_ONLY"
+    },
+    "14_all_some_constant": {
+      "certificate": {
+        "claim": "ALL_BASE_SOME_FIBER_PROVED",
+        "finite_fiber_only": true,
+        "mode": "ALL_SOME",
+        "proof": {
+          "fiber": "0",
+          "m5": {
+            "claim": "FULL_PROVED",
+            "mode": "FULL",
+            "proof": {
+              "m4": {
+                "claim": "FULL_PROVED",
+                "evidence": {
+                  "m1": {
+                    "box": [
+                      [
+                        "1",
+                        "2"
+                      ],
+                      [
+                        "1",
+                        "2"
+                      ]
+                    ],
+                    "claim": "FULL_PROVED",
+                    "formula": {
+                      "axis": 0,
+                      "lower": "0",
+                      "tag": "band",
+                      "upper": "4"
+                    },
+                    "pi_terms": 12,
+                    "proof": {
+                      "rule": "ATOM"
+                    },
+                    "schema": "agpm-m1-cert-v1",
+                    "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                    "witness": null
+                  },
+                  "micro_indices": [
+                    0
+                  ],
+                  "rule": "SOURCE_AND_ALL_MICRO_FULL"
+                },
+                "mode": "FULL",
+                "schema": "agpm-m4-joint-certified-grid-micro-v1",
+                "scope": "R2_IDENTITY_EXACT_RATIONAL_JOINT_NO_RH",
+                "source": {
+                  "formula": {
+                    "axis": 0,
+                    "lower": "0",
+                    "tag": "band",
+                    "upper": "4"
+                  },
+                  "grid": {
+                    "base": [
+                      "1",
+                      "1"
+                    ],
+                    "key": [
+                      0,
+                      0
+                    ],
+                    "level": 0,
+                    "step": [
+                      "1",
+                      "1"
+                    ]
+                  },
+                  "microcells": [
+                    {
+                      "angular_index": 0,
+                      "angular_level": 2,
+                      "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                      "center": [
+                        "0",
+                        "0"
+                      ],
+                      "kind": "PI_MICRO",
+                      "radial_index": 0,
+                      "radial_level": 0,
+                      "shell": 0
+                    }
+                  ],
+                  "pi_terms": 12,
+                  "target_center": [
+                    "0",
+                    "0"
+                  ],
+                  "target_radius": "1"
+                },
+                "transport": {
+                  "added_boundary_witness": false,
+                  "homeomorphism_lemma": "PAPER_PROOF_DEPENDENCY_NOT_LEAN_CHECKED",
+                  "native_inner_micro_index": "NOT_CERTIFIED",
+                  "numeric_target_coordinates": null,
+                  "rule": "SYMBOLIC_H_IMAGE_OF_SAME_SOURCE_JOINT_SET",
+                  "symbolic_point": null,
+                  "target_claim": "FULL_PROVED",
+                  "target_region": "SYMBOLIC_H(Q_INTERSECT_FORMULA_INTERSECT_MICROCELLS)",
+                  "target_space": "OPEN_DISC_ONLY"
+                },
+                "witness": null
+              },
+              "rule": "ALL_LINEAR_AND_M4_FULL"
+            },
+            "schema": "agpm-m5-adaptive-hyperbox-joint-v1",
+            "scope": "RATIONAL_R2_MICROCELL_X_EXTRA_AXES_AFFINE_NO_RH",
+            "search_depth": 0,
+            "source": {
+              "axes": [
+                [
+                  "1",
+                  "2"
+                ],
+                [
+                  "1",
+                  "2"
+                ]
+              ],
+              "constraints": [],
+              "formula": {
+                "axis": 0,
+                "lower": "0",
+                "tag": "band",
+                "upper": "4"
+              },
+              "microcells": [
+                {
+                  "angular_index": 0,
+                  "angular_level": 2,
+                  "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                  "center": [
+                    "0",
+                    "0"
+                  ],
+                  "kind": "PI_MICRO",
+                  "radial_index": 0,
+                  "radial_level": 0,
+                  "shell": 0
+                }
+              ],
+              "pi_terms": 12
+            },
+            "transport": {
+              "added_boundary_witness": false,
+              "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+              "map": "H_ON_FIRST_TWO_AXES_ID_ON_REST",
+              "native_inner_micro_index": "NOT_CERTIFIED",
+              "numeric_target_coordinates": null,
+              "rule": "SYMBOLIC_H_TIMES_ID",
+              "source_claim": "FULL_PROVED",
+              "symbolic_witness": null,
+              "target_claim": "FULL_PROVED",
+              "target_domain": "OPEN_DISC_X_REST",
+              "target_region": "SYMBOLIC_IMAGE_OF_SOURCE_JOINT_SET"
+            },
+            "witness": null
+          },
+          "rule": "CONSTANT_FIBER_SECTION"
+        },
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 2,
+        "source": {
+          "base_axes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "constraints": [],
+          "fiber_values": [
+            "0",
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": null
+      },
+      "checker_verdict": "ACCEPTED_M6_ALL_BASE_SOME_FIBER_PROVED"
+    },
+    "15_all_some_piecewise_split": {
+      "certificate": {
+        "claim": "ALL_BASE_SOME_FIBER_PROVED",
+        "finite_fiber_only": true,
+        "mode": "ALL_SOME",
+        "proof": {
+          "axis": 0,
+          "cut": "3/2",
+          "left": {
+            "fiber": "0",
+            "m5": {
+              "claim": "FULL_PROVED",
+              "mode": "FULL",
+              "proof": {
+                "m4": {
+                  "claim": "FULL_PROVED",
+                  "evidence": {
+                    "m1": {
+                      "box": [
+                        [
+                          "1",
+                          "3/2"
+                        ],
+                        [
+                          "1",
+                          "2"
+                        ]
+                      ],
+                      "claim": "FULL_PROVED",
+                      "formula": {
+                        "axis": 0,
+                        "lower": "0",
+                        "tag": "band",
+                        "upper": "4"
+                      },
+                      "pi_terms": 12,
+                      "proof": {
+                        "rule": "ATOM"
+                      },
+                      "schema": "agpm-m1-cert-v1",
+                      "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                      "witness": null
+                    },
+                    "micro_indices": [
+                      0
+                    ],
+                    "rule": "SOURCE_AND_ALL_MICRO_FULL"
+                  },
+                  "mode": "FULL",
+                  "schema": "agpm-m4-joint-certified-grid-micro-v1",
+                  "scope": "R2_IDENTITY_EXACT_RATIONAL_JOINT_NO_RH",
+                  "source": {
+                    "formula": {
+                      "axis": 0,
+                      "lower": "0",
+                      "tag": "band",
+                      "upper": "4"
+                    },
+                    "grid": {
+                      "base": [
+                        "1",
+                        "1"
+                      ],
+                      "key": [
+                        0,
+                        0
+                      ],
+                      "level": 0,
+                      "step": [
+                        "1/2",
+                        "1"
+                      ]
+                    },
+                    "microcells": [
+                      {
+                        "angular_index": 0,
+                        "angular_level": 2,
+                        "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                        "center": [
+                          "0",
+                          "0"
+                        ],
+                        "kind": "PI_MICRO",
+                        "radial_index": 0,
+                        "radial_level": 0,
+                        "shell": 0
+                      }
+                    ],
+                    "pi_terms": 12,
+                    "target_center": [
+                      "0",
+                      "0"
+                    ],
+                    "target_radius": "1"
+                  },
+                  "transport": {
+                    "added_boundary_witness": false,
+                    "homeomorphism_lemma": "PAPER_PROOF_DEPENDENCY_NOT_LEAN_CHECKED",
+                    "native_inner_micro_index": "NOT_CERTIFIED",
+                    "numeric_target_coordinates": null,
+                    "rule": "SYMBOLIC_H_IMAGE_OF_SAME_SOURCE_JOINT_SET",
+                    "symbolic_point": null,
+                    "target_claim": "FULL_PROVED",
+                    "target_region": "SYMBOLIC_H(Q_INTERSECT_FORMULA_INTERSECT_MICROCELLS)",
+                    "target_space": "OPEN_DISC_ONLY"
+                  },
+                  "witness": null
+                },
+                "rule": "ALL_LINEAR_AND_M4_FULL"
+              },
+              "schema": "agpm-m5-adaptive-hyperbox-joint-v1",
+              "scope": "RATIONAL_R2_MICROCELL_X_EXTRA_AXES_AFFINE_NO_RH",
+              "search_depth": 0,
+              "source": {
+                "axes": [
+                  [
+                    "1",
+                    "3/2"
+                  ],
+                  [
+                    "1",
+                    "2"
+                  ]
+                ],
+                "constraints": [
+                  {
+                    "bias": "-3/2",
+                    "coeffs": [
+                      "1",
+                      "0"
+                    ],
+                    "relation": "le"
+                  },
+                  {
+                    "bias": "1/2",
+                    "coeffs": [
+                      "-1",
+                      "0"
+                    ],
+                    "relation": "le"
+                  }
+                ],
+                "formula": {
+                  "axis": 0,
+                  "lower": "0",
+                  "tag": "band",
+                  "upper": "4"
+                },
+                "microcells": [
+                  {
+                    "angular_index": 0,
+                    "angular_level": 2,
+                    "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                    "center": [
+                      "0",
+                      "0"
+                    ],
+                    "kind": "PI_MICRO",
+                    "radial_index": 0,
+                    "radial_level": 0,
+                    "shell": 0
+                  }
+                ],
+                "pi_terms": 12
+              },
+              "transport": {
+                "added_boundary_witness": false,
+                "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+                "map": "H_ON_FIRST_TWO_AXES_ID_ON_REST",
+                "native_inner_micro_index": "NOT_CERTIFIED",
+                "numeric_target_coordinates": null,
+                "rule": "SYMBOLIC_H_TIMES_ID",
+                "source_claim": "FULL_PROVED",
+                "symbolic_witness": null,
+                "target_claim": "FULL_PROVED",
+                "target_domain": "OPEN_DISC_X_REST",
+                "target_region": "SYMBOLIC_IMAGE_OF_SOURCE_JOINT_SET"
+              },
+              "witness": null
+            },
+            "rule": "CONSTANT_FIBER_SECTION"
+          },
+          "right": {
+            "fiber": "1",
+            "m5": {
+              "claim": "FULL_PROVED",
+              "mode": "FULL",
+              "proof": {
+                "m4": {
+                  "claim": "FULL_PROVED",
+                  "evidence": {
+                    "m1": {
+                      "box": [
+                        [
+                          "3/2",
+                          "2"
+                        ],
+                        [
+                          "1",
+                          "2"
+                        ]
+                      ],
+                      "claim": "FULL_PROVED",
+                      "formula": {
+                        "axis": 0,
+                        "lower": "0",
+                        "tag": "band",
+                        "upper": "4"
+                      },
+                      "pi_terms": 12,
+                      "proof": {
+                        "rule": "ATOM"
+                      },
+                      "schema": "agpm-m1-cert-v1",
+                      "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                      "witness": null
+                    },
+                    "micro_indices": [
+                      0
+                    ],
+                    "rule": "SOURCE_AND_ALL_MICRO_FULL"
+                  },
+                  "mode": "FULL",
+                  "schema": "agpm-m4-joint-certified-grid-micro-v1",
+                  "scope": "R2_IDENTITY_EXACT_RATIONAL_JOINT_NO_RH",
+                  "source": {
+                    "formula": {
+                      "axis": 0,
+                      "lower": "0",
+                      "tag": "band",
+                      "upper": "4"
+                    },
+                    "grid": {
+                      "base": [
+                        "3/2",
+                        "1"
+                      ],
+                      "key": [
+                        0,
+                        0
+                      ],
+                      "level": 0,
+                      "step": [
+                        "1/2",
+                        "1"
+                      ]
+                    },
+                    "microcells": [
+                      {
+                        "angular_index": 0,
+                        "angular_level": 2,
+                        "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                        "center": [
+                          "0",
+                          "0"
+                        ],
+                        "kind": "PI_MICRO",
+                        "radial_index": 0,
+                        "radial_level": 0,
+                        "shell": 0
+                      }
+                    ],
+                    "pi_terms": 12,
+                    "target_center": [
+                      "0",
+                      "0"
+                    ],
+                    "target_radius": "1"
+                  },
+                  "transport": {
+                    "added_boundary_witness": false,
+                    "homeomorphism_lemma": "PAPER_PROOF_DEPENDENCY_NOT_LEAN_CHECKED",
+                    "native_inner_micro_index": "NOT_CERTIFIED",
+                    "numeric_target_coordinates": null,
+                    "rule": "SYMBOLIC_H_IMAGE_OF_SAME_SOURCE_JOINT_SET",
+                    "symbolic_point": null,
+                    "target_claim": "FULL_PROVED",
+                    "target_region": "SYMBOLIC_H(Q_INTERSECT_FORMULA_INTERSECT_MICROCELLS)",
+                    "target_space": "OPEN_DISC_ONLY"
+                  },
+                  "witness": null
+                },
+                "rule": "ALL_LINEAR_AND_M4_FULL"
+              },
+              "schema": "agpm-m5-adaptive-hyperbox-joint-v1",
+              "scope": "RATIONAL_R2_MICROCELL_X_EXTRA_AXES_AFFINE_NO_RH",
+              "search_depth": 0,
+              "source": {
+                "axes": [
+                  [
+                    "3/2",
+                    "2"
+                  ],
+                  [
+                    "1",
+                    "2"
+                  ]
+                ],
+                "constraints": [
+                  {
+                    "bias": "-5/2",
+                    "coeffs": [
+                      "1",
+                      "0"
+                    ],
+                    "relation": "le"
+                  },
+                  {
+                    "bias": "3/2",
+                    "coeffs": [
+                      "-1",
+                      "0"
+                    ],
+                    "relation": "le"
+                  }
+                ],
+                "formula": {
+                  "axis": 0,
+                  "lower": "0",
+                  "tag": "band",
+                  "upper": "4"
+                },
+                "microcells": [
+                  {
+                    "angular_index": 0,
+                    "angular_level": 2,
+                    "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                    "center": [
+                      "0",
+                      "0"
+                    ],
+                    "kind": "PI_MICRO",
+                    "radial_index": 0,
+                    "radial_level": 0,
+                    "shell": 0
+                  }
+                ],
+                "pi_terms": 12
+              },
+              "transport": {
+                "added_boundary_witness": false,
+                "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+                "map": "H_ON_FIRST_TWO_AXES_ID_ON_REST",
+                "native_inner_micro_index": "NOT_CERTIFIED",
+                "numeric_target_coordinates": null,
+                "rule": "SYMBOLIC_H_TIMES_ID",
+                "source_claim": "FULL_PROVED",
+                "symbolic_witness": null,
+                "target_claim": "FULL_PROVED",
+                "target_domain": "OPEN_DISC_X_REST",
+                "target_region": "SYMBOLIC_IMAGE_OF_SOURCE_JOINT_SET"
+              },
+              "witness": null
+            },
+            "rule": "CONSTANT_FIBER_SECTION"
+          },
+          "rule": "SPLIT_COVER"
+        },
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 2,
+        "source": {
+          "base_axes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "constraints": [
+            {
+              "bias": "-3/2",
+              "coeffs": [
+                "1",
+                "0",
+                "-1"
+              ],
+              "relation": "le"
+            },
+            {
+              "bias": "1/2",
+              "coeffs": [
+                "-1",
+                "0",
+                "1"
+              ],
+              "relation": "le"
+            }
+          ],
+          "fiber_values": [
+            "0",
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": null
+      },
+      "checker_verdict": "ACCEPTED_M6_ALL_BASE_SOME_FIBER_PROVED"
+    },
+    "16_all_some_piecewise_depth0": {
+      "certificate": {
+        "claim": "UNKNOWN",
+        "finite_fiber_only": true,
+        "mode": "ALL_SOME",
+        "proof": null,
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 0,
+        "source": {
+          "base_axes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "constraints": [
+            {
+              "bias": "-3/2",
+              "coeffs": [
+                "1",
+                "0",
+                "-1"
+              ],
+              "relation": "le"
+            },
+            {
+              "bias": "1/2",
+              "coeffs": [
+                "-1",
+                "0",
+                "1"
+              ],
+              "relation": "le"
+            }
+          ],
+          "fiber_values": [
+            "0",
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": null
+      },
+      "checker_verdict": "UNRESOLVED_ONLY"
+    },
+    "17_all_some_gap_unknown": {
+      "certificate": {
+        "claim": "UNKNOWN",
+        "finite_fiber_only": true,
+        "mode": "ALL_SOME",
+        "proof": null,
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 2,
+        "source": {
+          "base_axes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "constraints": [
+            {
+              "bias": "-5/4",
+              "coeffs": [
+                "1",
+                "0",
+                "-1"
+              ],
+              "relation": "le"
+            },
+            {
+              "bias": "3/4",
+              "coeffs": [
+                "-1",
+                "0",
+                "1"
+              ],
+              "relation": "le"
+            }
+          ],
+          "fiber_values": [
+            "0",
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": null
+      },
+      "checker_verdict": "UNRESOLVED_ONLY"
+    },
+    "18_all_some_highdim4": {
+      "certificate": {
+        "claim": "ALL_BASE_SOME_FIBER_PROVED",
+        "finite_fiber_only": true,
+        "mode": "ALL_SOME",
+        "proof": {
+          "fiber": "0",
+          "m5": {
+            "claim": "FULL_PROVED",
+            "mode": "FULL",
+            "proof": {
+              "m4": {
+                "claim": "FULL_PROVED",
+                "evidence": {
+                  "m1": {
+                    "box": [
+                      [
+                        "1",
+                        "2"
+                      ],
+                      [
+                        "1",
+                        "2"
+                      ]
+                    ],
+                    "claim": "FULL_PROVED",
+                    "formula": {
+                      "axis": 0,
+                      "lower": "0",
+                      "tag": "band",
+                      "upper": "4"
+                    },
+                    "pi_terms": 12,
+                    "proof": {
+                      "rule": "ATOM"
+                    },
+                    "schema": "agpm-m1-cert-v1",
+                    "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                    "witness": null
+                  },
+                  "micro_indices": [
+                    0
+                  ],
+                  "rule": "SOURCE_AND_ALL_MICRO_FULL"
+                },
+                "mode": "FULL",
+                "schema": "agpm-m4-joint-certified-grid-micro-v1",
+                "scope": "R2_IDENTITY_EXACT_RATIONAL_JOINT_NO_RH",
+                "source": {
+                  "formula": {
+                    "axis": 0,
+                    "lower": "0",
+                    "tag": "band",
+                    "upper": "4"
+                  },
+                  "grid": {
+                    "base": [
+                      "1",
+                      "1"
+                    ],
+                    "key": [
+                      0,
+                      0
+                    ],
+                    "level": 0,
+                    "step": [
+                      "1",
+                      "1"
+                    ]
+                  },
+                  "microcells": [
+                    {
+                      "angular_index": 0,
+                      "angular_level": 2,
+                      "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                      "center": [
+                        "0",
+                        "0"
+                      ],
+                      "kind": "PI_MICRO",
+                      "radial_index": 0,
+                      "radial_level": 0,
+                      "shell": 0
+                    }
+                  ],
+                  "pi_terms": 12,
+                  "target_center": [
+                    "0",
+                    "0"
+                  ],
+                  "target_radius": "1"
+                },
+                "transport": {
+                  "added_boundary_witness": false,
+                  "homeomorphism_lemma": "PAPER_PROOF_DEPENDENCY_NOT_LEAN_CHECKED",
+                  "native_inner_micro_index": "NOT_CERTIFIED",
+                  "numeric_target_coordinates": null,
+                  "rule": "SYMBOLIC_H_IMAGE_OF_SAME_SOURCE_JOINT_SET",
+                  "symbolic_point": null,
+                  "target_claim": "FULL_PROVED",
+                  "target_region": "SYMBOLIC_H(Q_INTERSECT_FORMULA_INTERSECT_MICROCELLS)",
+                  "target_space": "OPEN_DISC_ONLY"
+                },
+                "witness": null
+              },
+              "rule": "ALL_LINEAR_AND_M4_FULL"
+            },
+            "schema": "agpm-m5-adaptive-hyperbox-joint-v1",
+            "scope": "RATIONAL_R2_MICROCELL_X_EXTRA_AXES_AFFINE_NO_RH",
+            "search_depth": 0,
+            "source": {
+              "axes": [
+                [
+                  "1",
+                  "2"
+                ],
+                [
+                  "1",
+                  "2"
+                ],
+                [
+                  "0",
+                  "1"
+                ]
+              ],
+              "constraints": [
+                {
+                  "bias": "-2",
+                  "coeffs": [
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "relation": "le"
+                }
+              ],
+              "formula": {
+                "axis": 0,
+                "lower": "0",
+                "tag": "band",
+                "upper": "4"
+              },
+              "microcells": [
+                {
+                  "angular_index": 0,
+                  "angular_level": 2,
+                  "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                  "center": [
+                    "0",
+                    "0"
+                  ],
+                  "kind": "PI_MICRO",
+                  "radial_index": 0,
+                  "radial_level": 0,
+                  "shell": 0
+                }
+              ],
+              "pi_terms": 12
+            },
+            "transport": {
+              "added_boundary_witness": false,
+              "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+              "map": "H_ON_FIRST_TWO_AXES_ID_ON_REST",
+              "native_inner_micro_index": "NOT_CERTIFIED",
+              "numeric_target_coordinates": null,
+              "rule": "SYMBOLIC_H_TIMES_ID",
+              "source_claim": "FULL_PROVED",
+              "symbolic_witness": null,
+              "target_claim": "FULL_PROVED",
+              "target_domain": "OPEN_DISC_X_REST",
+              "target_region": "SYMBOLIC_IMAGE_OF_SOURCE_JOINT_SET"
+            },
+            "witness": null
+          },
+          "rule": "CONSTANT_FIBER_SECTION"
+        },
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 1,
+        "source": {
+          "base_axes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "constraints": [
+            {
+              "bias": "-2",
+              "coeffs": [
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              "relation": "le"
+            }
+          ],
+          "fiber_values": [
+            "0",
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": null
+      },
+      "checker_verdict": "ACCEPTED_M6_ALL_BASE_SOME_FIBER_PROVED"
+    },
+    "19_all_pair_highdim5": {
+      "certificate": {
+        "claim": "ALL_BASE_ALL_FIBERS_PROVED",
+        "finite_fiber_only": true,
+        "mode": "ALL_PAIR",
+        "proof": {
+          "records": [
+            {
+              "fiber": "0",
+              "m5": {
+                "claim": "FULL_PROVED",
+                "mode": "FULL",
+                "proof": {
+                  "m4": {
+                    "claim": "FULL_PROVED",
+                    "evidence": {
+                      "m1": {
+                        "box": [
+                          [
+                            "1",
+                            "2"
+                          ],
+                          [
+                            "1",
+                            "2"
+                          ]
+                        ],
+                        "claim": "FULL_PROVED",
+                        "formula": {
+                          "axis": 0,
+                          "lower": "0",
+                          "tag": "band",
+                          "upper": "4"
+                        },
+                        "pi_terms": 12,
+                        "proof": {
+                          "rule": "ATOM"
+                        },
+                        "schema": "agpm-m1-cert-v1",
+                        "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                        "witness": null
+                      },
+                      "micro_indices": [
+                        0
+                      ],
+                      "rule": "SOURCE_AND_ALL_MICRO_FULL"
+                    },
+                    "mode": "FULL",
+                    "schema": "agpm-m4-joint-certified-grid-micro-v1",
+                    "scope": "R2_IDENTITY_EXACT_RATIONAL_JOINT_NO_RH",
+                    "source": {
+                      "formula": {
+                        "axis": 0,
+                        "lower": "0",
+                        "tag": "band",
+                        "upper": "4"
+                      },
+                      "grid": {
+                        "base": [
+                          "1",
+                          "1"
+                        ],
+                        "key": [
+                          0,
+                          0
+                        ],
+                        "level": 0,
+                        "step": [
+                          "1",
+                          "1"
+                        ]
+                      },
+                      "microcells": [
+                        {
+                          "angular_index": 0,
+                          "angular_level": 2,
+                          "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                          "center": [
+                            "0",
+                            "0"
+                          ],
+                          "kind": "PI_MICRO",
+                          "radial_index": 0,
+                          "radial_level": 0,
+                          "shell": 0
+                        }
+                      ],
+                      "pi_terms": 12,
+                      "target_center": [
+                        "0",
+                        "0"
+                      ],
+                      "target_radius": "1"
+                    },
+                    "transport": {
+                      "added_boundary_witness": false,
+                      "homeomorphism_lemma": "PAPER_PROOF_DEPENDENCY_NOT_LEAN_CHECKED",
+                      "native_inner_micro_index": "NOT_CERTIFIED",
+                      "numeric_target_coordinates": null,
+                      "rule": "SYMBOLIC_H_IMAGE_OF_SAME_SOURCE_JOINT_SET",
+                      "symbolic_point": null,
+                      "target_claim": "FULL_PROVED",
+                      "target_region": "SYMBOLIC_H(Q_INTERSECT_FORMULA_INTERSECT_MICROCELLS)",
+                      "target_space": "OPEN_DISC_ONLY"
+                    },
+                    "witness": null
+                  },
+                  "rule": "ALL_LINEAR_AND_M4_FULL"
+                },
+                "schema": "agpm-m5-adaptive-hyperbox-joint-v1",
+                "scope": "RATIONAL_R2_MICROCELL_X_EXTRA_AXES_AFFINE_NO_RH",
+                "search_depth": 2,
+                "source": {
+                  "axes": [
+                    [
+                      "1",
+                      "2"
+                    ],
+                    [
+                      "1",
+                      "2"
+                    ],
+                    [
+                      "0",
+                      "1"
+                    ],
+                    [
+                      "0",
+                      "1"
+                    ]
+                  ],
+                  "constraints": [
+                    {
+                      "bias": "-3",
+                      "coeffs": [
+                        "0",
+                        "0",
+                        "1",
+                        "1"
+                      ],
+                      "relation": "le"
+                    }
+                  ],
+                  "formula": {
+                    "axis": 0,
+                    "lower": "0",
+                    "tag": "band",
+                    "upper": "4"
+                  },
+                  "microcells": [
+                    {
+                      "angular_index": 0,
+                      "angular_level": 2,
+                      "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                      "center": [
+                        "0",
+                        "0"
+                      ],
+                      "kind": "PI_MICRO",
+                      "radial_index": 0,
+                      "radial_level": 0,
+                      "shell": 0
+                    }
+                  ],
+                  "pi_terms": 12
+                },
+                "transport": {
+                  "added_boundary_witness": false,
+                  "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+                  "map": "H_ON_FIRST_TWO_AXES_ID_ON_REST",
+                  "native_inner_micro_index": "NOT_CERTIFIED",
+                  "numeric_target_coordinates": null,
+                  "rule": "SYMBOLIC_H_TIMES_ID",
+                  "source_claim": "FULL_PROVED",
+                  "symbolic_witness": null,
+                  "target_claim": "FULL_PROVED",
+                  "target_domain": "OPEN_DISC_X_REST",
+                  "target_region": "SYMBOLIC_IMAGE_OF_SOURCE_JOINT_SET"
+                },
+                "witness": null
+              }
+            },
+            {
+              "fiber": "1",
+              "m5": {
+                "claim": "FULL_PROVED",
+                "mode": "FULL",
+                "proof": {
+                  "m4": {
+                    "claim": "FULL_PROVED",
+                    "evidence": {
+                      "m1": {
+                        "box": [
+                          [
+                            "1",
+                            "2"
+                          ],
+                          [
+                            "1",
+                            "2"
+                          ]
+                        ],
+                        "claim": "FULL_PROVED",
+                        "formula": {
+                          "axis": 0,
+                          "lower": "0",
+                          "tag": "band",
+                          "upper": "4"
+                        },
+                        "pi_terms": 12,
+                        "proof": {
+                          "rule": "ATOM"
+                        },
+                        "schema": "agpm-m1-cert-v1",
+                        "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                        "witness": null
+                      },
+                      "micro_indices": [
+                        0
+                      ],
+                      "rule": "SOURCE_AND_ALL_MICRO_FULL"
+                    },
+                    "mode": "FULL",
+                    "schema": "agpm-m4-joint-certified-grid-micro-v1",
+                    "scope": "R2_IDENTITY_EXACT_RATIONAL_JOINT_NO_RH",
+                    "source": {
+                      "formula": {
+                        "axis": 0,
+                        "lower": "0",
+                        "tag": "band",
+                        "upper": "4"
+                      },
+                      "grid": {
+                        "base": [
+                          "1",
+                          "1"
+                        ],
+                        "key": [
+                          0,
+                          0
+                        ],
+                        "level": 0,
+                        "step": [
+                          "1",
+                          "1"
+                        ]
+                      },
+                      "microcells": [
+                        {
+                          "angular_index": 0,
+                          "angular_level": 2,
+                          "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                          "center": [
+                            "0",
+                            "0"
+                          ],
+                          "kind": "PI_MICRO",
+                          "radial_index": 0,
+                          "radial_level": 0,
+                          "shell": 0
+                        }
+                      ],
+                      "pi_terms": 12,
+                      "target_center": [
+                        "0",
+                        "0"
+                      ],
+                      "target_radius": "1"
+                    },
+                    "transport": {
+                      "added_boundary_witness": false,
+                      "homeomorphism_lemma": "PAPER_PROOF_DEPENDENCY_NOT_LEAN_CHECKED",
+                      "native_inner_micro_index": "NOT_CERTIFIED",
+                      "numeric_target_coordinates": null,
+                      "rule": "SYMBOLIC_H_IMAGE_OF_SAME_SOURCE_JOINT_SET",
+                      "symbolic_point": null,
+                      "target_claim": "FULL_PROVED",
+                      "target_region": "SYMBOLIC_H(Q_INTERSECT_FORMULA_INTERSECT_MICROCELLS)",
+                      "target_space": "OPEN_DISC_ONLY"
+                    },
+                    "witness": null
+                  },
+                  "rule": "ALL_LINEAR_AND_M4_FULL"
+                },
+                "schema": "agpm-m5-adaptive-hyperbox-joint-v1",
+                "scope": "RATIONAL_R2_MICROCELL_X_EXTRA_AXES_AFFINE_NO_RH",
+                "search_depth": 2,
+                "source": {
+                  "axes": [
+                    [
+                      "1",
+                      "2"
+                    ],
+                    [
+                      "1",
+                      "2"
+                    ],
+                    [
+                      "0",
+                      "1"
+                    ],
+                    [
+                      "0",
+                      "1"
+                    ]
+                  ],
+                  "constraints": [
+                    {
+                      "bias": "-3",
+                      "coeffs": [
+                        "0",
+                        "0",
+                        "1",
+                        "1"
+                      ],
+                      "relation": "le"
+                    }
+                  ],
+                  "formula": {
+                    "axis": 0,
+                    "lower": "0",
+                    "tag": "band",
+                    "upper": "4"
+                  },
+                  "microcells": [
+                    {
+                      "angular_index": 0,
+                      "angular_level": 2,
+                      "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                      "center": [
+                        "0",
+                        "0"
+                      ],
+                      "kind": "PI_MICRO",
+                      "radial_index": 0,
+                      "radial_level": 0,
+                      "shell": 0
+                    }
+                  ],
+                  "pi_terms": 12
+                },
+                "transport": {
+                  "added_boundary_witness": false,
+                  "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+                  "map": "H_ON_FIRST_TWO_AXES_ID_ON_REST",
+                  "native_inner_micro_index": "NOT_CERTIFIED",
+                  "numeric_target_coordinates": null,
+                  "rule": "SYMBOLIC_H_TIMES_ID",
+                  "source_claim": "FULL_PROVED",
+                  "symbolic_witness": null,
+                  "target_claim": "FULL_PROVED",
+                  "target_domain": "OPEN_DISC_X_REST",
+                  "target_region": "SYMBOLIC_IMAGE_OF_SOURCE_JOINT_SET"
+                },
+                "witness": null
+              }
+            }
+          ],
+          "rule": "FINITE_FIBER_ALL"
+        },
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 2,
+        "source": {
+          "base_axes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "constraints": [
+            {
+              "bias": "-3",
+              "coeffs": [
+                "0",
+                "0",
+                "1",
+                "1",
+                "0"
+              ],
+              "relation": "le"
+            }
+          ],
+          "fiber_values": [
+            "0",
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": null
+      },
+      "checker_verdict": "ACCEPTED_M6_ALL_BASE_ALL_FIBERS_PROVED"
+    },
+    "20_no_pair_highdim6": {
+      "certificate": {
+        "claim": "ALL_BASE_NO_FIBER_PROVED",
+        "finite_fiber_only": true,
+        "mode": "NO_PAIR",
+        "proof": {
+          "records": [
+            {
+              "fiber": "0",
+              "m5": {
+                "claim": "EMPTY_PROVED",
+                "mode": "EMPTY",
+                "proof": {
+                  "index": 0,
+                  "rule": "LINEAR_EMPTY"
+                },
+                "schema": "agpm-m5-adaptive-hyperbox-joint-v1",
+                "scope": "RATIONAL_R2_MICROCELL_X_EXTRA_AXES_AFFINE_NO_RH",
+                "search_depth": 2,
+                "source": {
+                  "axes": [
+                    [
+                      "1",
+                      "2"
+                    ],
+                    [
+                      "1",
+                      "2"
+                    ],
+                    [
+                      "0",
+                      "1"
+                    ],
+                    [
+                      "0",
+                      "1"
+                    ],
+                    [
+                      "0",
+                      "1"
+                    ]
+                  ],
+                  "constraints": [
+                    {
+                      "bias": "1",
+                      "coeffs": [
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "1"
+                      ],
+                      "relation": "le"
+                    }
+                  ],
+                  "formula": {
+                    "axis": 0,
+                    "lower": "0",
+                    "tag": "band",
+                    "upper": "4"
+                  },
+                  "microcells": [
+                    {
+                      "angular_index": 0,
+                      "angular_level": 2,
+                      "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                      "center": [
+                        "0",
+                        "0"
+                      ],
+                      "kind": "PI_MICRO",
+                      "radial_index": 0,
+                      "radial_level": 0,
+                      "shell": 0
+                    }
+                  ],
+                  "pi_terms": 12
+                },
+                "transport": {
+                  "added_boundary_witness": false,
+                  "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+                  "map": "H_ON_FIRST_TWO_AXES_ID_ON_REST",
+                  "native_inner_micro_index": "NOT_CERTIFIED",
+                  "numeric_target_coordinates": null,
+                  "rule": "SYMBOLIC_H_TIMES_ID",
+                  "source_claim": "EMPTY_PROVED",
+                  "symbolic_witness": null,
+                  "target_claim": "EMPTY_PROVED",
+                  "target_domain": "OPEN_DISC_X_REST",
+                  "target_region": "SYMBOLIC_IMAGE_OF_SOURCE_JOINT_SET"
+                },
+                "witness": null
+              }
+            },
+            {
+              "fiber": "1",
+              "m5": {
+                "claim": "EMPTY_PROVED",
+                "mode": "EMPTY",
+                "proof": {
+                  "index": 0,
+                  "rule": "LINEAR_EMPTY"
+                },
+                "schema": "agpm-m5-adaptive-hyperbox-joint-v1",
+                "scope": "RATIONAL_R2_MICROCELL_X_EXTRA_AXES_AFFINE_NO_RH",
+                "search_depth": 2,
+                "source": {
+                  "axes": [
+                    [
+                      "1",
+                      "2"
+                    ],
+                    [
+                      "1",
+                      "2"
+                    ],
+                    [
+                      "0",
+                      "1"
+                    ],
+                    [
+                      "0",
+                      "1"
+                    ],
+                    [
+                      "0",
+                      "1"
+                    ]
+                  ],
+                  "constraints": [
+                    {
+                      "bias": "1",
+                      "coeffs": [
+                        "0",
+                        "0",
+                        "0",
+                        "0",
+                        "1"
+                      ],
+                      "relation": "le"
+                    }
+                  ],
+                  "formula": {
+                    "axis": 0,
+                    "lower": "0",
+                    "tag": "band",
+                    "upper": "4"
+                  },
+                  "microcells": [
+                    {
+                      "angular_index": 0,
+                      "angular_level": 2,
+                      "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                      "center": [
+                        "0",
+                        "0"
+                      ],
+                      "kind": "PI_MICRO",
+                      "radial_index": 0,
+                      "radial_level": 0,
+                      "shell": 0
+                    }
+                  ],
+                  "pi_terms": 12
+                },
+                "transport": {
+                  "added_boundary_witness": false,
+                  "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+                  "map": "H_ON_FIRST_TWO_AXES_ID_ON_REST",
+                  "native_inner_micro_index": "NOT_CERTIFIED",
+                  "numeric_target_coordinates": null,
+                  "rule": "SYMBOLIC_H_TIMES_ID",
+                  "source_claim": "EMPTY_PROVED",
+                  "symbolic_witness": null,
+                  "target_claim": "EMPTY_PROVED",
+                  "target_domain": "OPEN_DISC_X_REST",
+                  "target_region": "SYMBOLIC_IMAGE_OF_SOURCE_JOINT_SET"
+                },
+                "witness": null
+              }
+            }
+          ],
+          "rule": "FINITE_FIBER_NONE"
+        },
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 2,
+        "source": {
+          "base_axes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "constraints": [
+            {
+              "bias": "1",
+              "coeffs": [
+                "0",
+                "0",
+                "0",
+                "0",
+                "1",
+                "0"
+              ],
+              "relation": "le"
+            }
+          ],
+          "fiber_values": [
+            "0",
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": null
+      },
+      "checker_verdict": "ACCEPTED_M6_ALL_BASE_NO_FIBER_PROVED"
+    },
+    "21_some_pair_highdim5": {
+      "certificate": {
+        "claim": "EXISTS_PAIR_PROVED",
+        "finite_fiber_only": true,
+        "mode": "SOME_PAIR",
+        "proof": {
+          "m5": {
+            "claim": "WITNESS_PROVED",
+            "mode": "WITNESS",
+            "proof": {
+              "m4": {
+                "claim": "WITNESS_PROVED",
+                "evidence": {
+                  "m1": {
+                    "box": [
+                      [
+                        "1",
+                        "2"
+                      ],
+                      [
+                        "1",
+                        "2"
+                      ]
+                    ],
+                    "claim": "WITNESS_PROVED",
+                    "formula": {
+                      "axis": 0,
+                      "lower": "0",
+                      "tag": "band",
+                      "upper": "4"
+                    },
+                    "pi_terms": 12,
+                    "proof": null,
+                    "schema": "agpm-m1-cert-v1",
+                    "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                    "witness": [
+                      "3/2",
+                      "3/2"
+                    ]
+                  },
+                  "m3": {
+                    "cells": [
+                      {
+                        "angular_index": 0,
+                        "angular_level": 2,
+                        "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                        "center": [
+                          "0",
+                          "0"
+                        ],
+                        "kind": "PI_MICRO",
+                        "radial_index": 0,
+                        "radial_level": 0,
+                        "shell": 0
+                      }
+                    ],
+                    "claim": "WITNESS_PROVED",
+                    "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+                    "indices": [],
+                    "inner_transport": {
+                      "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+                      "native_inner_micro_index": "NOT_CERTIFIED",
+                      "new_boundary_point_witness": false
+                    },
+                    "mode": "JOINT_WITNESS",
+                    "pi_terms": 12,
+                    "point": [
+                      "3/2",
+                      "3/2"
+                    ],
+                    "rule": "SOURCE_POINT_ALL_CELLS",
+                    "schema": "agpm-m3-rational-microcell-v1",
+                    "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+                    "weights": null
+                  },
+                  "rule": "SAME_SOURCE_POINT"
+                },
+                "mode": "WITNESS",
+                "schema": "agpm-m4-joint-certified-grid-micro-v1",
+                "scope": "R2_IDENTITY_EXACT_RATIONAL_JOINT_NO_RH",
+                "source": {
+                  "formula": {
+                    "axis": 0,
+                    "lower": "0",
+                    "tag": "band",
+                    "upper": "4"
+                  },
+                  "grid": {
+                    "base": [
+                      "1",
+                      "1"
+                    ],
+                    "key": [
+                      0,
+                      0
+                    ],
+                    "level": 0,
+                    "step": [
+                      "1",
+                      "1"
+                    ]
+                  },
+                  "microcells": [
+                    {
+                      "angular_index": 0,
+                      "angular_level": 2,
+                      "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                      "center": [
+                        "0",
+                        "0"
+                      ],
+                      "kind": "PI_MICRO",
+                      "radial_index": 0,
+                      "radial_level": 0,
+                      "shell": 0
+                    }
+                  ],
+                  "pi_terms": 12,
+                  "target_center": [
+                    "0",
+                    "0"
+                  ],
+                  "target_radius": "1"
+                },
+                "transport": {
+                  "added_boundary_witness": false,
+                  "homeomorphism_lemma": "PAPER_PROOF_DEPENDENCY_NOT_LEAN_CHECKED",
+                  "native_inner_micro_index": "NOT_CERTIFIED",
+                  "numeric_target_coordinates": null,
+                  "rule": "SYMBOLIC_H_IMAGE_OF_SAME_SOURCE_JOINT_SET",
+                  "symbolic_point": {
+                    "kind": "H_OF_SOURCE_WITNESS",
+                    "source": [
+                      "3/2",
+                      "3/2"
+                    ]
+                  },
+                  "target_claim": "WITNESS_PROVED",
+                  "target_region": "SYMBOLIC_H(Q_INTERSECT_FORMULA_INTERSECT_MICROCELLS)",
+                  "target_space": "OPEN_DISC_ONLY"
+                },
+                "witness": [
+                  "3/2",
+                  "3/2"
+                ]
+              },
+              "rule": "SOURCE_WITNESS_AND_M4"
+            },
+            "schema": "agpm-m5-adaptive-hyperbox-joint-v1",
+            "scope": "RATIONAL_R2_MICROCELL_X_EXTRA_AXES_AFFINE_NO_RH",
+            "search_depth": 0,
+            "source": {
+              "axes": [
+                [
+                  "1",
+                  "2"
+                ],
+                [
+                  "1",
+                  "2"
+                ],
+                [
+                  "0",
+                  "1"
+                ],
+                [
+                  "0",
+                  "1"
+                ]
+              ],
+              "constraints": [
+                {
+                  "bias": "-1",
+                  "coeffs": [
+                    "0",
+                    "0",
+                    "1",
+                    "1"
+                  ],
+                  "relation": "le"
+                }
+              ],
+              "formula": {
+                "axis": 0,
+                "lower": "0",
+                "tag": "band",
+                "upper": "4"
+              },
+              "microcells": [
+                {
+                  "angular_index": 0,
+                  "angular_level": 2,
+                  "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                  "center": [
+                    "0",
+                    "0"
+                  ],
+                  "kind": "PI_MICRO",
+                  "radial_index": 0,
+                  "radial_level": 0,
+                  "shell": 0
+                }
+              ],
+              "pi_terms": 12
+            },
+            "transport": {
+              "added_boundary_witness": false,
+              "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+              "map": "H_ON_FIRST_TWO_AXES_ID_ON_REST",
+              "native_inner_micro_index": "NOT_CERTIFIED",
+              "numeric_target_coordinates": null,
+              "rule": "SYMBOLIC_H_TIMES_ID",
+              "source_claim": "WITNESS_PROVED",
+              "symbolic_witness": {
+                "kind": "H_TIMES_ID_SOURCE_POINT",
+                "source": [
+                  "3/2",
+                  "3/2",
+                  "1/4",
+                  "1/4"
+                ]
+              },
+              "target_claim": "WITNESS_PROVED",
+              "target_domain": "OPEN_DISC_X_REST",
+              "target_region": "SYMBOLIC_IMAGE_OF_SOURCE_JOINT_SET"
+            },
+            "witness": [
+              "3/2",
+              "3/2",
+              "1/4",
+              "1/4"
+            ]
+          },
+          "rule": "EXPLICIT_PAIR_WITNESS"
+        },
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 2,
+        "source": {
+          "base_axes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "constraints": [
+            {
+              "bias": "-1",
+              "coeffs": [
+                "0",
+                "0",
+                "1",
+                "1",
+                "0"
+              ],
+              "relation": "le"
+            }
+          ],
+          "fiber_values": [
+            "0",
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": {
+          "base_point": [
+            "3/2",
+            "3/2",
+            "1/4",
+            "1/4"
+          ],
+          "fiber": "0"
+        }
+      },
+      "checker_verdict": "ACCEPTED_M6_EXISTS_PAIR_PROVED"
+    },
+    "22_same_base_disjoint_fibers_unknown": {
+      "certificate": {
+        "claim": "UNKNOWN",
+        "finite_fiber_only": true,
+        "mode": "SOME_ALL",
+        "proof": null,
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 2,
+        "source": {
+          "base_axes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "constraints": [
+            {
+              "bias": "-1/2",
+              "coeffs": [
+                "0",
+                "0",
+                "1"
+              ],
+              "relation": "le"
+            }
+          ],
+          "fiber_values": [
+            "0",
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": null
+      },
+      "checker_verdict": "UNRESOLVED_ONLY"
+    },
+    "23_no_pair_single_fiber": {
+      "certificate": {
+        "claim": "ALL_BASE_NO_FIBER_PROVED",
+        "finite_fiber_only": true,
+        "mode": "NO_PAIR",
+        "proof": {
+          "records": [
+            {
+              "fiber": "1",
+              "m5": {
+                "claim": "EMPTY_PROVED",
+                "mode": "EMPTY",
+                "proof": {
+                  "index": 0,
+                  "rule": "LINEAR_EMPTY"
+                },
+                "schema": "agpm-m5-adaptive-hyperbox-joint-v1",
+                "scope": "RATIONAL_R2_MICROCELL_X_EXTRA_AXES_AFFINE_NO_RH",
+                "search_depth": 2,
+                "source": {
+                  "axes": [
+                    [
+                      "1",
+                      "2"
+                    ],
+                    [
+                      "1",
+                      "2"
+                    ]
+                  ],
+                  "constraints": [
+                    {
+                      "bias": "1",
+                      "coeffs": [
+                        "0",
+                        "0"
+                      ],
+                      "relation": "lt"
+                    }
+                  ],
+                  "formula": {
+                    "axis": 0,
+                    "lower": "0",
+                    "tag": "band",
+                    "upper": "4"
+                  },
+                  "microcells": [
+                    {
+                      "angular_index": 0,
+                      "angular_level": 2,
+                      "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                      "center": [
+                        "0",
+                        "0"
+                      ],
+                      "kind": "PI_MICRO",
+                      "radial_index": 0,
+                      "radial_level": 0,
+                      "shell": 0
+                    }
+                  ],
+                  "pi_terms": 12
+                },
+                "transport": {
+                  "added_boundary_witness": false,
+                  "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+                  "map": "H_ON_FIRST_TWO_AXES_ID_ON_REST",
+                  "native_inner_micro_index": "NOT_CERTIFIED",
+                  "numeric_target_coordinates": null,
+                  "rule": "SYMBOLIC_H_TIMES_ID",
+                  "source_claim": "EMPTY_PROVED",
+                  "symbolic_witness": null,
+                  "target_claim": "EMPTY_PROVED",
+                  "target_domain": "OPEN_DISC_X_REST",
+                  "target_region": "SYMBOLIC_IMAGE_OF_SOURCE_JOINT_SET"
+                },
+                "witness": null
+              }
+            }
+          ],
+          "rule": "FINITE_FIBER_NONE"
+        },
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 2,
+        "source": {
+          "base_axes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "constraints": [
+            {
+              "bias": "0",
+              "coeffs": [
+                "0",
+                "0",
+                "1"
+              ],
+              "relation": "lt"
+            }
+          ],
+          "fiber_values": [
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": null
+      },
+      "checker_verdict": "ACCEPTED_M6_ALL_BASE_NO_FIBER_PROVED"
+    },
+    "24_all_pair_single_fiber": {
+      "certificate": {
+        "claim": "ALL_BASE_ALL_FIBERS_PROVED",
+        "finite_fiber_only": true,
+        "mode": "ALL_PAIR",
+        "proof": {
+          "records": [
+            {
+              "fiber": "0",
+              "m5": {
+                "claim": "FULL_PROVED",
+                "mode": "FULL",
+                "proof": {
+                  "m4": {
+                    "claim": "FULL_PROVED",
+                    "evidence": {
+                      "m1": {
+                        "box": [
+                          [
+                            "1",
+                            "2"
+                          ],
+                          [
+                            "1",
+                            "2"
+                          ]
+                        ],
+                        "claim": "FULL_PROVED",
+                        "formula": {
+                          "axis": 0,
+                          "lower": "0",
+                          "tag": "band",
+                          "upper": "4"
+                        },
+                        "pi_terms": 12,
+                        "proof": {
+                          "rule": "ATOM"
+                        },
+                        "schema": "agpm-m1-cert-v1",
+                        "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                        "witness": null
+                      },
+                      "micro_indices": [
+                        0
+                      ],
+                      "rule": "SOURCE_AND_ALL_MICRO_FULL"
+                    },
+                    "mode": "FULL",
+                    "schema": "agpm-m4-joint-certified-grid-micro-v1",
+                    "scope": "R2_IDENTITY_EXACT_RATIONAL_JOINT_NO_RH",
+                    "source": {
+                      "formula": {
+                        "axis": 0,
+                        "lower": "0",
+                        "tag": "band",
+                        "upper": "4"
+                      },
+                      "grid": {
+                        "base": [
+                          "1",
+                          "1"
+                        ],
+                        "key": [
+                          0,
+                          0
+                        ],
+                        "level": 0,
+                        "step": [
+                          "1",
+                          "1"
+                        ]
+                      },
+                      "microcells": [
+                        {
+                          "angular_index": 0,
+                          "angular_level": 2,
+                          "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                          "center": [
+                            "0",
+                            "0"
+                          ],
+                          "kind": "PI_MICRO",
+                          "radial_index": 0,
+                          "radial_level": 0,
+                          "shell": 0
+                        }
+                      ],
+                      "pi_terms": 12,
+                      "target_center": [
+                        "0",
+                        "0"
+                      ],
+                      "target_radius": "1"
+                    },
+                    "transport": {
+                      "added_boundary_witness": false,
+                      "homeomorphism_lemma": "PAPER_PROOF_DEPENDENCY_NOT_LEAN_CHECKED",
+                      "native_inner_micro_index": "NOT_CERTIFIED",
+                      "numeric_target_coordinates": null,
+                      "rule": "SYMBOLIC_H_IMAGE_OF_SAME_SOURCE_JOINT_SET",
+                      "symbolic_point": null,
+                      "target_claim": "FULL_PROVED",
+                      "target_region": "SYMBOLIC_H(Q_INTERSECT_FORMULA_INTERSECT_MICROCELLS)",
+                      "target_space": "OPEN_DISC_ONLY"
+                    },
+                    "witness": null
+                  },
+                  "rule": "ALL_LINEAR_AND_M4_FULL"
+                },
+                "schema": "agpm-m5-adaptive-hyperbox-joint-v1",
+                "scope": "RATIONAL_R2_MICROCELL_X_EXTRA_AXES_AFFINE_NO_RH",
+                "search_depth": 2,
+                "source": {
+                  "axes": [
+                    [
+                      "1",
+                      "2"
+                    ],
+                    [
+                      "1",
+                      "2"
+                    ]
+                  ],
+                  "constraints": [],
+                  "formula": {
+                    "axis": 0,
+                    "lower": "0",
+                    "tag": "band",
+                    "upper": "4"
+                  },
+                  "microcells": [
+                    {
+                      "angular_index": 0,
+                      "angular_level": 2,
+                      "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+                      "center": [
+                        "0",
+                        "0"
+                      ],
+                      "kind": "PI_MICRO",
+                      "radial_index": 0,
+                      "radial_level": 0,
+                      "shell": 0
+                    }
+                  ],
+                  "pi_terms": 12
+                },
+                "transport": {
+                  "added_boundary_witness": false,
+                  "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+                  "map": "H_ON_FIRST_TWO_AXES_ID_ON_REST",
+                  "native_inner_micro_index": "NOT_CERTIFIED",
+                  "numeric_target_coordinates": null,
+                  "rule": "SYMBOLIC_H_TIMES_ID",
+                  "source_claim": "FULL_PROVED",
+                  "symbolic_witness": null,
+                  "target_claim": "FULL_PROVED",
+                  "target_domain": "OPEN_DISC_X_REST",
+                  "target_region": "SYMBOLIC_IMAGE_OF_SOURCE_JOINT_SET"
+                },
+                "witness": null
+              }
+            }
+          ],
+          "rule": "FINITE_FIBER_ALL"
+        },
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 2,
+        "source": {
+          "base_axes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "constraints": [],
+          "fiber_values": [
+            "0"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": null
+      },
+      "checker_verdict": "ACCEPTED_M6_ALL_BASE_ALL_FIBERS_PROVED"
+    },
+    "25_all_some_single_fiber_unknown": {
+      "certificate": {
+        "claim": "UNKNOWN",
+        "finite_fiber_only": true,
+        "mode": "ALL_SOME",
+        "proof": null,
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 1,
+        "source": {
+          "base_axes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "constraints": [
+            {
+              "bias": "-3/2",
+              "coeffs": [
+                "1",
+                "0",
+                "-1"
+              ],
+              "relation": "le"
+            },
+            {
+              "bias": "1/2",
+              "coeffs": [
+                "-1",
+                "0",
+                "1"
+              ],
+              "relation": "le"
+            }
+          ],
+          "fiber_values": [
+            "0"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": null
+      },
+      "checker_verdict": "UNRESOLVED_ONLY"
+    },
+    "26_all_some_angular_unresolved": {
+      "certificate": {
+        "claim": "UNKNOWN",
+        "finite_fiber_only": true,
+        "mode": "ALL_SOME",
+        "proof": null,
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 1,
+        "source": {
+          "base_axes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "constraints": [],
+          "fiber_values": [
+            "0",
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 6,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": null
+      },
+      "checker_verdict": "UNRESOLVED_ONLY"
+    },
+    "27_no_pair_center_vs_micro_empty": {
+      "certificate": {
+        "claim": "ALL_BASE_NO_FIBER_PROVED",
+        "finite_fiber_only": true,
+        "mode": "NO_PAIR",
+        "proof": {
+          "records": [
+            {
+              "fiber": "0",
+              "m5": {
+                "claim": "EMPTY_PROVED",
+                "mode": "EMPTY",
+                "proof": {
+                  "m4": {
+                    "claim": "EMPTY_PROVED",
+                    "evidence": {
+                      "index": 0,
+                      "method": "CENTER_NOT_IN_BOX",
+                      "rule": "RESTRICT_BANDS_MICRO_EMPTY"
+                    },
+                    "mode": "EMPTY",
+                    "schema": "agpm-m4-joint-certified-grid-micro-v1",
+                    "scope": "R2_IDENTITY_EXACT_RATIONAL_JOINT_NO_RH",
+                    "source": {
+                      "formula": {
+                        "axis": 0,
+                        "lower": "0",
+                        "tag": "band",
+                        "upper": "4"
+                      },
+                      "grid": {
+                        "base": [
+                          "-1",
+                          "-1"
+                        ],
+                        "key": [
+                          0,
+                          0
+                        ],
+                        "level": 0,
+                        "step": [
+                          "2",
+                          "2"
+                        ]
+                      },
+                      "microcells": [
+                        {
+                          "center": [
+                            "8",
+                            "8"
+                          ],
+                          "kind": "CENTER_POINT"
+                        }
+                      ],
+                      "pi_terms": 12,
+                      "target_center": [
+                        "0",
+                        "0"
+                      ],
+                      "target_radius": "1"
+                    },
+                    "transport": {
+                      "added_boundary_witness": false,
+                      "homeomorphism_lemma": "PAPER_PROOF_DEPENDENCY_NOT_LEAN_CHECKED",
+                      "native_inner_micro_index": "NOT_CERTIFIED",
+                      "numeric_target_coordinates": null,
+                      "rule": "SYMBOLIC_H_IMAGE_OF_SAME_SOURCE_JOINT_SET",
+                      "symbolic_point": null,
+                      "target_claim": "EMPTY_PROVED",
+                      "target_region": "SYMBOLIC_H(Q_INTERSECT_FORMULA_INTERSECT_MICROCELLS)",
+                      "target_space": "OPEN_DISC_ONLY"
+                    },
+                    "witness": null
+                  },
+                  "rule": "M4_PROJECTED_EMPTY"
+                },
+                "schema": "agpm-m5-adaptive-hyperbox-joint-v1",
+                "scope": "RATIONAL_R2_MICROCELL_X_EXTRA_AXES_AFFINE_NO_RH",
+                "search_depth": 2,
+                "source": {
+                  "axes": [
+                    [
+                      "-1",
+                      "1"
+                    ],
+                    [
+                      "-1",
+                      "1"
+                    ]
+                  ],
+                  "constraints": [],
+                  "formula": {
+                    "axis": 0,
+                    "lower": "0",
+                    "tag": "band",
+                    "upper": "4"
+                  },
+                  "microcells": [
+                    {
+                      "center": [
+                        "8",
+                        "8"
+                      ],
+                      "kind": "CENTER_POINT"
+                    }
+                  ],
+                  "pi_terms": 12
+                },
+                "transport": {
+                  "added_boundary_witness": false,
+                  "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+                  "map": "H_ON_FIRST_TWO_AXES_ID_ON_REST",
+                  "native_inner_micro_index": "NOT_CERTIFIED",
+                  "numeric_target_coordinates": null,
+                  "rule": "SYMBOLIC_H_TIMES_ID",
+                  "source_claim": "EMPTY_PROVED",
+                  "symbolic_witness": null,
+                  "target_claim": "EMPTY_PROVED",
+                  "target_domain": "OPEN_DISC_X_REST",
+                  "target_region": "SYMBOLIC_IMAGE_OF_SOURCE_JOINT_SET"
+                },
+                "witness": null
+              }
+            },
+            {
+              "fiber": "1",
+              "m5": {
+                "claim": "EMPTY_PROVED",
+                "mode": "EMPTY",
+                "proof": {
+                  "m4": {
+                    "claim": "EMPTY_PROVED",
+                    "evidence": {
+                      "index": 0,
+                      "method": "CENTER_NOT_IN_BOX",
+                      "rule": "RESTRICT_BANDS_MICRO_EMPTY"
+                    },
+                    "mode": "EMPTY",
+                    "schema": "agpm-m4-joint-certified-grid-micro-v1",
+                    "scope": "R2_IDENTITY_EXACT_RATIONAL_JOINT_NO_RH",
+                    "source": {
+                      "formula": {
+                        "axis": 0,
+                        "lower": "0",
+                        "tag": "band",
+                        "upper": "4"
+                      },
+                      "grid": {
+                        "base": [
+                          "-1",
+                          "-1"
+                        ],
+                        "key": [
+                          0,
+                          0
+                        ],
+                        "level": 0,
+                        "step": [
+                          "2",
+                          "2"
+                        ]
+                      },
+                      "microcells": [
+                        {
+                          "center": [
+                            "8",
+                            "8"
+                          ],
+                          "kind": "CENTER_POINT"
+                        }
+                      ],
+                      "pi_terms": 12,
+                      "target_center": [
+                        "0",
+                        "0"
+                      ],
+                      "target_radius": "1"
+                    },
+                    "transport": {
+                      "added_boundary_witness": false,
+                      "homeomorphism_lemma": "PAPER_PROOF_DEPENDENCY_NOT_LEAN_CHECKED",
+                      "native_inner_micro_index": "NOT_CERTIFIED",
+                      "numeric_target_coordinates": null,
+                      "rule": "SYMBOLIC_H_IMAGE_OF_SAME_SOURCE_JOINT_SET",
+                      "symbolic_point": null,
+                      "target_claim": "EMPTY_PROVED",
+                      "target_region": "SYMBOLIC_H(Q_INTERSECT_FORMULA_INTERSECT_MICROCELLS)",
+                      "target_space": "OPEN_DISC_ONLY"
+                    },
+                    "witness": null
+                  },
+                  "rule": "M4_PROJECTED_EMPTY"
+                },
+                "schema": "agpm-m5-adaptive-hyperbox-joint-v1",
+                "scope": "RATIONAL_R2_MICROCELL_X_EXTRA_AXES_AFFINE_NO_RH",
+                "search_depth": 2,
+                "source": {
+                  "axes": [
+                    [
+                      "-1",
+                      "1"
+                    ],
+                    [
+                      "-1",
+                      "1"
+                    ]
+                  ],
+                  "constraints": [],
+                  "formula": {
+                    "axis": 0,
+                    "lower": "0",
+                    "tag": "band",
+                    "upper": "4"
+                  },
+                  "microcells": [
+                    {
+                      "center": [
+                        "8",
+                        "8"
+                      ],
+                      "kind": "CENTER_POINT"
+                    }
+                  ],
+                  "pi_terms": 12
+                },
+                "transport": {
+                  "added_boundary_witness": false,
+                  "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+                  "map": "H_ON_FIRST_TWO_AXES_ID_ON_REST",
+                  "native_inner_micro_index": "NOT_CERTIFIED",
+                  "numeric_target_coordinates": null,
+                  "rule": "SYMBOLIC_H_TIMES_ID",
+                  "source_claim": "EMPTY_PROVED",
+                  "symbolic_witness": null,
+                  "target_claim": "EMPTY_PROVED",
+                  "target_domain": "OPEN_DISC_X_REST",
+                  "target_region": "SYMBOLIC_IMAGE_OF_SOURCE_JOINT_SET"
+                },
+                "witness": null
+              }
+            }
+          ],
+          "rule": "FINITE_FIBER_NONE"
+        },
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 2,
+        "source": {
+          "base_axes": [
+            [
+              "-1",
+              "1"
+            ],
+            [
+              "-1",
+              "1"
+            ]
+          ],
+          "constraints": [],
+          "fiber_values": [
+            "0",
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "center": [
+                "8",
+                "8"
+              ],
+              "kind": "CENTER_POINT"
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": null
+      },
+      "checker_verdict": "ACCEPTED_M6_ALL_BASE_NO_FIBER_PROVED"
+    },
+    "28_some_pair_no_micro_at_center": {
+      "certificate": {
+        "claim": "UNKNOWN",
+        "finite_fiber_only": true,
+        "mode": "SOME_PAIR",
+        "proof": null,
+        "schema": "agpm-m6-finite-fiber-quantifiers-v1",
+        "scope": "CONTINUOUS_RATIONAL_BASE_FINITE_EXPLICIT_LAST_AXIS_FIBER_NO_RH",
+        "search_depth": 2,
+        "source": {
+          "base_axes": [
+            [
+              "-1",
+              "1"
+            ],
+            [
+              "-1",
+              "1"
+            ]
+          ],
+          "constraints": [],
+          "fiber_values": [
+            "0",
+            "1"
+          ],
+          "formula": {
+            "axis": 0,
+            "lower": "0",
+            "tag": "band",
+            "upper": "4"
+          },
+          "microcells": [
+            {
+              "angular_index": 0,
+              "angular_level": 2,
+              "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+              "center": [
+                "0",
+                "0"
+              ],
+              "kind": "PI_MICRO",
+              "radial_index": 0,
+              "radial_level": 0,
+              "shell": 0
+            }
+          ],
+          "pi_terms": 12,
+          "quantified_axis": "LAST_AXIS_EXPLICIT_FINITE_SET"
+        },
+        "transport": {
+          "added_boundary_witness": false,
+          "domain": "OPEN_DISC_X_REMAINING_BASE_AXES_X_FINITE_FIBER",
+          "global_continuous_fiber_claim": false,
+          "homeomorphism_lemma": "AGPM_04_AND_09_PAPER_PROOF_NOT_LEAN_CHECKED",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "numeric_target_coordinates": null,
+          "rule": "SYMBOLIC_H_TIMES_ID_ON_BASE_ONLY"
+        },
+        "witness": null
+      },
+      "checker_verdict": "UNRESOLVED_ONLY"
+    }
+  },
+  "count": 28,
+  "finite_fiber_only": true,
+  "general_theorem_prover": false,
+  "lean_proof": false,
+  "no_github_actions": true,
+  "no_rh_or_grh_claim": true,
+  "not_continuous_fiber_quantifier_elimination": true,
+  "project": "EveMissLab AGPM",
+  "scope": "FINITE_EXPLICIT_LAST_AXIS_FIBERS_CONTINUOUS_BASE_NO_RH",
+  "unquantified_base_is_continuous": true,
+  "version": "AGPM-M6-v0.1-2026-11-11"
+}

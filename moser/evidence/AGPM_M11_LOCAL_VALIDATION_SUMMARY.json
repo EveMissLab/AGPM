@@ -1,0 +1,18 @@
+{
+  "module": "AGPM-M11",
+  "date": "2026-11-11",
+  "status": "BOUNDED_REFERENCE_TESTED_OFFLINE",
+  "python": "current_container",
+  "unit_tests_expected": 606,
+  "m11_added_tests": 72,
+  "receipts_expected": 50,
+  "verified_proofs": 46,
+  "unknown": 4,
+  "machine_formal_proof": false,
+  "rh_grh_claim": false,
+  "github_actions": false,
+  "windows_local_validation": "PENDING_USER_AGENT",
+  "base_branch": "feat/agpm-m10-multifiber-quantifier-plans",
+  "base_commit": "17fa79a",
+  "outcome": "PROXY_ONLY_NO_END_TO_END_SPEEDUP"
+}

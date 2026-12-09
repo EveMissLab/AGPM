@@ -1,0 +1,8 @@
+test_manifest_sha256_intact (test_fbe_r03_selfcontained.TestFbeR03SelfContainedReply.test_manifest_sha256_intact) ... ok
+test_reject_missing_farkas_leaf (test_fbe_r03_selfcontained.TestFbeR03SelfContainedReply.test_reject_missing_farkas_leaf) ... ok
+test_selfcontained_pack_passes_zero_float_verifier (test_fbe_r03_selfcontained.TestFbeR03SelfContainedReply.test_selfcontained_pack_passes_zero_float_verifier) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.020s
+
+OK

@@ -1,0 +1,39 @@
+{
+  "schema": "agpm-moser-w14-sources-v1",
+  "cases": [
+    {
+      "id": "full_lipschitz_filtered_net",
+      "parent_w13_replay_sha256": "a5552cd15b766227d9bf88776a9ed113e9c4b46b42086c9b91661ea6dfb498c1",
+      "parent_w13_main_sha256": "19b2477367244c4fa2577d9d78b9c68312f284223c0f3bdec0bb29b6324f80db",
+      "parent_w13_commit": "a353d35ab13e9291b42d47f71c6a8689de27991d",
+      "mesh_intervals": 2,
+      "grid_step": "1/4",
+      "quantization_rule": "CLOSED_NEAREST_COORDINATE_Q_OVER_2",
+      "pruning_rule": "PAIRWISE_SQUARED_BOX_DISTANCE_NECESSITY",
+      "parent_step": 136,
+      "target_step": 2048,
+      "denominator": 65536,
+      "max_retained_paths": 725,
+      "angle_policy": "PARENT_FIRST_THEN_65_CELLS",
+      "motion_policy": "FOUR_SEGMENTS_FIRST_16_RETAINED_ELSE_TWO",
+      "source_class": "NORMALIZED_ARCLENGTH_ONE_LIPSCHITZ"
+    },
+    {
+      "id": "budget_40_lipschitz_filtered_prefix",
+      "parent_w13_replay_sha256": "a5552cd15b766227d9bf88776a9ed113e9c4b46b42086c9b91661ea6dfb498c1",
+      "parent_w13_main_sha256": "19b2477367244c4fa2577d9d78b9c68312f284223c0f3bdec0bb29b6324f80db",
+      "parent_w13_commit": "a353d35ab13e9291b42d47f71c6a8689de27991d",
+      "mesh_intervals": 2,
+      "grid_step": "1/4",
+      "quantization_rule": "CLOSED_NEAREST_COORDINATE_Q_OVER_2",
+      "pruning_rule": "PAIRWISE_SQUARED_BOX_DISTANCE_NECESSITY",
+      "parent_step": 136,
+      "target_step": 2048,
+      "denominator": 65536,
+      "max_retained_paths": 40,
+      "angle_policy": "PARENT_FIRST_THEN_65_CELLS",
+      "motion_policy": "FOUR_SEGMENTS_FIRST_16_RETAINED_ELSE_TWO",
+      "source_class": "NORMALIZED_ARCLENGTH_ONE_LIPSCHITZ"
+    }
+  ]
+}

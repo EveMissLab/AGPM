@@ -1,0 +1,35 @@
+{
+  "cases": [
+    {
+      "base_inward_step": 87,
+      "id": "complete_affine_translation",
+      "inward_denominator": 65536,
+      "max_paths": 1089,
+      "new_cayley_centers": [
+        "-385/512",
+        "385/512"
+      ],
+      "new_cayley_radius": "1/65536",
+      "parent_w11_commit": "7da5468ac8f4d4d137fae6960b0ad54685c947cc",
+      "parent_w11_replay_sha256": "039039daa13a4ada1dbadf1146e4d97de43044bed7f9b341df1b9c29655142dc",
+      "search_policy": "FIRST_CERTIFIED_ENDPOINT_LP_AND_CUBIC_BERNSTEIN",
+      "target_inward_step": 132
+    },
+    {
+      "base_inward_step": 87,
+      "id": "budget_40_affine_translation",
+      "inward_denominator": 65536,
+      "max_paths": 40,
+      "new_cayley_centers": [
+        "-385/512",
+        "385/512"
+      ],
+      "new_cayley_radius": "1/65536",
+      "parent_w11_commit": "7da5468ac8f4d4d137fae6960b0ad54685c947cc",
+      "parent_w11_replay_sha256": "039039daa13a4ada1dbadf1146e4d97de43044bed7f9b341df1b9c29655142dc",
+      "search_policy": "FIRST_CERTIFIED_ENDPOINT_LP_AND_CUBIC_BERNSTEIN",
+      "target_inward_step": 132
+    }
+  ],
+  "schema": "agpm-moser-w12-source-cases-v1"
+}

@@ -1,0 +1,1 @@
+{"atoms":[{"a":["1"],"b":["0"],"relation":">="}],"domain":{"x":{"lower":"-1","lower_closed":true,"upper":"1","upper_closed":true},"y":{"lower":"-2","lower_closed":true,"upper":"2","upper_closed":true}},"formula":{"atom":0},"quantifier":"FORALL","schema":"agpm-m16-vertical-affine-source-v1","source_id":"BOUNDED_UNIVERSAL_FALSE","variables":["x","y"]}

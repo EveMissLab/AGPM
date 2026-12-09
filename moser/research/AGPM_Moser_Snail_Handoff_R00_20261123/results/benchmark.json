@@ -1,0 +1,389 @@
+{
+  "schema": "agpm-moser-snail-r00-numerical-probe-v1",
+  "warning": "Finite floating-point grid search only; NOT_FOUND does not imply UNSAT; no Moser universality or global optimum proved",
+  "length_convention": "All test worms have length 1. Container generator centerlines have separate budget B.",
+  "model": {
+    "thickness": 0.06,
+    "generator_budget": 2.4,
+    "angles": 12,
+    "translation_grid_count_per_axis": 6
+  },
+  "results": [
+    {
+      "mode": "direct_coil",
+      "fold_count": 0,
+      "generator_spine_length": 2.4000000000000004,
+      "thickness": 0.06,
+      "union_area_numeric": 0.299300266251814,
+      "convex_hull_area_numeric": 0.6118545659742468,
+      "sum_component_areas_numeric": 0.3106019309274932,
+      "overcount_excess_numeric": 0.011301664675679224,
+      "finite_worm_witnesses_found": 1,
+      "finite_worms_count": 7,
+      "placements": {
+        "unit_segment": {
+          "status": "FOUND_SAMPLE",
+          "kind": "generator_straight_arm",
+          "angle": 0.0,
+          "translation": [
+            0.0,
+            0.0
+          ],
+          "checks": 1
+        },
+        "V_right": {
+          "status": "NOT_FOUND_IN_SAMPLE",
+          "kind": "inconclusive",
+          "angles": 12,
+          "grid": 6,
+          "checks_upper": 432
+        },
+        "V_equilateral": {
+          "status": "NOT_FOUND_IN_SAMPLE",
+          "kind": "inconclusive",
+          "angles": 12,
+          "grid": 6,
+          "checks_upper": 432
+        },
+        "U_square_three_edges": {
+          "status": "NOT_FOUND_IN_SAMPLE",
+          "kind": "inconclusive",
+          "angles": 12,
+          "grid": 6,
+          "checks_upper": 432
+        },
+        "Z_three_edges": {
+          "status": "NOT_FOUND_IN_SAMPLE",
+          "kind": "inconclusive",
+          "angles": 12,
+          "grid": 6,
+          "checks_upper": 432
+        },
+        "closed_square_perimeter1": {
+          "status": "NOT_FOUND_IN_SAMPLE",
+          "kind": "inconclusive",
+          "angles": 12,
+          "grid": 6,
+          "checks_upper": 432
+        },
+        "spiral_polyline": {
+          "status": "NOT_FOUND_IN_SAMPLE",
+          "kind": "inconclusive",
+          "angles": 12,
+          "grid": 6,
+          "checks_upper": 432
+        }
+      },
+      "universality_proved": false,
+      "optimum_proved": false
+    },
+    {
+      "mode": "single_fold_coil",
+      "fold_count": 1,
+      "generator_spine_length": 2.4000000000000004,
+      "thickness": 0.06,
+      "union_area_numeric": 0.2814715749293423,
+      "convex_hull_area_numeric": 0.5109340509489261,
+      "sum_component_areas_numeric": 0.3219007711089924,
+      "overcount_excess_numeric": 0.04042919617965007,
+      "finite_worm_witnesses_found": 1,
+      "finite_worms_count": 7,
+      "placements": {
+        "unit_segment": {
+          "status": "FOUND_SAMPLE",
+          "kind": "generator_straight_arm",
+          "angle": 0.0,
+          "translation": [
+            0.0,
+            0.0
+          ],
+          "checks": 1
+        },
+        "V_right": {
+          "status": "NOT_FOUND_IN_SAMPLE",
+          "kind": "inconclusive",
+          "angles": 12,
+          "grid": 6,
+          "checks_upper": 432
+        },
+        "V_equilateral": {
+          "status": "NOT_FOUND_IN_SAMPLE",
+          "kind": "inconclusive",
+          "angles": 12,
+          "grid": 6,
+          "checks_upper": 432
+        },
+        "U_square_three_edges": {
+          "status": "NOT_FOUND_IN_SAMPLE",
+          "kind": "inconclusive",
+          "angles": 12,
+          "grid": 6,
+          "checks_upper": 432
+        },
+        "Z_three_edges": {
+          "status": "NOT_FOUND_IN_SAMPLE",
+          "kind": "inconclusive",
+          "angles": 12,
+          "grid": 6,
+          "checks_upper": 432
+        },
+        "closed_square_perimeter1": {
+          "status": "NOT_FOUND_IN_SAMPLE",
+          "kind": "inconclusive",
+          "angles": 12,
+          "grid": 6,
+          "checks_upper": 432
+        },
+        "spiral_polyline": {
+          "status": "NOT_FOUND_IN_SAMPLE",
+          "kind": "inconclusive",
+          "angles": 12,
+          "grid": 6,
+          "checks_upper": 432
+        }
+      },
+      "universality_proved": false,
+      "optimum_proved": false
+    },
+    {
+      "mode": "two_fold_coil",
+      "fold_count": 2,
+      "generator_spine_length": 2.4,
+      "thickness": 0.06,
+      "union_area_numeric": 0.2498768921769987,
+      "convex_hull_area_numeric": 0.4183236441294393,
+      "sum_component_areas_numeric": 0.3331994636827856,
+      "overcount_excess_numeric": 0.08332257150578687,
+      "finite_worm_witnesses_found": 1,
+      "finite_worms_count": 7,
+      "placements": {
+        "unit_segment": {
+          "status": "FOUND_SAMPLE",
+          "kind": "generator_straight_arm",
+          "angle": 0.0,
+          "translation": [
+            0.0,
+            0.0
+          ],
+          "checks": 1
+        },
+        "V_right": {
+          "status": "NOT_FOUND_IN_SAMPLE",
+          "kind": "inconclusive",
+          "angles": 12,
+          "grid": 6,
+          "checks_upper": 432
+        },
+        "V_equilateral": {
+          "status": "NOT_FOUND_IN_SAMPLE",
+          "kind": "inconclusive",
+          "angles": 12,
+          "grid": 6,
+          "checks_upper": 432
+        },
+        "U_square_three_edges": {
+          "status": "NOT_FOUND_IN_SAMPLE",
+          "kind": "inconclusive",
+          "angles": 12,
+          "grid": 6,
+          "checks_upper": 432
+        },
+        "Z_three_edges": {
+          "status": "NOT_FOUND_IN_SAMPLE",
+          "kind": "inconclusive",
+          "angles": 12,
+          "grid": 6,
+          "checks_upper": 432
+        },
+        "closed_square_perimeter1": {
+          "status": "NOT_FOUND_IN_SAMPLE",
+          "kind": "inconclusive",
+          "angles": 12,
+          "grid": 6,
+          "checks_upper": 432
+        },
+        "spiral_polyline": {
+          "status": "NOT_FOUND_IN_SAMPLE",
+          "kind": "inconclusive",
+          "angles": 12,
+          "grid": 6,
+          "checks_upper": 432
+        }
+      },
+      "universality_proved": false,
+      "optimum_proved": false
+    },
+    {
+      "mode": "disk_anchor",
+      "fold_count": null,
+      "generator_spine_length": null,
+      "thickness": null,
+      "union_area_numeric": 0.7848375507617169,
+      "convex_hull_area_numeric": 0.784837550761717,
+      "sum_component_areas_numeric": 0.7848375507617169,
+      "overcount_excess_numeric": 0.0,
+      "finite_worm_witnesses_found": 7,
+      "finite_worms_count": 7,
+      "placements": {
+        "unit_segment": {
+          "status": "FOUND_SAMPLE",
+          "kind": "arclength_midpoint",
+          "angle": 0.0,
+          "translation": [
+            -0.5,
+            -0.0
+          ],
+          "checks": 1
+        },
+        "V_right": {
+          "status": "FOUND_SAMPLE",
+          "kind": "arclength_midpoint",
+          "angle": 0.0,
+          "translation": [
+            -0.5,
+            -0.0
+          ],
+          "checks": 1
+        },
+        "V_equilateral": {
+          "status": "FOUND_SAMPLE",
+          "kind": "arclength_midpoint",
+          "angle": 0.0,
+          "translation": [
+            -0.5,
+            -0.0
+          ],
+          "checks": 1
+        },
+        "U_square_three_edges": {
+          "status": "FOUND_SAMPLE",
+          "kind": "arclength_midpoint",
+          "angle": 0.0,
+          "translation": [
+            -0.3333333333333333,
+            -0.16666666666666669
+          ],
+          "checks": 1
+        },
+        "Z_three_edges": {
+          "status": "FOUND_SAMPLE",
+          "kind": "arclength_midpoint",
+          "angle": 0.0,
+          "translation": [
+            -0.3333333333333333,
+            -0.16666666666666669
+          ],
+          "checks": 1
+        },
+        "closed_square_perimeter1": {
+          "status": "FOUND_SAMPLE",
+          "kind": "arclength_midpoint",
+          "angle": 0.0,
+          "translation": [
+            -0.25,
+            -0.25
+          ],
+          "checks": 1
+        },
+        "spiral_polyline": {
+          "status": "FOUND_SAMPLE",
+          "kind": "arclength_midpoint",
+          "angle": 0.0,
+          "translation": [
+            0.12054192350963462,
+            0.037133143196854734
+          ],
+          "checks": 1
+        }
+      },
+      "universality_proved": false,
+      "optimum_proved": false
+    },
+    {
+      "mode": "rectangle_anchor",
+      "fold_count": null,
+      "generator_spine_length": null,
+      "thickness": null,
+      "union_area_numeric": 0.58,
+      "convex_hull_area_numeric": 0.58,
+      "sum_component_areas_numeric": 0.58,
+      "overcount_excess_numeric": 0.0,
+      "finite_worm_witnesses_found": 7,
+      "finite_worms_count": 7,
+      "placements": {
+        "unit_segment": {
+          "status": "FOUND_SAMPLE",
+          "kind": "grid_search",
+          "angle": 0.0,
+          "translation": [
+            -0.5,
+            -0.29
+          ],
+          "checks": 36
+        },
+        "V_right": {
+          "status": "FOUND_SAMPLE",
+          "kind": "grid_search",
+          "angle": 0.0,
+          "translation": [
+            -0.5,
+            -0.29
+          ],
+          "checks": 36
+        },
+        "V_equilateral": {
+          "status": "FOUND_SAMPLE",
+          "kind": "grid_search",
+          "angle": 0.0,
+          "translation": [
+            -0.5,
+            -0.29
+          ],
+          "checks": 36
+        },
+        "U_square_three_edges": {
+          "status": "FOUND_SAMPLE",
+          "kind": "grid_search",
+          "angle": 0.0,
+          "translation": [
+            -0.5,
+            -0.29
+          ],
+          "checks": 36
+        },
+        "Z_three_edges": {
+          "status": "FOUND_SAMPLE",
+          "kind": "grid_search",
+          "angle": 0.0,
+          "translation": [
+            -0.5,
+            -0.29
+          ],
+          "checks": 36
+        },
+        "closed_square_perimeter1": {
+          "status": "FOUND_SAMPLE",
+          "kind": "grid_search",
+          "angle": 0.0,
+          "translation": [
+            -0.5,
+            -0.29
+          ],
+          "checks": 36
+        },
+        "spiral_polyline": {
+          "status": "FOUND_SAMPLE",
+          "kind": "grid_search",
+          "angle": 0.0,
+          "translation": [
+            -0.36810682428389563,
+            -0.17314715239023634
+          ],
+          "checks": 36
+        }
+      },
+      "universality_proved": false,
+      "optimum_proved": false
+    }
+  ]
+}

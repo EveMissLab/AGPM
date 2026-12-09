@@ -1,0 +1,23 @@
+{
+  "schema": "agpm-m12-reference-local-validation-summary-v1",
+  "date": "2026-11-11",
+  "host": "assistant Linux Python 3.13.5 (Windows Python 3.14.5 not yet executed for M12)",
+  "old_unit_tests": 606,
+  "m12_new_unit_tests": 74,
+  "total_unit_tests": 680,
+  "unit_tests_passed": 680,
+  "fixed_m12_receipts": 37,
+  "independent_receipts_accepted": 37,
+  "direct_bounded_certificates": 36,
+  "budget_bounded_certificates": 36,
+  "exhaustive_bounded_certificates": 36,
+  "unknown_receipts_per_strategy": 1,
+  "proxy_model_winners": {"DIRECT": 32, "BUDGETED": 4, "EXHAUSTIVE": 1},
+  "runtime_profile_source": "EXPLORATORY_LOCAL_PROFILE_NOT_CANONICAL/AGPM_M12_PROFILE_2026-11-11_LINUX_PY313.json",
+  "runtime_profile_is_canonical": false,
+  "rh_grh_proved": false,
+  "machine_formal_verification": false,
+  "remote_github_modified": false,
+  "github_actions_used": false,
+  "windows_3145_verified": false
+}

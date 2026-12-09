@@ -1,0 +1,26 @@
+{
+  "forbidden_ancestor_commits": {
+    "moser_w3": "09cc1c8",
+    "rh_r20": "c2405e8fbdbc041ccfcf04f88d9ddd3d4fe6f2ce"
+  },
+  "general_semialgebraic_qe": false,
+  "grh_proved": false,
+  "m13_is_not_a_formally_proved_kernel": true,
+  "main_modified": false,
+  "parent_branch": "feat/agpm-m13-geometric-proof-gateway",
+  "parent_commit": "13e8dbbe6e1483a26d220d7ed5fcb748988b4c67",
+  "parent_of_m13": "6ff0ba20651b8aaa915a9b988ae0753df702f612",
+  "pinned_files_sha256": {
+    "AGPM_M13_Geometric_Proof_Gateway_2026-11-15/M13_DELTA_ONLY/docs/M13_EXECUTABLE_CONTRACT.md": "aa6131fa33fba22ed32b670ac24964017fa5c9d65cc66c2ff7261bbc89a942d8",
+    "AGPM_M13_Geometric_Proof_Gateway_2026-11-15/M13_DELTA_ONLY/paper/AGPM_M13_全域幾何證書網關_正式UTF8.md": "69e4618a96455cf0b838772309c7105b8c98034f792b4b1ae447ef1d726f2230",
+    "AGPM_M13_Geometric_Proof_Gateway_2026-11-15/M13_DELTA_ONLY/references/M12_UPSTREAM_PIN.json": "a730fb1d89536394155e0a95371c8552b08119544b176ff67846e64dc5f441fe",
+    "AGPM_M13_Geometric_Proof_Gateway_2026-11-15/M13_DELTA_ONLY/src/agpm_m13/independent_checker.py": "cef48ada205981c7b157af232679665c786a46537a07a09f83c57459760b48e5",
+    "AGPM_M13_Geometric_Proof_Gateway_2026-11-15/M13_DELTA_ONLY/src/agpm_m13/producer.py": "1157dbf4134469a471b3b53431fc0377a684b696e1f96f95e6fa76afbc079c47",
+    "AGPM_M13_Geometric_Proof_Gateway_2026-11-15/SHA256_MANIFEST.json": "20fd6f2926435d01a2281c461b106967571250bb45e686019b16e4e64e369bf7",
+    "AGPM_M13_Geometric_Proof_Gateway_2026-11-15/verify_release.py": "3f5464d14bcd72e75292c736926e53aeb947e6839b6eb5d0f9975a4521d8f17e"
+  },
+  "repository": "kakon77777-commits/AGPM",
+  "rh_proved": false,
+  "schema": "agpm-m14-m13-source-pin-v1",
+  "standalone_delta_only": true
+}

@@ -1,0 +1,1 @@
+{"expected_truth":true,"source":{"atoms":[{"coeffs":["0","1"],"relation":"="}],"domain":{"lower":"-1/2","lower_closed":false,"upper":"1/2","upper_closed":false},"formula":{"atom":0},"quantifier":"EXISTS","schema":"agpm-m15-univariate-source-v1","source_id":"RATIONAL_ZERO_IN_INTERVAL","variable":"x"}}

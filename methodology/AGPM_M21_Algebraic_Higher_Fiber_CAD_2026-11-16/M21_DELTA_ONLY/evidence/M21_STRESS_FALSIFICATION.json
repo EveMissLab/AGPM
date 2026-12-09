@@ -1,0 +1,12 @@
+{
+  "accepted": 50,
+  "forged_opposite_rejected": 50,
+  "general_cad": false,
+  "not_a_mathematical_proof": true,
+  "rh_proved": false,
+  "sampled_rational_points": 1750,
+  "schema": "agpm-m21-stress-falsification-v1",
+  "seed": "DETERMINISTIC_D_LIST_2_3_5_6_7_10",
+  "sources": 60,
+  "unknown": 10
+}

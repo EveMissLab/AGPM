@@ -1,0 +1,25 @@
+{
+  "schema": "agpm-moser-w20-cases-v1",
+  "cases": [
+    {
+      "case_id": "full_12_path_verified_action",
+      "parent_w19_replay_sha256": "26af29b5860ce16201a8353a077522d3877f5c4c8f368d8a65d1aecf8ddb54fd",
+      "parent_w19_main_sha256": "06e6eb1ee3415f3cdc87713a53cf3b7d059cbf5f6fdc7b26b78447b9d293cc8e",
+      "parent_w19_commit": "89c52f8",
+      "parent_w16_replay_sha256": "ed35914a866e6dfd7e230951c200ce51af3eccad96c3a0fc89f1ea1a2b2732d3",
+      "source_prefix": 677,
+      "translation_grid_denominator": 1024,
+      "policy": "EXECUTE_TOP_W19_RARE_CELL_REROUTE_POINT_SE2"
+    },
+    {
+      "case_id": "budget_40_verified_action",
+      "parent_w19_replay_sha256": "26af29b5860ce16201a8353a077522d3877f5c4c8f368d8a65d1aecf8ddb54fd",
+      "parent_w19_main_sha256": "06e6eb1ee3415f3cdc87713a53cf3b7d059cbf5f6fdc7b26b78447b9d293cc8e",
+      "parent_w19_commit": "89c52f8",
+      "parent_w16_replay_sha256": "ed35914a866e6dfd7e230951c200ce51af3eccad96c3a0fc89f1ea1a2b2732d3",
+      "source_prefix": 40,
+      "translation_grid_denominator": 1024,
+      "policy": "EXECUTE_TOP_W19_RARE_CELL_REROUTE_POINT_SE2"
+    }
+  ]
+}

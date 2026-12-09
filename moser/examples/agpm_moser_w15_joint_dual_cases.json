@@ -1,0 +1,41 @@
+{
+  "schema": "agpm-moser-w15-sources-v1",
+  "cases": [
+    {
+      "id": "complete_joint_sample_dual",
+      "parent_w14_replay_sha256": "227683b464a98f2d64a6c18a5d1e12d10e7b79230fa6828296af24e9946c004f",
+      "parent_w14_main_sha256": "eaac3378818fb7ac18b552d4c217ab2cdef743f4a8cb84c48d35ab09a5a6354e",
+      "parent_w14_commit": "b1393d1de8872f016adeb2f25008b0d2aee58928",
+      "mesh_intervals": 2,
+      "grid_step": "1/4",
+      "rounding": "CLOSED_NEAREST_COORDINATE_Q_OVER_2",
+      "joint_dual_weight_01": "1/4",
+      "joint_dual_weight_12": "1",
+      "old_step": 2048,
+      "new_step": 2190,
+      "denominator": 65536,
+      "max_retained_paths": 677,
+      "angle_policy": "REUSE_W14_VERIFIED_PATH_ANGLES",
+      "motion_policy": "FOUR_SEGMENTS_FIRST_16_RETAINED_ELSE_TWO",
+      "source_class": "NORMALIZED_ARCLENGTH_ONE_LIPSCHITZ"
+    },
+    {
+      "id": "budget_40_joint_prefix",
+      "parent_w14_replay_sha256": "227683b464a98f2d64a6c18a5d1e12d10e7b79230fa6828296af24e9946c004f",
+      "parent_w14_main_sha256": "eaac3378818fb7ac18b552d4c217ab2cdef743f4a8cb84c48d35ab09a5a6354e",
+      "parent_w14_commit": "b1393d1de8872f016adeb2f25008b0d2aee58928",
+      "mesh_intervals": 2,
+      "grid_step": "1/4",
+      "rounding": "CLOSED_NEAREST_COORDINATE_Q_OVER_2",
+      "joint_dual_weight_01": "1/4",
+      "joint_dual_weight_12": "1",
+      "old_step": 2048,
+      "new_step": 2190,
+      "denominator": 65536,
+      "max_retained_paths": 40,
+      "angle_policy": "REUSE_W14_VERIFIED_PATH_ANGLES",
+      "motion_policy": "FOUR_SEGMENTS_FIRST_16_RETAINED_ELSE_TWO",
+      "source_class": "NORMALIZED_ARCLENGTH_ONE_LIPSCHITZ"
+    }
+  ]
+}

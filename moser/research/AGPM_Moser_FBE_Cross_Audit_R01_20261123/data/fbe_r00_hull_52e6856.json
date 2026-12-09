@@ -1,0 +1,21 @@
+{
+  "source_repo":"kakon77777-commits/AGPM",
+  "source_commit":"52e685637cc859ca5f9f4efd7ba26aca8807b7d4",
+  "source_path":"evidence/AGPM_MOSER_FBE_R00_REFERENCE_REPLAY.json",
+  "hull_vertices_exact":[
+    ["-1/2","0/1"],
+    ["-903/2500","-29/400"],
+    ["-1167/5000","-87/625"],
+    ["-743/5000","-141/1000"],
+    ["-57/1000","-713/5000"],
+    ["197/10000","-143/1000"],
+    ["533/2000","-661/5000"],
+    ["4997/10000","-1/5000"],
+    ["1/2","0/1"],
+    ["13/1250","2973/10000"],
+    ["-4497/10000","293/10000"]
+  ],
+  "hull_area_exact":"50485813/200000000",
+  "numerical_area":"0.252399",
+  "source_evidence_status":"NUMERICAL_CANDIDATE"
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "agpm-m10-local-validation-summary-v1",
+  "date": "2026-11-11",
+  "environment": "Linux Python 3.13.5 / Python standard library",
+  "unit_tests_old": 451,
+  "unit_tests_new": 83,
+  "unit_tests_total": 534,
+  "unit_tests_pass": true,
+  "replay_total": 55,
+  "replay_scoped_proofs": 46,
+  "replay_unknown": 9,
+  "checker_independent_of_m10_producer": true,
+  "optimization_reference": {
+    "prefix": "EEE",
+    "baseline_outer_to_inner": [0,1,2],
+    "selected_outer_to_inner": [1,2,0],
+    "baseline_intermediate_rows": 163,
+    "selected_intermediate_rows": 88,
+    "row_reduction": 75,
+    "wall_ms_single_baseline_median_11_repeats": 2.9339,
+    "wall_ms_single_selected_median_11_repeats": 1.5957,
+    "wall_ms_all_plans_median_11_repeats": 13.501,
+    "environment_specific": true,
+    "end_to_end_speedup_claim": false
+  },
+  "rh_proved": false,
+  "grh_proved": false,
+  "lean_formalized": false,
+  "windows_3_14_5_validation": "NOT_RUN_BY_THIS_ASSISTANT",
+  "github_actions_used": false,
+  "git_remote_modified": false,
+  "old_repository_sources_overwritten": false
+}

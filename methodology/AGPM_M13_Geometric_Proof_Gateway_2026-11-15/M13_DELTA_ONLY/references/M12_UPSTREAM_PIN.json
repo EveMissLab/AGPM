@@ -1,0 +1,15 @@
+{
+  "schema": "agpm-m13-m12-upstream-pin-v1",
+  "repository": "kakon77777-commits/AGPM",
+  "source_branch": "feat/agpm-m12-cross-strategy-cost-audit",
+  "source_commit": "6ff0ba20651b8aaa915a9b988ae0753df702f612",
+  "reference_only_not_copied": true,
+  "pinned_files": {
+    "docs/agpm/AGPM_M12_EXECUTABLE_CONTRACT.md": "984c1a39e0ad02865a85cbbe5fca435f3f4be99c9902dec8a2cb59eb2d90a9ef",
+    "src/eml_t2a/agpm/m12_checker.py": "76436ab9d9c8a8b8dd979749021fb119293ceb4fdb818522e88e19ddc66edbf2",
+    "src/eml_t2a/agpm/m12_cost_audit.py": "9ff1125e4ed5bb7c20f402b0f371903eda6ccc6918b5c3362b1fab2b9a3c6b22"
+  },
+  "main_preserved": true,
+  "rh_r20_not_in_m13_parent_branch": true,
+  "agpm_moser_w0_local_not_m13_parent": true
+}

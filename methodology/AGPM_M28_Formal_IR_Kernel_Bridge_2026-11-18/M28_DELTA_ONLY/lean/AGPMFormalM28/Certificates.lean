@@ -1,0 +1,14 @@
+-- Deterministic imports: Lean checks all generated theorem bodies.
+import AGPMFormalM28.Certificates.M26_CROSS_CONJ_0
+import AGPMFormalM28.Certificates.M26_CROSS_CONJ_1
+import AGPMFormalM28.Certificates.M26_CROSS_CONJ_2
+import AGPMFormalM28.Certificates.M26_DISCHARGE_MP_0
+import AGPMFormalM28.Certificates.M26_DISCHARGE_MP_1
+import AGPMFormalM28.Certificates.M26_DISCHARGE_MP_2
+import AGPMFormalM28.Certificates.M26_NATIVE_M25_CONST_FALSE
+import AGPMFormalM28.Certificates.M26_NATIVE_M25_CONST_TRUE_FORALL
+import AGPMFormalM28.Certificates.M26_SCALE_0
+import AGPMFormalM28.Certificates.M26_SCOPED_M25_GE_ZERO_CONDITIONAL
+import AGPMFormalM28.Certificates.M26_SCOPED_M25_LE_ONE_CONDITIONAL
+import AGPMFormalM28.Certificates.M26_SCOPED_M25_LE_ONE_CONDITIONAL_TRUE
+import AGPMFormalM28.Certificates.M26_SCOPED_M25_QUAD_CONDITIONAL

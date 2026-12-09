@@ -1,0 +1,17 @@
+{
+  "environment_python": "3.13.5",
+  "github_actions_used": false,
+  "lean_formal_proof": false,
+  "m4_new_test_count": 47,
+  "m4_replay_checked": 26,
+  "modified_remote": false,
+  "prior_m0_m3_test_count": 95,
+  "project": "AGPM",
+  "randomized_micro_box_cases": 220,
+  "rational_sample_checks_per_case": 5,
+  "real_windows_tested_here": false,
+  "riemann_conjecture_claim": false,
+  "source_repo_branch": "feat/agpm-m3-microcell-intersections",
+  "total_tests_passed": 142,
+  "version": "M4 v0.1 / 2026-11-11"
+}

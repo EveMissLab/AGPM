@@ -1,0 +1,1 @@
+{"atoms":[{"a":["0"],"b":["-1","0","1"],"c":["1"],"relation":"="}],"domain":{"x":{"lower":"1","lower_closed":false,"upper":"2","upper_closed":false},"y":{"lower":null,"lower_closed":false,"upper":null,"upper_closed":false}},"formula":{"atom":0},"quantifier":"EXISTS","schema":"agpm-m18-quadratic-fiber-source-v1","source_id":"CIRCLE_X_BOUND_OPEN","variables":["x","y"]}

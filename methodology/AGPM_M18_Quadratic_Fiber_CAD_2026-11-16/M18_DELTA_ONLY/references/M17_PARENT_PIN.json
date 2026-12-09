@@ -1,0 +1,20 @@
+{
+  "parent_branch": "feat/agpm-m17-algebraic-section-cad",
+  "pinned": {
+    "AGPM_M17_Algebraic_Section_CAD_2026-11-16/M17_DELTA_ONLY/evidence/M17_M15_BRIDGE_RECEIPTS.json": "f7a687badccaaf6dbe9937333a49d8b8b9a5abd2970378ec52aa1de9263241dc",
+    "AGPM_M17_Algebraic_Section_CAD_2026-11-16/M17_DELTA_ONLY/evidence/M17_REFERENCE_RECEIPTS.json": "ec4b3332944aaf88a0e2caf74ecd87d6770fed7483f03719e2be361b00923ef8",
+    "AGPM_M17_Algebraic_Section_CAD_2026-11-16/M17_DELTA_ONLY/scripts/check_independent.py": "985e0f5799476dd50fa12c90308b9c7c38fa06dc995c8157c131b68f85508015",
+    "AGPM_M17_Algebraic_Section_CAD_2026-11-16/M17_DELTA_ONLY/src/agpm_m17/_m16_checker_ref.py": "d30b6812edbb11781a843c26c26a0f6c27edf09e4e75f685dcf062d6d589e435",
+    "AGPM_M17_Algebraic_Section_CAD_2026-11-16/M17_DELTA_ONLY/src/agpm_m17/independent_checker.py": "f3b9a118c44886572234c6b0b9e0fc005bb7cb37d1e2feadd304d866565af089",
+    "AGPM_M17_Algebraic_Section_CAD_2026-11-16/M17_DELTA_ONLY/src/agpm_m17/m15_bridge_checker.py": "4f4224203acf832a77a6c18bdf5d6bcd632cdabf4962adb7ccdf064b00310cf0",
+    "AGPM_M17_Algebraic_Section_CAD_2026-11-16/M17_DELTA_ONLY/src/agpm_m17/producer.py": "92eb79b73de5fec57f55c8dba08699aaefc691cd3b166d34ca11455756a5c9ac",
+    "AGPM_M17_Algebraic_Section_CAD_2026-11-16/M17_DELTA_ONLY/tests/test_m17_algebraic_sections.py": "124a27a3f509ba6b01df9fc9194bac860df15df9d74498244aa798bff8d9d06c",
+    "AGPM_M17_Algebraic_Section_CAD_2026-11-16/SHA256_MANIFEST.json": "eeaae66a37186a4e0b90228e93338c5b55263fe048d677099f8833e386084428",
+    "AGPM_M17_Algebraic_Section_CAD_2026-11-16/verify_release.py": "6c42a316927eccbeb270561281e366104ad416d3f2ef769255fb0783c5f7cbdd"
+  },
+  "policy": "ADD_ONLY_NO_MAIN_MOSER_RH_BSD_MUTATION",
+  "repository": "kakon77777-commits/AGPM",
+  "schema": "agpm-m18-m17-parent-sha256-v1",
+  "upstream_commit": "d8072d78fc42c246f0e6783a4375d5195cbba778",
+  "vendored_lowlevel_sha256": "d30b6812edbb11781a843c26c26a0f6c27edf09e4e75f685dcf062d6d589e435"
+}

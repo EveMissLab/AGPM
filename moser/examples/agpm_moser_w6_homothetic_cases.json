@@ -1,0 +1,149 @@
+{
+  "schema": "agpm-moser-w6-examples-v1",
+  "cases": [
+    {
+      "id": "complete_se2_dyadic_threshold",
+      "base_w5_source": {
+        "id": "complete_se2_rational_octagon",
+        "container_polygon": [
+          [
+            "-9/8",
+            "-29/32"
+          ],
+          [
+            "9/8",
+            "-29/32"
+          ],
+          [
+            "37/32",
+            "-7/8"
+          ],
+          [
+            "37/32",
+            "7/8"
+          ],
+          [
+            "9/8",
+            "29/32"
+          ],
+          [
+            "-9/8",
+            "29/32"
+          ],
+          [
+            "-37/32",
+            "7/8"
+          ],
+          [
+            "-37/32",
+            "-7/8"
+          ]
+        ],
+        "mesh_intervals": 2,
+        "grid_step": "1/4",
+        "path_budget": 2000,
+        "curve_class": "NORMALIZED_ARCLENGTH_ONE_LIPSCHITZ",
+        "tube_metric": "EUCLIDEAN_SUP_BOUNDED_BY_LINF_HALFSPACE_MARGIN",
+        "orientation_policy": "SE2_ONLY",
+        "angle_cells": [
+          {
+            "half_angle_center": "0",
+            "half_angle_radius": "1/2048",
+            "handedness": 1
+          },
+          {
+            "half_angle_center": "1",
+            "half_angle_radius": "1/2048",
+            "handedness": 1
+          },
+          {
+            "half_angle_center": "-3/4",
+            "half_angle_radius": "1/2048",
+            "handedness": 1
+          },
+          {
+            "half_angle_center": "3/4",
+            "half_angle_radius": "1/2048",
+            "handedness": 1
+          }
+        ]
+      },
+      "scale_denominator": 1024,
+      "lower_numerator": 960,
+      "upper_numerator": 1024,
+      "max_bisections": 6
+    },
+    {
+      "id": "bounded_three_step_improvement",
+      "base_w5_source": {
+        "id": "complete_se2_rational_octagon",
+        "container_polygon": [
+          [
+            "-9/8",
+            "-29/32"
+          ],
+          [
+            "9/8",
+            "-29/32"
+          ],
+          [
+            "37/32",
+            "-7/8"
+          ],
+          [
+            "37/32",
+            "7/8"
+          ],
+          [
+            "9/8",
+            "29/32"
+          ],
+          [
+            "-9/8",
+            "29/32"
+          ],
+          [
+            "-37/32",
+            "7/8"
+          ],
+          [
+            "-37/32",
+            "-7/8"
+          ]
+        ],
+        "mesh_intervals": 2,
+        "grid_step": "1/4",
+        "path_budget": 2000,
+        "curve_class": "NORMALIZED_ARCLENGTH_ONE_LIPSCHITZ",
+        "tube_metric": "EUCLIDEAN_SUP_BOUNDED_BY_LINF_HALFSPACE_MARGIN",
+        "orientation_policy": "SE2_ONLY",
+        "angle_cells": [
+          {
+            "half_angle_center": "0",
+            "half_angle_radius": "1/2048",
+            "handedness": 1
+          },
+          {
+            "half_angle_center": "1",
+            "half_angle_radius": "1/2048",
+            "handedness": 1
+          },
+          {
+            "half_angle_center": "-3/4",
+            "half_angle_radius": "1/2048",
+            "handedness": 1
+          },
+          {
+            "half_angle_center": "3/4",
+            "half_angle_radius": "1/2048",
+            "handedness": 1
+          }
+        ]
+      },
+      "scale_denominator": 1024,
+      "lower_numerator": 960,
+      "upper_numerator": 1024,
+      "max_bisections": 3
+    }
+  ]
+}

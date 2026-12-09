@@ -1,0 +1,7 @@
+name = "AGPMFormalM28"
+version = "0.1.0"
+defaultTargets = ["AGPMFormalM28"]
+
+[[lean_lib]]
+name = "AGPMFormalM28"
+roots = ["AGPMFormalM28"]

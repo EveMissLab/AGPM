@@ -1,0 +1,380 @@
+{
+  "entries": [
+    {
+      "bytes": 1232,
+      "path": "M16_DELTA_ONLY/docs/DOMAIN_INVENTORY_AND_LIMITS.md",
+      "sha256": "62881bb6164734b387fd8ab0a8007aecbc56a33b01b1992e76b64a01c46b86d2"
+    },
+    {
+      "bytes": 7269,
+      "path": "M16_DELTA_ONLY/docs/M16_EXECUTABLE_CONTRACT.md",
+      "sha256": "b99d7c2d430b6ef876819c44b338cc269e24224f0ee8de66f6650b2b883a287e"
+    },
+    {
+      "bytes": 3918,
+      "path": "M16_DELTA_ONLY/evidence/M16_CASE_INDEX.json",
+      "sha256": "69f6dba99e091336ac9df5a09f1e61635570507c3a3682fa047058007e18b463"
+    },
+    {
+      "bytes": 24314,
+      "path": "M16_DELTA_ONLY/evidence/M16_M15_BRIDGE_RECEIPTS.json",
+      "sha256": "67d001a0359dbd6366d420669ed014fc311d4ba779ac8370d92cd0e74c193370"
+    },
+    {
+      "bytes": 1393,
+      "path": "M16_DELTA_ONLY/evidence/M16_PRELOCAL_VALIDATION.json",
+      "sha256": "8495127e814c4c31ac308aae1b742eebe7bb78e064c537e9f81e95dda0b10541"
+    },
+    {
+      "bytes": 318,
+      "path": "M16_DELTA_ONLY/evidence/M16_RANDOM_STRESS.json",
+      "sha256": "5f66ca3058a470b3133916f1270baf1a2e6d525657b57996a9abce21a64714fe"
+    },
+    {
+      "bytes": 93414,
+      "path": "M16_DELTA_ONLY/evidence/M16_REFERENCE_RECEIPTS.json",
+      "sha256": "7365634683384c32a772d06a6222eef4ae033b797a4aa5b3341f2b1e84048aa3"
+    },
+    {
+      "bytes": 5255,
+      "path": "M16_DELTA_ONLY/evidence/M16_SYMPY_OPTIONAL_AUDIT.json",
+      "sha256": "712a5269d9a9044eb111332fee2c4c0ecf18d3b4fc3ab1082a82fa6e91505c1d"
+    },
+    {
+      "bytes": 6418,
+      "path": "M16_DELTA_ONLY/evidence/M16_UNIT_TEST_LOG.txt",
+      "sha256": "ac3b527dbecd8e73d50719e40a42f8fed7659e486db95a89f8f618404ba0cd98"
+    },
+    {
+      "bytes": 427,
+      "path": "M16_DELTA_ONLY/fixtures/all_or_negation.json",
+      "sha256": "da5a438647a1faf3977d806a97f34497e09a5155f04ba025c4ac5794f2f3fb1a"
+    },
+    {
+      "bytes": 362,
+      "path": "M16_DELTA_ONLY/fixtures/bilinear_positive_exists.json",
+      "sha256": "09f52418e54b6223c287980b2a27890570ef07fc766778c8f16cdbfb1198c198"
+    },
+    {
+      "bytes": 362,
+      "path": "M16_DELTA_ONLY/fixtures/bilinear_positive_forall.json",
+      "sha256": "24ed708136eaf6f139b6383e97504c819b5baed175d539518d620d703cb2cccc"
+    },
+    {
+      "bytes": 425,
+      "path": "M16_DELTA_ONLY/fixtures/bounded_parabola_band.json",
+      "sha256": "e667924b3d59771682174f61b43883be9d3d9b969f4ee2e17ba6cea951266d95"
+    },
+    {
+      "bytes": 352,
+      "path": "M16_DELTA_ONLY/fixtures/bounded_universal_false.json",
+      "sha256": "26845a812014cdbd3009414579acc5513d00448572bde3a760e2b951f6ba5a7c"
+    },
+    {
+      "bytes": 359,
+      "path": "M16_DELTA_ONLY/fixtures/bounded_universal_true.json",
+      "sha256": "e5d826cb2f7f946316d0fbe33dc05fb4cafa08cd00262bf72a8872813734a69d"
+    },
+    {
+      "bytes": 357,
+      "path": "M16_DELTA_ONLY/fixtures/closed_x_includes_zero.json",
+      "sha256": "c969a91cf0e3e25ba13ad1c591fecb816205b3e69009de2170b9c12403793b90"
+    },
+    {
+      "bytes": 353,
+      "path": "M16_DELTA_ONLY/fixtures/closed_y_includes_zero.json",
+      "sha256": "0838ca8c4d6a29be24801a37c889cf48e5bc40ba1716466c5fce4a02bf82ebdb"
+    },
+    {
+      "bytes": 356,
+      "path": "M16_DELTA_ONLY/fixtures/half_open_x_left.json",
+      "sha256": "f121ae0bd490b58bd1537bebec3a822264ffa110918ea1862d140ef76063e898"
+    },
+    {
+      "bytes": 421,
+      "path": "M16_DELTA_ONLY/fixtures/identical_resultant.json",
+      "sha256": "743fa53cd7fa092eef283c1b0be318cc40c793f65247b9d04080ec35747814c3"
+    },
+    {
+      "bytes": 422,
+      "path": "M16_DELTA_ONLY/fixtures/irrational_pair_cross.json",
+      "sha256": "9f7861dc57428588b135a3f5f0e6e6eb96c9ebf0e0c9a536b44ae3d7120bc0fd"
+    },
+    {
+      "bytes": 365,
+      "path": "M16_DELTA_ONLY/fixtures/irrational_y_intercept.json",
+      "sha256": "b7560aa525bdb3d4d440eee03dcfbef2f270cdb94fd0cc6e42030b2633006d5a"
+    },
+    {
+      "bytes": 368,
+      "path": "M16_DELTA_ONLY/fixtures/negated_tautology.json",
+      "sha256": "3cb0651979594c0e225d26f2eb0451646678c1eba5733fab4b2c93e1741a0e29"
+    },
+    {
+      "bytes": 363,
+      "path": "M16_DELTA_ONLY/fixtures/negative_square_empty.json",
+      "sha256": "695cc7706cdf724de47a573b099ec745222b481ae8b1474fd3c88ca479453e66"
+    },
+    {
+      "bytes": 427,
+      "path": "M16_DELTA_ONLY/fixtures/no_real_pair_intersection.json",
+      "sha256": "07ec3ff5e2f30ee50c4630fa7870e66fa3d8f904d37b500bdfd93d88515b91ff"
+    },
+    {
+      "bytes": 422,
+      "path": "M16_DELTA_ONLY/fixtures/no_x_zero_with_xy_one.json",
+      "sha256": "f97e85c60a48883f8807673eca56d2fd77b21cd1e2d8965feccd466665647eca"
+    },
+    {
+      "bytes": 422,
+      "path": "M16_DELTA_ONLY/fixtures/nonnullified_x_section.json",
+      "sha256": "a673fb22ebdb2a87394e8fe555d16c1eb2a77b2021eece4041c5a130093bf316"
+    },
+    {
+      "bytes": 361,
+      "path": "M16_DELTA_ONLY/fixtures/nonrational_x_zero.json",
+      "sha256": "5f5d3c9e12152011667eba8ea7f944955625814e183945fa813305780d642f21"
+    },
+    {
+      "bytes": 421,
+      "path": "M16_DELTA_ONLY/fixtures/nonzero_x_and_x_zero.json",
+      "sha256": "1810c5871716144c584180f8bdb05b1f767693781bd3dd8f61b784c7b7711814"
+    },
+    {
+      "bytes": 423,
+      "path": "M16_DELTA_ONLY/fixtures/nullified_x_section.json",
+      "sha256": "1970a8c89e8d3e296eb4b2cba115c86a2a284e664453edbc7f0fdb202cb5da85"
+    },
+    {
+      "bytes": 356,
+      "path": "M16_DELTA_ONLY/fixtures/open_x_excludes_zero.json",
+      "sha256": "17c70735f131dd9f3f4b9e684c3b2ed1894dc3edf825202a316322d8185b8593"
+    },
+    {
+      "bytes": 352,
+      "path": "M16_DELTA_ONLY/fixtures/open_y_excludes_zero.json",
+      "sha256": "44526ec96786ed9cdb3ed1f843a0b1687ebab31b6f5383e9229a17e70e8d75a0"
+    },
+    {
+      "bytes": 434,
+      "path": "M16_DELTA_ONLY/fixtures/parabola_equality_band.json",
+      "sha256": "a6d87a34a1d0f985b8a5b10aaf512b55eab9a980633e5d8d545163855011ccc7"
+    },
+    {
+      "bytes": 358,
+      "path": "M16_DELTA_ONLY/fixtures/parabola_exists.json",
+      "sha256": "b073590a4553c7d2d2cee7c15b48c3ec09bbecaf8ab92e32cf2e332a28415128"
+    },
+    {
+      "bytes": 358,
+      "path": "M16_DELTA_ONLY/fixtures/parabola_forall.json",
+      "sha256": "ce5b526f4e2343f102193a4cb56f3c23c96ac45cf4f2a21394caedcd12f44d1e"
+    },
+    {
+      "bytes": 437,
+      "path": "M16_DELTA_ONLY/fixtures/parabola_separated_bands.json",
+      "sha256": "1d72f2250f01cea6e4071802a3f45a0e5704e41272a04a37345dd7c58f38a79b"
+    },
+    {
+      "bytes": 440,
+      "path": "M16_DELTA_ONLY/fixtures/parabola_strict_contradiction.json",
+      "sha256": "4e1708c38887849da683b8f2de834523d9f1b1a3e2723e218f2327574d0520f9"
+    },
+    {
+      "bytes": 435,
+      "path": "M16_DELTA_ONLY/fixtures/quadratic_linear_intersection.json",
+      "sha256": "528d5795e93fbcc2b12a1717b6635c299df63c4ec0ca0e2c9c5304f866737342"
+    },
+    {
+      "bytes": 428,
+      "path": "M16_DELTA_ONLY/fixtures/rational_curve_cross.json",
+      "sha256": "6f0dd4ad35bda1d2d92d3878f056db29683e302984e8ee23568ae65152bd9f74"
+    },
+    {
+      "bytes": 432,
+      "path": "M16_DELTA_ONLY/fixtures/rational_curve_cross_all.json",
+      "sha256": "d06252a022c58b7010f91d36a0564e408cdaeb28f0cce9d987e36f79c2412e71"
+    },
+    {
+      "bytes": 435,
+      "path": "M16_DELTA_ONLY/fixtures/rational_parabolic_gap.json",
+      "sha256": "f62077cc443b69f1e15e54b220803d4c25c51088c29dad9bfa0c2faac1a5ee37"
+    },
+    {
+      "bytes": 438,
+      "path": "M16_DELTA_ONLY/fixtures/rational_parabolic_overlap.json",
+      "sha256": "5827d703a5ecaa413d91fd9530a31e300578125c110e8bd43b27907781a3feb4"
+    },
+    {
+      "bytes": 474,
+      "path": "M16_DELTA_ONLY/fixtures/triple_curve_intersection.json",
+      "sha256": "e0bd57c7f1e45e21cc17ae7382ddf3b29e4f56d87ffc54f77b7c5d8ee90117be"
+    },
+    {
+      "bytes": 361,
+      "path": "M16_DELTA_ONLY/fixtures/x2_plus_1_negative.json",
+      "sha256": "048512b5aa90381dc38bfb59fd59105777408b411414e8039771e3e356e571c3"
+    },
+    {
+      "bytes": 360,
+      "path": "M16_DELTA_ONLY/fixtures/x2_plus_1_positive.json",
+      "sha256": "f3c4b1266be8f450c105765d6e93bfbad5c9b126174c2a8aa9e4b416d21d479b"
+    },
+    {
+      "bytes": 420,
+      "path": "M16_DELTA_ONLY/fixtures/x_split_half_line.json",
+      "sha256": "cd9fc9d5bc320d34b55b3186b0e1c56c4a11f453035647d5a7c7b0fcad584e0a"
+    },
+    {
+      "bytes": 418,
+      "path": "M16_DELTA_ONLY/fixtures/x_split_narrow.json",
+      "sha256": "a8d6d48c5c4f6368f33a4eed29fa80d1264846775728d5332ba7af5241db6a27"
+    },
+    {
+      "bytes": 367,
+      "path": "M16_DELTA_ONLY/fixtures/x_square_plus_two_forall.json",
+      "sha256": "e57aeef7c87ea595bf30b7975ec4b0758e54285d1e45bdf753dbbefa5c01c56c"
+    },
+    {
+      "bytes": 350,
+      "path": "M16_DELTA_ONLY/fixtures/xy_zero_axes.json",
+      "sha256": "1918265c3d933793ee6d815c9330e5a259603c2ebab8640a78ea650cbb0a6ab3"
+    },
+    {
+      "bytes": 345,
+      "path": "M16_DELTA_ONLY/fixtures/y_closed_upper.json",
+      "sha256": "1186725b077e425edc7dcab7f2efbbe6531d81f42fcc24b65e591619d75a802e"
+    },
+    {
+      "bytes": 414,
+      "path": "M16_DELTA_ONLY/fixtures/y_conflict_at_zero.json",
+      "sha256": "1e89aa05f791eac410404aa3b319a3adaafda209b8197d5f62d6a70265393da3"
+    },
+    {
+      "bytes": 349,
+      "path": "M16_DELTA_ONLY/fixtures/y_half_open_upper.json",
+      "sha256": "750824aa3d01dcd8f7f6a3061dbb7ea2cd40e3ac9cb826b8d2cb222dcb788e39"
+    },
+    {
+      "bytes": 352,
+      "path": "M16_DELTA_ONLY/fixtures/zero_always_false.json",
+      "sha256": "ea0c577a83314b06f252433dcac191445b580906ff028f77093784277f48c551"
+    },
+    {
+      "bytes": 350,
+      "path": "M16_DELTA_ONLY/fixtures/zero_always_true.json",
+      "sha256": "1854bec83422bf66cf7a1097d45bc5d8b7dc96e8e43c480222768b8809d3b512"
+    },
+    {
+      "bytes": 20725,
+      "path": "M16_DELTA_ONLY/paper/AGPM_M16_二維垂直仿射胞分解與完整符號證書_正式UTF8.md",
+      "sha256": "b1d8ba5539524d0f0c5638489970a58cd1fc4b6dd0ce93fe2ab25199743bee40"
+    },
+    {
+      "bytes": 1638,
+      "path": "M16_DELTA_ONLY/references/M15_PARENT_PIN.json",
+      "sha256": "25b5f7a0541401d720aebd74e57c5af3e05a80e5eaf39530d3081acb4a838ba7"
+    },
+    {
+      "bytes": 6452,
+      "path": "M16_DELTA_ONLY/scripts/build_fixtures.py",
+      "sha256": "e3d95c5e61575a3fc3a79db4fae42128444d4894d0cee1aa57c9c0fe7ee56963"
+    },
+    {
+      "bytes": 1398,
+      "path": "M16_DELTA_ONLY/scripts/build_m15_bridge.py",
+      "sha256": "e7a0820e9a40a6d28e67a5f801d5edab52eb819e293a143c6d8b6dba1e1ab6a0"
+    },
+    {
+      "bytes": 1687,
+      "path": "M16_DELTA_ONLY/scripts/check_determinism.py",
+      "sha256": "3278a1c8d3d2353ce594198fa7940a1911809f3a15edf7aa55689f35c1149785"
+    },
+    {
+      "bytes": 1072,
+      "path": "M16_DELTA_ONLY/scripts/check_independent.py",
+      "sha256": "131fb69c0500b7c0bcb8e5d2d66110bdddc6f63207b0add98962c2750459b717"
+    },
+    {
+      "bytes": 1041,
+      "path": "M16_DELTA_ONLY/scripts/check_m15_bridge.py",
+      "sha256": "1f065479111c133bddd87852c598d0875459ad22b3cab22e5893701769e33067"
+    },
+    {
+      "bytes": 1988,
+      "path": "M16_DELTA_ONLY/scripts/optional_sympy_audit.py",
+      "sha256": "748b6e0612ba8f49393b2f1da3f8491a2687f9480230365107601c52c431a560"
+    },
+    {
+      "bytes": 4099,
+      "path": "M16_DELTA_ONLY/scripts/run_local_validation.ps1",
+      "sha256": "01f0fd247bd04502d0ed6e454d104da1361ee916f8fa213aab8643f4428562c2"
+    },
+    {
+      "bytes": 916,
+      "path": "M16_DELTA_ONLY/scripts/run_m16.py",
+      "sha256": "608d115876c6ff73d35b4ac07c2308afb61d1201f0fb5f33ebc7d733ae179203"
+    },
+    {
+      "bytes": 2773,
+      "path": "M16_DELTA_ONLY/scripts/stress_falsification.py",
+      "sha256": "34c42ea58306919a77dd2116b66650fecc61e4807dfa8e58242847c78a51ee18"
+    },
+    {
+      "bytes": 1815,
+      "path": "M16_DELTA_ONLY/scripts/verify_parent.py",
+      "sha256": "30c302d411484560c40861e2657341edf64f593e4270948339179a5e229f8e08"
+    },
+    {
+      "bytes": 71,
+      "path": "M16_DELTA_ONLY/src/agpm_m16/__init__.py",
+      "sha256": "ee43a6b47f50a1f1ce97bb3b4372fe31cc7334e4ab72d7ab7def953ab7e8bc4f"
+    },
+    {
+      "bytes": 13074,
+      "path": "M16_DELTA_ONLY/src/agpm_m16/independent_checker.py",
+      "sha256": "d30b6812edbb11781a843c26c26a0f6c27edf09e4e75f685dcf062d6d589e435"
+    },
+    {
+      "bytes": 799,
+      "path": "M16_DELTA_ONLY/src/agpm_m16/m15_adapter.py",
+      "sha256": "5da8a88e6a8c5b14164955536d8fe85ae4f4419af8c822e17a5d54728eaa65a7"
+    },
+    {
+      "bytes": 1999,
+      "path": "M16_DELTA_ONLY/src/agpm_m16/m15_bridge_checker.py",
+      "sha256": "0f1aee79a02338212b9fde79d031ba01de401135e0e4644a148585881da7680f"
+    },
+    {
+      "bytes": 11307,
+      "path": "M16_DELTA_ONLY/src/agpm_m16/producer.py",
+      "sha256": "7eac54dbeb4d5dbfcc1b899d900fdf32670391330baf3f1c2dfa2600cc6fcaf2"
+    },
+    {
+      "bytes": 14291,
+      "path": "M16_DELTA_ONLY/tests/test_m16_vertical_cad.py",
+      "sha256": "5911cc049b9696dc8d54c04a7433d92d56a87c6e9e029221d0d589ea88cb69d7"
+    },
+    {
+      "bytes": 3389,
+      "path": "README.md",
+      "sha256": "b44c75335e5b01c69d4accef3b5253c294b8d56319b8427f675be339f177fd15"
+    },
+    {
+      "bytes": 3324,
+      "path": "verify_release.py",
+      "sha256": "176bb494f06a651b1c8662e079187baf85eb99d7640e6675380cce659ad5e729"
+    }
+  ],
+  "parent_commit": "cc696fda121b3dd6aa5a0e0fcb7b703eebb1908c",
+  "schema": "agpm-m16-add-only-sha256-v1",
+  "scope_guards": {
+    "bsd_proved": false,
+    "full_bivariate_cad": false,
+    "general_multivariate_qe": false,
+    "grh_proved": false,
+    "lean_coq_checked": false,
+    "rh_proved": false
+  },
+  "upstream_repository": "kakon77777-commits/AGPM"
+}

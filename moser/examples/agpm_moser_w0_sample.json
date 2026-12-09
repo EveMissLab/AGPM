@@ -1,0 +1,35 @@
+{
+  "polygon": [["0", "0"], ["1", "0"], ["1", "1"], ["0", "1"]],
+  "cases": [
+    {
+      "id": "straight_horizontal",
+      "polyline": [["0", "0"], ["1", "0"]],
+      "lengths": ["1"],
+      "motion": {"cos": "1", "sin": "0", "tx": "0", "ty": "0", "handedness": 1}
+    },
+    {
+      "id": "l_bend",
+      "polyline": [["0", "0"], ["3/5", "0"], ["3/5", "2/5"]],
+      "lengths": ["3/5", "2/5"],
+      "motion": {"cos": "1", "sin": "0", "tx": "0", "ty": "0", "handedness": 1}
+    },
+    {
+      "id": "pythagorean_diagonal",
+      "polyline": [["0", "0"], ["3/5", "4/5"]],
+      "lengths": ["1"],
+      "motion": {"cos": "1", "sin": "0", "tx": "0", "ty": "0", "handedness": 1}
+    },
+    {
+      "id": "reflected_bend",
+      "polyline": [["0", "0"], ["3/5", "0"], ["3/5", "2/5"]],
+      "lengths": ["3/5", "2/5"],
+      "motion": {"cos": "1", "sin": "0", "tx": "0", "ty": "2/5", "handedness": -1}
+    },
+    {
+      "id": "rotated_vertical",
+      "polyline": [["0", "0"], ["1", "0"]],
+      "lengths": ["1"],
+      "motion": {"cos": "0", "sin": "1", "tx": "0", "ty": "0", "handedness": 1}
+    }
+  ]
+}

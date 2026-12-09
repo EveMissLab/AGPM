@@ -1,0 +1,1041 @@
+{
+  "cases": {
+    "axis_positive_x": {
+      "certificate": {
+        "cells": [
+          {
+            "angular_index": 0,
+            "angular_level": 2,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "0",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 1
+          }
+        ],
+        "claim": "WITNESS_PROVED",
+        "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+        "indices": [],
+        "inner_transport": {
+          "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "new_boundary_point_witness": false
+        },
+        "mode": "JOINT_WITNESS",
+        "pi_terms": 12,
+        "point": [
+          "4",
+          "0"
+        ],
+        "rule": "SOURCE_POINT_ALL_CELLS",
+        "schema": "agpm-m3-rational-microcell-v1",
+        "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+        "weights": null
+      },
+      "checker_verdict": "ACCEPTED_M3_WITNESS_PROVED"
+    },
+    "axis_positive_y": {
+      "certificate": {
+        "cells": [
+          {
+            "angular_index": 1,
+            "angular_level": 2,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "0",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 1
+          }
+        ],
+        "claim": "WITNESS_PROVED",
+        "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+        "indices": [],
+        "inner_transport": {
+          "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "new_boundary_point_witness": false
+        },
+        "mode": "JOINT_WITNESS",
+        "pi_terms": 12,
+        "point": [
+          "0",
+          "4"
+        ],
+        "rule": "SOURCE_POINT_ALL_CELLS",
+        "schema": "agpm-m3-rational-microcell-v1",
+        "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+        "weights": null
+      },
+      "checker_verdict": "ACCEPTED_M3_WITNESS_PROVED"
+    },
+    "center_excluded_from_micro_empty": {
+      "certificate": {
+        "cells": [
+          {
+            "center": [
+              "0",
+              "0"
+            ],
+            "kind": "CENTER_POINT"
+          },
+          {
+            "angular_index": 0,
+            "angular_level": 0,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "0",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 0
+          }
+        ],
+        "claim": "EMPTY_PROVED",
+        "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+        "indices": [
+          0,
+          1
+        ],
+        "inner_transport": {
+          "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "new_boundary_point_witness": false
+        },
+        "mode": "JOINT_EMPTY",
+        "pi_terms": 12,
+        "point": null,
+        "rule": "CENTER_EXCLUDED_FROM_MICRO",
+        "schema": "agpm-m3-rational-microcell-v1",
+        "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+        "weights": null
+      },
+      "checker_verdict": "ACCEPTED_M3_EMPTY_PROVED"
+    },
+    "center_not_micro": {
+      "certificate": {
+        "cells": [
+          {
+            "angular_index": 0,
+            "angular_level": 0,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "0",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 0
+          }
+        ],
+        "claim": "POINT_REJECTED",
+        "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+        "indices": [],
+        "inner_transport": {
+          "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "new_boundary_point_witness": false
+        },
+        "mode": "JOINT_WITNESS",
+        "pi_terms": 12,
+        "point": [
+          "0",
+          "0"
+        ],
+        "rule": "SOURCE_POINT_ALL_CELLS",
+        "schema": "agpm-m3-rational-microcell-v1",
+        "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+        "weights": null
+      },
+      "checker_verdict": "REJECTED_POINT_AS_NONWITNESS"
+    },
+    "center_only_witness": {
+      "certificate": {
+        "cells": [
+          {
+            "center": [
+              "0",
+              "0"
+            ],
+            "kind": "CENTER_POINT"
+          }
+        ],
+        "claim": "WITNESS_PROVED",
+        "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+        "indices": [],
+        "inner_transport": {
+          "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "new_boundary_point_witness": false
+        },
+        "mode": "JOINT_WITNESS",
+        "pi_terms": 12,
+        "point": [
+          "0",
+          "0"
+        ],
+        "rule": "SOURCE_POINT_ALL_CELLS",
+        "schema": "agpm-m3-rational-microcell-v1",
+        "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+        "weights": null
+      },
+      "checker_verdict": "ACCEPTED_M3_WITNESS_PROVED"
+    },
+    "center_outside_offset_micro_empty": {
+      "certificate": {
+        "cells": [
+          {
+            "center": [
+              "0",
+              "0"
+            ],
+            "kind": "CENTER_POINT"
+          },
+          {
+            "angular_index": 0,
+            "angular_level": 0,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "10",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 0
+          }
+        ],
+        "claim": "EMPTY_PROVED",
+        "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+        "indices": [
+          0,
+          1
+        ],
+        "inner_transport": {
+          "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "new_boundary_point_witness": false
+        },
+        "mode": "JOINT_EMPTY",
+        "pi_terms": 12,
+        "point": null,
+        "rule": "CENTER_OUTSIDE_OTHER_CELL",
+        "schema": "agpm-m3-rational-microcell-v1",
+        "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+        "weights": null
+      },
+      "checker_verdict": "ACCEPTED_M3_EMPTY_PROVED"
+    },
+    "concentric_half_open_touch_empty": {
+      "certificate": {
+        "cells": [
+          {
+            "angular_index": 0,
+            "angular_level": 0,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "0",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 1,
+            "shell": 1
+          },
+          {
+            "angular_index": 0,
+            "angular_level": 0,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "0",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 1,
+            "radial_level": 1,
+            "shell": 1
+          }
+        ],
+        "claim": "EMPTY_PROVED",
+        "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+        "indices": [
+          0,
+          1
+        ],
+        "inner_transport": {
+          "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "new_boundary_point_witness": false
+        },
+        "mode": "JOINT_EMPTY",
+        "pi_terms": 12,
+        "point": null,
+        "rule": "CONCENTRIC_RADIAL_DISJOINT",
+        "schema": "agpm-m3-rational-microcell-v1",
+        "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+        "weights": null
+      },
+      "checker_verdict": "ACCEPTED_M3_EMPTY_PROVED"
+    },
+    "concentric_sector_empty": {
+      "certificate": {
+        "cells": [
+          {
+            "angular_index": 0,
+            "angular_level": 2,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "0",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 1
+          },
+          {
+            "angular_index": 1,
+            "angular_level": 2,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "0",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 1
+          }
+        ],
+        "claim": "EMPTY_PROVED",
+        "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+        "indices": [
+          0,
+          1
+        ],
+        "inner_transport": {
+          "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "new_boundary_point_witness": false
+        },
+        "mode": "JOINT_EMPTY",
+        "pi_terms": 12,
+        "point": null,
+        "rule": "CONCENTRIC_SECTORS_DISJOINT",
+        "schema": "agpm-m3-rational-microcell-v1",
+        "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+        "weights": null
+      },
+      "checker_verdict": "ACCEPTED_M3_EMPTY_PROVED"
+    },
+    "different_centers_exact_points_empty": {
+      "certificate": {
+        "cells": [
+          {
+            "center": [
+              "0",
+              "0"
+            ],
+            "kind": "CENTER_POINT"
+          },
+          {
+            "center": [
+              "1",
+              "0"
+            ],
+            "kind": "CENTER_POINT"
+          }
+        ],
+        "claim": "EMPTY_PROVED",
+        "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+        "indices": [
+          0,
+          1
+        ],
+        "inner_transport": {
+          "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "new_boundary_point_witness": false
+        },
+        "mode": "JOINT_EMPTY",
+        "pi_terms": 12,
+        "point": null,
+        "rule": "DIFFERENT_CENTER_POINTS",
+        "schema": "agpm-m3-rational-microcell-v1",
+        "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+        "weights": null
+      },
+      "checker_verdict": "ACCEPTED_M3_EMPTY_PROVED"
+    },
+    "inner_offset_gap_empty": {
+      "certificate": {
+        "cells": [
+          {
+            "angular_index": 0,
+            "angular_level": 0,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "0",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 0
+          },
+          {
+            "angular_index": 0,
+            "angular_level": 0,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "1",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 2
+          }
+        ],
+        "claim": "EMPTY_PROVED",
+        "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+        "indices": [
+          0,
+          1
+        ],
+        "inner_transport": {
+          "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "new_boundary_point_witness": false
+        },
+        "mode": "JOINT_EMPTY",
+        "pi_terms": 12,
+        "point": null,
+        "rule": "NESTED_RADIUS_DISJOINT",
+        "schema": "agpm-m3-rational-microcell-v1",
+        "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+        "weights": null
+      },
+      "checker_verdict": "ACCEPTED_M3_EMPTY_PROVED"
+    },
+    "micro_radial_not_member": {
+      "certificate": {
+        "cells": [
+          {
+            "angular_index": 0,
+            "angular_level": 0,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "0",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 1,
+            "radial_level": 2,
+            "shell": 1
+          }
+        ],
+        "claim": "POINT_REJECTED",
+        "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+        "indices": [],
+        "inner_transport": {
+          "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "new_boundary_point_witness": false
+        },
+        "mode": "JOINT_WITNESS",
+        "pi_terms": 12,
+        "point": [
+          "5",
+          "0"
+        ],
+        "rule": "SOURCE_POINT_ALL_CELLS",
+        "schema": "agpm-m3-rational-microcell-v1",
+        "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+        "weights": null
+      },
+      "checker_verdict": "REJECTED_POINT_AS_NONWITNESS"
+    },
+    "micro_radial_witness": {
+      "certificate": {
+        "cells": [
+          {
+            "angular_index": 0,
+            "angular_level": 0,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "0",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 1,
+            "radial_level": 2,
+            "shell": 1
+          }
+        ],
+        "claim": "WITNESS_PROVED",
+        "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+        "indices": [],
+        "inner_transport": {
+          "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "new_boundary_point_witness": false
+        },
+        "mode": "JOINT_WITNESS",
+        "pi_terms": 12,
+        "point": [
+          "4",
+          "0"
+        ],
+        "rule": "SOURCE_POINT_ALL_CELLS",
+        "schema": "agpm-m3-rational-microcell-v1",
+        "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+        "weights": null
+      },
+      "checker_verdict": "ACCEPTED_M3_WITNESS_PROVED"
+    },
+    "near_center_unknown_not_empty": {
+      "certificate": {
+        "cells": [
+          {
+            "angular_index": 0,
+            "angular_level": 0,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "0",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 0
+          },
+          {
+            "angular_index": 0,
+            "angular_level": 0,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "1",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 0
+          }
+        ],
+        "claim": "UNKNOWN",
+        "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+        "indices": [],
+        "inner_transport": {
+          "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "new_boundary_point_witness": false
+        },
+        "mode": "JOINT_EMPTY",
+        "pi_terms": 12,
+        "point": null,
+        "rule": "UNRESOLVED",
+        "schema": "agpm-m3-rational-microcell-v1",
+        "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+        "weights": null
+      },
+      "checker_verdict": "UNRESOLVED_ONLY"
+    },
+    "near_pi_unresolved": {
+      "certificate": {
+        "cells": [
+          {
+            "angular_index": 0,
+            "angular_level": 0,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "0",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 1
+          }
+        ],
+        "claim": "UNKNOWN",
+        "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+        "indices": [],
+        "inner_transport": {
+          "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "new_boundary_point_witness": false
+        },
+        "mode": "JOINT_WITNESS",
+        "pi_terms": 1,
+        "point": [
+          "5395802066/1706489875",
+          "0"
+        ],
+        "rule": "SOURCE_POINT_ALL_CELLS",
+        "schema": "agpm-m3-rational-microcell-v1",
+        "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+        "weights": null
+      },
+      "checker_verdict": "UNRESOLVED_ONLY"
+    },
+    "outer_distant_empty": {
+      "certificate": {
+        "cells": [
+          {
+            "angular_index": 0,
+            "angular_level": 0,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "0",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 0
+          },
+          {
+            "angular_index": 0,
+            "angular_level": 0,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "7",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 0
+          }
+        ],
+        "claim": "EMPTY_PROVED",
+        "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+        "indices": [
+          0,
+          1
+        ],
+        "inner_transport": {
+          "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "new_boundary_point_witness": false
+        },
+        "mode": "JOINT_EMPTY",
+        "pi_terms": 12,
+        "point": null,
+        "rule": "FAR_CENTERS_OUTER_DISJOINT",
+        "schema": "agpm-m3-rational-microcell-v1",
+        "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+        "weights": null
+      },
+      "checker_verdict": "ACCEPTED_M3_EMPTY_PROVED"
+    },
+    "quarter_boundary_wrong_cell": {
+      "certificate": {
+        "cells": [
+          {
+            "angular_index": 0,
+            "angular_level": 2,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "0",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 1
+          }
+        ],
+        "claim": "POINT_REJECTED",
+        "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+        "indices": [],
+        "inner_transport": {
+          "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "new_boundary_point_witness": false
+        },
+        "mode": "JOINT_WITNESS",
+        "pi_terms": 12,
+        "point": [
+          "0",
+          "4"
+        ],
+        "rule": "SOURCE_POINT_ALL_CELLS",
+        "schema": "agpm-m3-rational-microcell-v1",
+        "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+        "weights": null
+      },
+      "checker_verdict": "REJECTED_POINT_AS_NONWITNESS"
+    },
+    "rational_sector_q6_witness": {
+      "certificate": {
+        "cells": [
+          {
+            "angular_index": 5,
+            "angular_level": 6,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "0",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 1
+          }
+        ],
+        "claim": "WITNESS_PROVED",
+        "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+        "indices": [],
+        "inner_transport": {
+          "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "new_boundary_point_witness": false
+        },
+        "mode": "JOINT_WITNESS",
+        "pi_terms": 12,
+        "point": [
+          "4",
+          "2"
+        ],
+        "rule": "SOURCE_POINT_ALL_CELLS",
+        "schema": "agpm-m3-rational-microcell-v1",
+        "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+        "weights": null
+      },
+      "checker_verdict": "ACCEPTED_M3_WITNESS_PROVED"
+    },
+    "rational_sector_q6_wrong_if_uniform": {
+      "certificate": {
+        "cells": [
+          {
+            "angular_index": 4,
+            "angular_level": 6,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "0",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 1
+          }
+        ],
+        "claim": "POINT_REJECTED",
+        "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+        "indices": [],
+        "inner_transport": {
+          "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "new_boundary_point_witness": false
+        },
+        "mode": "JOINT_WITNESS",
+        "pi_terms": 12,
+        "point": [
+          "4",
+          "2"
+        ],
+        "rule": "SOURCE_POINT_ALL_CELLS",
+        "schema": "agpm-m3-rational-microcell-v1",
+        "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+        "weights": null
+      },
+      "checker_verdict": "REJECTED_POINT_AS_NONWITNESS"
+    },
+    "shifted_center_joint": {
+      "certificate": {
+        "cells": [
+          {
+            "angular_index": 0,
+            "angular_level": 0,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "0",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 1
+          },
+          {
+            "angular_index": 0,
+            "angular_level": 0,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "1",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 0
+          }
+        ],
+        "claim": "WITNESS_PROVED",
+        "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+        "indices": [],
+        "inner_transport": {
+          "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "new_boundary_point_witness": false
+        },
+        "mode": "JOINT_WITNESS",
+        "pi_terms": 12,
+        "point": [
+          "4",
+          "0"
+        ],
+        "rule": "SOURCE_POINT_ALL_CELLS",
+        "schema": "agpm-m3-rational-microcell-v1",
+        "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+        "weights": null
+      },
+      "checker_verdict": "ACCEPTED_M3_WITNESS_PROVED"
+    },
+    "triple_joint_variance_empty": {
+      "certificate": {
+        "cells": [
+          {
+            "angular_index": 0,
+            "angular_level": 0,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "0",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 0
+          },
+          {
+            "angular_index": 0,
+            "angular_level": 0,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "6",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 0
+          },
+          {
+            "angular_index": 0,
+            "angular_level": 0,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "3",
+              "9/2"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 0
+          }
+        ],
+        "claim": "EMPTY_PROVED",
+        "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+        "indices": [
+          0,
+          1,
+          2
+        ],
+        "inner_transport": {
+          "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "new_boundary_point_witness": false
+        },
+        "mode": "JOINT_EMPTY",
+        "pi_terms": 12,
+        "point": null,
+        "rule": "CONVEX_VARIANCE_DISJOINT",
+        "schema": "agpm-m3-rational-microcell-v1",
+        "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+        "weights": [
+          "13/36",
+          "13/36",
+          "5/18"
+        ]
+      },
+      "checker_verdict": "ACCEPTED_M3_EMPTY_PROVED"
+    },
+    "triple_pair_AB_witness": {
+      "certificate": {
+        "cells": [
+          {
+            "angular_index": 0,
+            "angular_level": 0,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "0",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 0
+          },
+          {
+            "angular_index": 0,
+            "angular_level": 0,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "6",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 0
+          }
+        ],
+        "claim": "WITNESS_PROVED",
+        "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+        "indices": [],
+        "inner_transport": {
+          "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "new_boundary_point_witness": false
+        },
+        "mode": "JOINT_WITNESS",
+        "pi_terms": 12,
+        "point": [
+          "3",
+          "0"
+        ],
+        "rule": "SOURCE_POINT_ALL_CELLS",
+        "schema": "agpm-m3-rational-microcell-v1",
+        "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+        "weights": null
+      },
+      "checker_verdict": "ACCEPTED_M3_WITNESS_PROVED"
+    },
+    "triple_pair_AC_witness": {
+      "certificate": {
+        "cells": [
+          {
+            "angular_index": 0,
+            "angular_level": 0,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "0",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 0
+          },
+          {
+            "angular_index": 0,
+            "angular_level": 0,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "3",
+              "9/2"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 0
+          }
+        ],
+        "claim": "WITNESS_PROVED",
+        "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+        "indices": [],
+        "inner_transport": {
+          "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "new_boundary_point_witness": false
+        },
+        "mode": "JOINT_WITNESS",
+        "pi_terms": 12,
+        "point": [
+          "3/2",
+          "9/4"
+        ],
+        "rule": "SOURCE_POINT_ALL_CELLS",
+        "schema": "agpm-m3-rational-microcell-v1",
+        "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+        "weights": null
+      },
+      "checker_verdict": "ACCEPTED_M3_WITNESS_PROVED"
+    },
+    "triple_pair_BC_witness": {
+      "certificate": {
+        "cells": [
+          {
+            "angular_index": 0,
+            "angular_level": 0,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "6",
+              "0"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 0
+          },
+          {
+            "angular_index": 0,
+            "angular_level": 0,
+            "angular_scheme": "L1_PROJECTIVE_CCW_NOT_EQUAL_ANGLE",
+            "center": [
+              "3",
+              "9/2"
+            ],
+            "kind": "PI_MICRO",
+            "radial_index": 0,
+            "radial_level": 0,
+            "shell": 0
+          }
+        ],
+        "claim": "WITNESS_PROVED",
+        "claim_scope": "SOURCE_R2_ONLY; NO_RH_NO_GRH",
+        "indices": [],
+        "inner_transport": {
+          "kind": "SYMBOLIC_H_OF_SOURCE_REGION_ONLY",
+          "native_inner_micro_index": "NOT_CERTIFIED",
+          "new_boundary_point_witness": false
+        },
+        "mode": "JOINT_WITNESS",
+        "pi_terms": 12,
+        "point": [
+          "9/2",
+          "9/4"
+        ],
+        "rule": "SOURCE_POINT_ALL_CELLS",
+        "schema": "agpm-m3-rational-microcell-v1",
+        "scope": "R2_RATIONAL_SOURCE_L1_ANGLE_PI_SHELL_NO_RH",
+        "weights": null
+      },
+      "checker_verdict": "ACCEPTED_M3_WITNESS_PROVED"
+    }
+  },
+  "count": 23,
+  "equal_angle_dyadic_sectors_claimed": false,
+  "fully_formal_lean_proof": false,
+  "native_inner_micro_index_certified": false,
+  "no_github_actions": true,
+  "no_rh_or_grh_claim": true,
+  "project": "AGPM / EveMissLab",
+  "source_scope": "RATIONAL_R2_PI_MICRO_L1_SECTOR",
+  "version": "2026-11-11-m3-rational-microcells"
+}

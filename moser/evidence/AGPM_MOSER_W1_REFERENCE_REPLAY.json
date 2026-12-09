@@ -1,0 +1,2321 @@
+{
+  "bridge": "CONVEX_ENDPOINT_INTERPOLATION_WITH_CELLWISE_AFFINE_ISOMETRIC_PLACEMENTS",
+  "cell_count": 4,
+  "claim": "AFFINE_FAMILY_PARAMETER_PLACEMENTS_CERTIFIED",
+  "covers_all_unit_length_curves": false,
+  "endpoint_witness_count": 28,
+  "exists_isometry_per_parameter": true,
+  "external_bound_improved": false,
+  "families": [
+    {
+      "cells": [
+        {
+          "endpoints": [
+            {
+              "m1_vertex_receipts": [
+                {
+                  "box": [
+                    [
+                      "-1/8",
+                      "3/8"
+                    ],
+                    [
+                      "-1/8",
+                      "3/8"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "1/8",
+                    "1/8"
+                  ]
+                },
+                {
+                  "box": [
+                    [
+                      "1/8",
+                      "5/8"
+                    ],
+                    [
+                      "-1/8",
+                      "3/8"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "3/8",
+                    "1/8"
+                  ]
+                },
+                {
+                  "box": [
+                    [
+                      "1/8",
+                      "5/8"
+                    ],
+                    [
+                      "3/8",
+                      "7/8"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "3/8",
+                    "5/8"
+                  ]
+                },
+                {
+                  "box": [
+                    [
+                      "-1/8",
+                      "3/8"
+                    ],
+                    [
+                      "3/8",
+                      "7/8"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "1/8",
+                    "5/8"
+                  ]
+                }
+              ],
+              "parameter": "0",
+              "transformed_vertices": [
+                [
+                  "1/8",
+                  "1/8"
+                ],
+                [
+                  "3/8",
+                  "1/8"
+                ],
+                [
+                  "3/8",
+                  "5/8"
+                ],
+                [
+                  "1/8",
+                  "5/8"
+                ]
+              ]
+            },
+            {
+              "m1_vertex_receipts": [
+                {
+                  "box": [
+                    [
+                      "-1/8",
+                      "3/8"
+                    ],
+                    [
+                      "-1/8",
+                      "3/8"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "1/8",
+                    "1/8"
+                  ]
+                },
+                {
+                  "box": [
+                    [
+                      "3/16",
+                      "11/16"
+                    ],
+                    [
+                      "-1/8",
+                      "3/8"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "7/16",
+                    "1/8"
+                  ]
+                },
+                {
+                  "box": [
+                    [
+                      "3/16",
+                      "11/16"
+                    ],
+                    [
+                      "5/16",
+                      "13/16"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "7/16",
+                    "9/16"
+                  ]
+                },
+                {
+                  "box": [
+                    [
+                      "-1/16",
+                      "7/16"
+                    ],
+                    [
+                      "5/16",
+                      "13/16"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "3/16",
+                    "9/16"
+                  ]
+                }
+              ],
+              "parameter": "1/2",
+              "transformed_vertices": [
+                [
+                  "1/8",
+                  "1/8"
+                ],
+                [
+                  "7/16",
+                  "1/8"
+                ],
+                [
+                  "7/16",
+                  "9/16"
+                ],
+                [
+                  "3/16",
+                  "9/16"
+                ]
+              ]
+            }
+          ],
+          "interval": [
+            "0",
+            "1/2"
+          ]
+        },
+        {
+          "endpoints": [
+            {
+              "m1_vertex_receipts": [
+                {
+                  "box": [
+                    [
+                      "-1/16",
+                      "7/16"
+                    ],
+                    [
+                      "-1/8",
+                      "3/8"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "3/16",
+                    "1/8"
+                  ]
+                },
+                {
+                  "box": [
+                    [
+                      "1/4",
+                      "3/4"
+                    ],
+                    [
+                      "-1/8",
+                      "3/8"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "1/2",
+                    "1/8"
+                  ]
+                },
+                {
+                  "box": [
+                    [
+                      "1/4",
+                      "3/4"
+                    ],
+                    [
+                      "5/16",
+                      "13/16"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "1/2",
+                    "9/16"
+                  ]
+                },
+                {
+                  "box": [
+                    [
+                      "0",
+                      "1/2"
+                    ],
+                    [
+                      "5/16",
+                      "13/16"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "1/4",
+                    "9/16"
+                  ]
+                }
+              ],
+              "parameter": "1/2",
+              "transformed_vertices": [
+                [
+                  "3/16",
+                  "1/8"
+                ],
+                [
+                  "1/2",
+                  "1/8"
+                ],
+                [
+                  "1/2",
+                  "9/16"
+                ],
+                [
+                  "1/4",
+                  "9/16"
+                ]
+              ]
+            },
+            {
+              "m1_vertex_receipts": [
+                {
+                  "box": [
+                    [
+                      "-1/16",
+                      "7/16"
+                    ],
+                    [
+                      "-1/8",
+                      "3/8"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "3/16",
+                    "1/8"
+                  ]
+                },
+                {
+                  "box": [
+                    [
+                      "5/16",
+                      "13/16"
+                    ],
+                    [
+                      "-1/8",
+                      "3/8"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "9/16",
+                    "1/8"
+                  ]
+                },
+                {
+                  "box": [
+                    [
+                      "5/16",
+                      "13/16"
+                    ],
+                    [
+                      "1/4",
+                      "3/4"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "9/16",
+                    "1/2"
+                  ]
+                },
+                {
+                  "box": [
+                    [
+                      "1/16",
+                      "9/16"
+                    ],
+                    [
+                      "1/4",
+                      "3/4"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "5/16",
+                    "1/2"
+                  ]
+                }
+              ],
+              "parameter": "1",
+              "transformed_vertices": [
+                [
+                  "3/16",
+                  "1/8"
+                ],
+                [
+                  "9/16",
+                  "1/8"
+                ],
+                [
+                  "9/16",
+                  "1/2"
+                ],
+                [
+                  "5/16",
+                  "1/2"
+                ]
+              ]
+            }
+          ],
+          "interval": [
+            "1/2",
+            "1"
+          ]
+        }
+      ],
+      "id": "u_three_link_continuum"
+    },
+    {
+      "cells": [
+        {
+          "endpoints": [
+            {
+              "m1_vertex_receipts": [
+                {
+                  "box": [
+                    [
+                      "-3/16",
+                      "5/16"
+                    ],
+                    [
+                      "-1/8",
+                      "3/8"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "1/16",
+                    "1/8"
+                  ]
+                },
+                {
+                  "box": [
+                    [
+                      "9/80",
+                      "49/80"
+                    ],
+                    [
+                      "11/40",
+                      "31/40"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "29/80",
+                    "21/40"
+                  ]
+                },
+                {
+                  "box": [
+                    [
+                      "41/80",
+                      "81/80"
+                    ],
+                    [
+                      "-1/40",
+                      "19/40"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "61/80",
+                    "9/40"
+                  ]
+                }
+              ],
+              "parameter": "0",
+              "transformed_vertices": [
+                [
+                  "1/16",
+                  "1/8"
+                ],
+                [
+                  "29/80",
+                  "21/40"
+                ],
+                [
+                  "61/80",
+                  "9/40"
+                ]
+              ]
+            },
+            {
+              "m1_vertex_receipts": [
+                {
+                  "box": [
+                    [
+                      "-1/16",
+                      "7/16"
+                    ],
+                    [
+                      "-1/8",
+                      "3/8"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "3/16",
+                    "1/8"
+                  ]
+                },
+                {
+                  "box": [
+                    [
+                      "5/16",
+                      "13/16"
+                    ],
+                    [
+                      "3/8",
+                      "7/8"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "9/16",
+                    "5/8"
+                  ]
+                },
+                {
+                  "box": [
+                    [
+                      "49/80",
+                      "89/80"
+                    ],
+                    [
+                      "3/20",
+                      "13/20"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "69/80",
+                    "2/5"
+                  ]
+                }
+              ],
+              "parameter": "1",
+              "transformed_vertices": [
+                [
+                  "3/16",
+                  "1/8"
+                ],
+                [
+                  "9/16",
+                  "5/8"
+                ],
+                [
+                  "69/80",
+                  "2/5"
+                ]
+              ]
+            }
+          ],
+          "interval": [
+            "0",
+            "1"
+          ]
+        }
+      ],
+      "id": "rational_diagonal_continuum"
+    },
+    {
+      "cells": [
+        {
+          "endpoints": [
+            {
+              "m1_vertex_receipts": [
+                {
+                  "box": [
+                    [
+                      "-1/4",
+                      "1/4"
+                    ],
+                    [
+                      "0",
+                      "1/2"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "0",
+                    "1/4"
+                  ]
+                },
+                {
+                  "box": [
+                    [
+                      "1/20",
+                      "11/20"
+                    ],
+                    [
+                      "2/5",
+                      "9/10"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "3/10",
+                    "13/20"
+                  ]
+                },
+                {
+                  "box": [
+                    [
+                      "9/20",
+                      "19/20"
+                    ],
+                    [
+                      "1/10",
+                      "3/5"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "7/10",
+                    "7/20"
+                  ]
+                }
+              ],
+              "parameter": "0",
+              "transformed_vertices": [
+                [
+                  "0",
+                  "1/4"
+                ],
+                [
+                  "3/10",
+                  "13/20"
+                ],
+                [
+                  "7/10",
+                  "7/20"
+                ]
+              ]
+            },
+            {
+              "m1_vertex_receipts": [
+                {
+                  "box": [
+                    [
+                      "-1/4",
+                      "1/4"
+                    ],
+                    [
+                      "0",
+                      "1/2"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "0",
+                    "1/4"
+                  ]
+                },
+                {
+                  "box": [
+                    [
+                      "1/5",
+                      "7/10"
+                    ],
+                    [
+                      "3/5",
+                      "11/10"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "9/20",
+                    "17/20"
+                  ]
+                },
+                {
+                  "box": [
+                    [
+                      "2/5",
+                      "9/10"
+                    ],
+                    [
+                      "9/20",
+                      "19/20"
+                    ]
+                  ],
+                  "claim": "WITNESS_PROVED",
+                  "formula": {
+                    "left": {
+                      "left": {
+                        "left": {
+                          "bias": "0",
+                          "coeffs": [
+                            "0",
+                            "-1"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "right": {
+                          "bias": "-1",
+                          "coeffs": [
+                            "1",
+                            "0"
+                          ],
+                          "relation": "le",
+                          "tag": "affine"
+                        },
+                        "tag": "and"
+                      },
+                      "right": {
+                        "bias": "-1",
+                        "coeffs": [
+                          "0",
+                          "1"
+                        ],
+                        "relation": "le",
+                        "tag": "affine"
+                      },
+                      "tag": "and"
+                    },
+                    "right": {
+                      "bias": "0",
+                      "coeffs": [
+                        "-1",
+                        "0"
+                      ],
+                      "relation": "le",
+                      "tag": "affine"
+                    },
+                    "tag": "and"
+                  },
+                  "pi_terms": 12,
+                  "proof": null,
+                  "schema": "agpm-m1-cert-v1",
+                  "scope": "IDENTITY_RATIONAL_WITNESS_OVER_REAL_BOX",
+                  "witness": [
+                    "13/20",
+                    "7/10"
+                  ]
+                }
+              ],
+              "parameter": "1",
+              "transformed_vertices": [
+                [
+                  "0",
+                  "1/4"
+                ],
+                [
+                  "9/20",
+                  "17/20"
+                ],
+                [
+                  "13/20",
+                  "7/10"
+                ]
+              ]
+            }
+          ],
+          "interval": [
+            "0",
+            "1"
+          ]
+        }
+      ],
+      "id": "reflected_rotated_continuum"
+    }
+  ],
+  "family_count": 3,
+  "forall_parameters_in_declared_families": true,
+  "global_moser_proved": false,
+  "lean_machine_checked": false,
+  "polygon_area_exact": "1",
+  "schema": "agpm-moser-w1-affine-family-v1",
+  "scope": "ALL_REAL_PARAMETERS_IN_LISTED_AFFINE_UNIT_POLYLINE_FAMILIES_ONLY",
+  "source": {
+    "families": [
+      {
+        "base_point_affine": [
+          [
+            "1/8",
+            "0"
+          ],
+          [
+            "1/8",
+            "0"
+          ]
+        ],
+        "id": "u_three_link_continuum",
+        "links": [
+          {
+            "length_affine": [
+              "1/4",
+              "1/8"
+            ],
+            "unit_direction": [
+              "1",
+              "0"
+            ]
+          },
+          {
+            "length_affine": [
+              "1/2",
+              "-1/8"
+            ],
+            "unit_direction": [
+              "0",
+              "1"
+            ]
+          },
+          {
+            "length_affine": [
+              "1/4",
+              "0"
+            ],
+            "unit_direction": [
+              "-1",
+              "0"
+            ]
+          }
+        ],
+        "parameter_interval": [
+          "0",
+          "1"
+        ],
+        "placement_cells": [
+          {
+            "interval": [
+              "0",
+              "1/2"
+            ],
+            "motion": {
+              "cos": "1",
+              "handedness": 1,
+              "sin": "0",
+              "translation_affine": [
+                [
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0"
+                ]
+              ]
+            }
+          },
+          {
+            "interval": [
+              "1/2",
+              "1"
+            ],
+            "motion": {
+              "cos": "1",
+              "handedness": 1,
+              "sin": "0",
+              "translation_affine": [
+                [
+                  "1/16",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "base_point_affine": [
+          [
+            "0",
+            "1/16"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ],
+        "id": "rational_diagonal_continuum",
+        "links": [
+          {
+            "length_affine": [
+              "1/2",
+              "1/8"
+            ],
+            "unit_direction": [
+              "3/5",
+              "4/5"
+            ]
+          },
+          {
+            "length_affine": [
+              "1/2",
+              "-1/8"
+            ],
+            "unit_direction": [
+              "4/5",
+              "-3/5"
+            ]
+          }
+        ],
+        "parameter_interval": [
+          "0",
+          "1"
+        ],
+        "placement_cells": [
+          {
+            "interval": [
+              "0",
+              "1"
+            ],
+            "motion": {
+              "cos": "1",
+              "handedness": 1,
+              "sin": "0",
+              "translation_affine": [
+                [
+                  "1/16",
+                  "1/16"
+                ],
+                [
+                  "1/8",
+                  "0"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "base_point_affine": [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ],
+        "id": "reflected_rotated_continuum",
+        "links": [
+          {
+            "length_affine": [
+              "1/2",
+              "1/4"
+            ],
+            "unit_direction": [
+              "1",
+              "0"
+            ]
+          },
+          {
+            "length_affine": [
+              "1/2",
+              "-1/4"
+            ],
+            "unit_direction": [
+              "0",
+              "1"
+            ]
+          }
+        ],
+        "parameter_interval": [
+          "0",
+          "1"
+        ],
+        "placement_cells": [
+          {
+            "interval": [
+              "0",
+              "1"
+            ],
+            "motion": {
+              "cos": "3/5",
+              "handedness": -1,
+              "sin": "4/5",
+              "translation_affine": [
+                [
+                  "0",
+                  "0"
+                ],
+                [
+                  "1/4",
+                  "0"
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "polygon": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0"
+      ],
+      [
+        "1",
+        "1"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ]
+  },
+  "source_sha256": "a04d1dd31c18677b6de8fe8c27231d12bda0c29b8ab98b77453c55da63fda589"
+}

@@ -1,0 +1,44 @@
+{
+  "constraints": [
+    {
+      "bound": "-1",
+      "coeffs": [
+        "-1",
+        "0"
+      ]
+    }
+  ],
+  "dimension": 2,
+  "points": null,
+  "projection_chain": [
+    {
+      "matrix": [
+        [
+          "1",
+          "0"
+        ]
+      ],
+      "name": "stage_1"
+    },
+    {
+      "matrix": [
+        [
+          "2"
+        ]
+      ],
+      "name": "stage_2"
+    }
+  ],
+  "schema": "agpm-m13-geometry-source-v1",
+  "scope": "ALL_REALS",
+  "source_id": "MULTISTAGE_REAL_EXCLUSION",
+  "target": [
+    {
+      "bound": "0",
+      "coeffs": [
+        "1"
+      ]
+    }
+  ],
+  "theory": "REAL_AFFINE"
+}

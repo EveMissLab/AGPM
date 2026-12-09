@@ -1,0 +1,1 @@
+{"atoms":[{"a":["0"],"b":["0","-1"],"c":["1"],"relation":"="}],"domain":{"x":{"lower":"0","lower_closed":true,"upper":"3","upper_closed":false},"y":{"lower":"0","lower_closed":true,"upper":"3","upper_closed":false}},"formula":{"atom":0},"quantifier":"EXISTS","schema":"agpm-m18-quadratic-fiber-source-v1","source_id":"Y2_X_NONNEG_Y","variables":["x","y"]}

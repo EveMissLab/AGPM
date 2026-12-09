@@ -1,0 +1,16 @@
+{
+  "schema": "agpm-moser-w1-local-smoke-v1",
+  "host": "Linux Python 3.13.5",
+  "date": "2026-11-15",
+  "core_tests_expected": 24,
+  "integration_tests_expected": 22,
+  "upstream_agpm_m1_in_current_container": false,
+  "windows_python_3_14_5_verified": false,
+  "full_producer_checker_acceptance_status": "PENDING_REAL_AGPM_LOCAL_INTEGRATION",
+  "expected_families": 3,
+  "expected_closed_parameter_cells": 4,
+  "expected_endpoint_m1_witnesses": 28,
+  "all_unit_curves_covered": false,
+  "moser_proved": false,
+  "remote_github_modified": false
+}

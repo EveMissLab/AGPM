@@ -1,0 +1,63 @@
+{
+  "project": "EML-T2A / AGPM-M0",
+  "scope": "FINITE_GEOMETRY_ONLY",
+  "rh_proved": false,
+  "grh_proved": false,
+  "mechanical_formal_proof": false,
+  "pi_bound_terms": 12,
+  "pi_lower": "240931279310479434562506860048186437270119759353340069129713066413477366442224219204/76690808095433789090413743740393929841870359095609637537803083094513416290283203125",
+  "pi_upper": "2636194211744361035424790317757879357071655647554078081436653451212942592452239648/839126679498715326788897075291857743232243385703261908249626703560352325439453125",
+  "cases": {
+    "empty_r1": {
+      "status": "EMPTY_PROVED",
+      "claim": "box ∩ outer annulus = ∅",
+      "reason": "entire closed hull strictly inside inner boundary",
+      "payload": {
+        "d2_lower": "0",
+        "d2_upper": "2",
+        "n": "1",
+        "pi_terms": "12"
+      }
+    },
+    "full_r1": {
+      "status": "FULL_PROVED",
+      "claim": "box ⊆ outer annulus",
+      "reason": "entire closed hull satisfies both radial conditions",
+      "payload": {
+        "d2_lower": "16",
+        "d2_upper": "26",
+        "n": "1",
+        "pi_terms": "12"
+      }
+    },
+    "witness_r1": {
+      "status": "WITNESS_PROVED",
+      "claim": "box ∩ outer annulus ≠ ∅",
+      "reason": "one exact rational point satisfies BOTH predicates",
+      "payload": {
+        "point": "('4', '1')",
+        "d2": "17",
+        "n": "1",
+        "pi_terms": "12"
+      }
+    },
+    "inner_r1": {
+      "status": "WITNESS_PROVED",
+      "claim": "point ∈ inner annulus",
+      "reason": "certified radial containment",
+      "payload": {
+        "point": "('4/5', '0')",
+        "d2": "16/25",
+        "R": "1",
+        "n": "1",
+        "pi_terms": "12"
+      }
+    },
+    "rejected_half_open_endpoint": {
+      "status": "REJECTED",
+      "claim": "point ∈ box ∩ outer annulus",
+      "reason": "source point not in half-open box",
+      "payload": {}
+    }
+  }
+}

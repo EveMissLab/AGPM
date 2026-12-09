@@ -1,0 +1,23 @@
+test_27_proof_leaves (test_independent_proof.CrossAudit.test_27_proof_leaves) ... ok
+test_exact_all_o2_unsat (test_independent_proof.CrossAudit.test_exact_all_o2_unsat) ... ok
+test_exact_area (test_independent_proof.CrossAudit.test_exact_area) ... ok
+test_exact_unit_length (test_independent_proof.CrossAudit.test_exact_unit_length) ... ok
+test_explicit_robustness_constant (test_independent_proof.CrossAudit.test_explicit_robustness_constant) ... ok
+test_four_orientation_charts (test_independent_proof.CrossAudit.test_four_orientation_charts) ... ok
+test_reject_changed_area (test_independent_proof.CrossAudit.test_reject_changed_area) ... ok
+test_reject_duplicate_leaf (test_independent_proof.CrossAudit.test_reject_duplicate_leaf) ... ok
+test_reject_missing_leaf (test_independent_proof.CrossAudit.test_reject_missing_leaf) ... ok
+test_reject_moved_hull_vertex (test_independent_proof.CrossAudit.test_reject_moved_hull_vertex) ... ok
+test_reject_moved_worm_vertex (test_independent_proof.CrossAudit.test_reject_moved_worm_vertex) ... ok
+test_reject_noncanonical_fraction (test_independent_proof.CrossAudit.test_reject_noncanonical_fraction) ... ok
+test_reject_shortened_worm (test_independent_proof.CrossAudit.test_reject_shortened_worm) ... ok
+test_reject_unsupported_source_commit (test_independent_proof.CrossAudit.test_reject_unsupported_source_commit) ... ok
+test_reject_wrong_facet (test_independent_proof.CrossAudit.test_reject_wrong_facet) ... ok
+test_reject_wrong_mirror (test_independent_proof.CrossAudit.test_reject_wrong_mirror) ... ok
+test_reject_wrong_orientation_chart (test_independent_proof.CrossAudit.test_reject_wrong_orientation_chart) ... ok
+test_reject_wrong_witness (test_independent_proof.CrossAudit.test_reject_wrong_witness) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.061s
+
+OK

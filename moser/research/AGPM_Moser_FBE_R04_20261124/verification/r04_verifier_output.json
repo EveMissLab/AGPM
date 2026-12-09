@@ -1,0 +1,20 @@
+{
+  "verdict": "PASS",
+  "parent_zip_sha256": "4e62c487732074177de4c3b7c06e355e4dc4a8c71ff933487abd61c19f51f9bb",
+  "parent_curves": 19,
+  "new_chiral_curves": 2,
+  "total_curves": 21,
+  "all_o2_farkas_leaves": 39,
+  "max_dyadic_depth": 7,
+  "robust_linf_eps_exact": "2254930652852491574955376757957583343388891934617/12374076618149505532376893672195021759409213354240000",
+  "robust_linf_eps_exceeds": "1/6000",
+  "old_area": "683777701234285800934293925240678499273711/2664284851193263661576861493297783890000000",
+  "new_area_exact": "3337784934343214232034725512865640723422676340924437377946478078136901/12959339689442681123590492900374033675401533641887119659888013650000000",
+  "new_area_below_wetzel_sector_pi_12": "via Archimedes 223/71 < pi",
+  "new_hull_vertices": 11,
+  "guards": {
+    "global_universality": false,
+    "global_optimum": false,
+    "shape_uniqueness": false
+  }
+}

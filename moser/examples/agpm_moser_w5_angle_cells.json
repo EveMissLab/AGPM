@@ -1,0 +1,250 @@
+{
+  "schema": "agpm-moser-w5-examples-v1",
+  "cases": [
+    {
+      "id": "complete_se2_rational_octagon",
+      "container_polygon": [
+        [
+          "-9/8",
+          "-29/32"
+        ],
+        [
+          "9/8",
+          "-29/32"
+        ],
+        [
+          "37/32",
+          "-7/8"
+        ],
+        [
+          "37/32",
+          "7/8"
+        ],
+        [
+          "9/8",
+          "29/32"
+        ],
+        [
+          "-9/8",
+          "29/32"
+        ],
+        [
+          "-37/32",
+          "7/8"
+        ],
+        [
+          "-37/32",
+          "-7/8"
+        ]
+      ],
+      "mesh_intervals": 2,
+      "grid_step": "1/4",
+      "path_budget": 2000,
+      "curve_class": "NORMALIZED_ARCLENGTH_ONE_LIPSCHITZ",
+      "tube_metric": "EUCLIDEAN_SUP_BOUNDED_BY_LINF_HALFSPACE_MARGIN",
+      "orientation_policy": "SE2_ONLY",
+      "angle_cells": [
+        {
+          "half_angle_center": "0",
+          "half_angle_radius": "1/2048",
+          "handedness": 1
+        },
+        {
+          "half_angle_center": "1",
+          "half_angle_radius": "1/2048",
+          "handedness": 1
+        },
+        {
+          "half_angle_center": "-3/4",
+          "half_angle_radius": "1/2048",
+          "handedness": 1
+        },
+        {
+          "half_angle_center": "3/4",
+          "half_angle_radius": "1/2048",
+          "handedness": 1
+        }
+      ]
+    },
+    {
+      "id": "partial_40_se2_octagon",
+      "container_polygon": [
+        [
+          "-9/8",
+          "-29/32"
+        ],
+        [
+          "9/8",
+          "-29/32"
+        ],
+        [
+          "37/32",
+          "-7/8"
+        ],
+        [
+          "37/32",
+          "7/8"
+        ],
+        [
+          "9/8",
+          "29/32"
+        ],
+        [
+          "-9/8",
+          "29/32"
+        ],
+        [
+          "-37/32",
+          "7/8"
+        ],
+        [
+          "-37/32",
+          "-7/8"
+        ]
+      ],
+      "mesh_intervals": 2,
+      "grid_step": "1/4",
+      "path_budget": 40,
+      "curve_class": "NORMALIZED_ARCLENGTH_ONE_LIPSCHITZ",
+      "tube_metric": "EUCLIDEAN_SUP_BOUNDED_BY_LINF_HALFSPACE_MARGIN",
+      "orientation_policy": "SE2_ONLY",
+      "angle_cells": [
+        {
+          "half_angle_center": "0",
+          "half_angle_radius": "1/2048",
+          "handedness": 1
+        },
+        {
+          "half_angle_center": "1",
+          "half_angle_radius": "1/2048",
+          "handedness": 1
+        },
+        {
+          "half_angle_center": "-3/4",
+          "half_angle_radius": "1/2048",
+          "handedness": 1
+        },
+        {
+          "half_angle_center": "3/4",
+          "half_angle_radius": "1/2048",
+          "handedness": 1
+        }
+      ]
+    },
+    {
+      "id": "thin_octagon_catalog_gap",
+      "container_polygon": [
+        [
+          "-23/32",
+          "-3/4"
+        ],
+        [
+          "23/32",
+          "-3/4"
+        ],
+        [
+          "3/4",
+          "-23/32"
+        ],
+        [
+          "3/4",
+          "23/32"
+        ],
+        [
+          "23/32",
+          "3/4"
+        ],
+        [
+          "-23/32",
+          "3/4"
+        ],
+        [
+          "-3/4",
+          "23/32"
+        ],
+        [
+          "-3/4",
+          "-23/32"
+        ]
+      ],
+      "mesh_intervals": 2,
+      "grid_step": "1/4",
+      "path_budget": 2000,
+      "curve_class": "NORMALIZED_ARCLENGTH_ONE_LIPSCHITZ",
+      "tube_metric": "EUCLIDEAN_SUP_BOUNDED_BY_LINF_HALFSPACE_MARGIN",
+      "orientation_policy": "SE2_ONLY",
+      "angle_cells": [
+        {
+          "half_angle_center": "0",
+          "half_angle_radius": "1/2048",
+          "handedness": 1
+        },
+        {
+          "half_angle_center": "1",
+          "half_angle_radius": "1/2048",
+          "handedness": 1
+        },
+        {
+          "half_angle_center": "-3/4",
+          "half_angle_radius": "1/2048",
+          "handedness": 1
+        },
+        {
+          "half_angle_center": "3/4",
+          "half_angle_radius": "1/2048",
+          "handedness": 1
+        }
+      ]
+    },
+    {
+      "id": "full_reflective_e2_octagon",
+      "container_polygon": [
+        [
+          "-65/64",
+          "-33/32"
+        ],
+        [
+          "65/64",
+          "-33/32"
+        ],
+        [
+          "33/32",
+          "-65/64"
+        ],
+        [
+          "33/32",
+          "65/64"
+        ],
+        [
+          "65/64",
+          "33/32"
+        ],
+        [
+          "-65/64",
+          "33/32"
+        ],
+        [
+          "-33/32",
+          "65/64"
+        ],
+        [
+          "-33/32",
+          "-65/64"
+        ]
+      ],
+      "mesh_intervals": 2,
+      "grid_step": "1/4",
+      "path_budget": 2000,
+      "curve_class": "NORMALIZED_ARCLENGTH_ONE_LIPSCHITZ",
+      "tube_metric": "EUCLIDEAN_SUP_BOUNDED_BY_LINF_HALFSPACE_MARGIN",
+      "orientation_policy": "E2_ALLOWED",
+      "angle_cells": [
+        {
+          "half_angle_center": "0",
+          "half_angle_radius": "1/2048",
+          "handedness": -1
+        }
+      ]
+    }
+  ]
+}

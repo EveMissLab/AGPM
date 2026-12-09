@@ -1,0 +1,29 @@
+{
+  "schema": "agpm-moser-w18-sources-v1",
+  "cases": [
+    {
+      "id": "complete_four_cell_angular_error",
+      "parent_w17_replay_sha256": "90aaf5455a731c60a391423985798e7cef21ed9ac49968cc8bc76091e71e1632",
+      "parent_w17_commit": "ab0c62366e88c09077f63ebb8f509d0b345c2564",
+      "parent_w15_replay_sha256": "0a57f889fab603305a30c3b4269edb02f6554f699370913c6ed1e42e6c7373ec",
+      "parent_w16_replay_sha256": "ed35914a866e6dfd7e230951c200ce51af3eccad96c3a0fc89f1ea1a2b2732d3",
+      "max_source_paths": 677,
+      "upper_grid_bits": 20,
+      "rotation_policy": "SE2_CAYLEY_CLOSED",
+      "angle_selection_policy": "W15_ORIGINAL_FOUR_SELECTED_CELLS_ONLY",
+      "rounding_halfwidth": "1/8"
+    },
+    {
+      "id": "budget_40_angular_error",
+      "parent_w17_replay_sha256": "90aaf5455a731c60a391423985798e7cef21ed9ac49968cc8bc76091e71e1632",
+      "parent_w17_commit": "ab0c62366e88c09077f63ebb8f509d0b345c2564",
+      "parent_w15_replay_sha256": "0a57f889fab603305a30c3b4269edb02f6554f699370913c6ed1e42e6c7373ec",
+      "parent_w16_replay_sha256": "ed35914a866e6dfd7e230951c200ce51af3eccad96c3a0fc89f1ea1a2b2732d3",
+      "max_source_paths": 40,
+      "upper_grid_bits": 12,
+      "rotation_policy": "SE2_CAYLEY_CLOSED",
+      "angle_selection_policy": "W15_ORIGINAL_FOUR_SELECTED_CELLS_ONLY",
+      "rounding_halfwidth": "1/8"
+    }
+  ]
+}

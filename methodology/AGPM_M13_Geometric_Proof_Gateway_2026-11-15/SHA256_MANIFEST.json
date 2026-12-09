@@ -1,0 +1,129 @@
+{
+  "entries": [
+    {
+      "bytes": 4194,
+      "path": "M13_DELTA_ONLY/docs/GEOMETRIC_DOMAIN_INVENTORY.md",
+      "sha256": "c4a160a4de0e0e760fbd5c885c2dfa4f6eacfb34a26f096d535918a022c8a1a0"
+    },
+    {
+      "bytes": 2791,
+      "path": "M13_DELTA_ONLY/docs/M13_EXECUTABLE_CONTRACT.md",
+      "sha256": "aa6131fa33fba22ed32b670ac24964017fa5c9d65cc66c2ff7261bbc89a942d8"
+    },
+    {
+      "bytes": 513,
+      "path": "M13_DELTA_ONLY/evidence/M13_PRELOCAL_VALIDATION.json",
+      "sha256": "515ffed6ca8d85e68e87c76dc447129bd40a35ed8a4323c089e9fac9f7de4648"
+    },
+    {
+      "bytes": 9949,
+      "path": "M13_DELTA_ONLY/evidence/M13_REFERENCE_RECEIPTS.json",
+      "sha256": "a9a157d3b21738bd891630204610a3177ec3f80bde5c4f9b0edf316226390bff"
+    },
+    {
+      "bytes": 4044,
+      "path": "M13_DELTA_ONLY/evidence/M13_UNIT_TEST_LOG.txt",
+      "sha256": "b34ddd9e48f623aaff4383d3d44cededfda4003cebc564fb45e023d5cc087812"
+    },
+    {
+      "bytes": 747,
+      "path": "M13_DELTA_ONLY/fixtures/finite_information_loss.json",
+      "sha256": "9a2e4c694427fa85283defc96ef33668e559b1e1f18a37e7406d398baa596b50"
+    },
+    {
+      "bytes": 735,
+      "path": "M13_DELTA_ONLY/fixtures/finite_injective.json",
+      "sha256": "6ad426e63f72edd90f66d55ac0c0d7d26e64306f38661c4fe7e6bd5e290f34fc"
+    },
+    {
+      "bytes": 505,
+      "path": "M13_DELTA_ONLY/fixtures/global_exclusion.json",
+      "sha256": "4ff199455e923f8f000127be223713ffad20a6628478610dae8e0e3034ace053"
+    },
+    {
+      "bytes": 660,
+      "path": "M13_DELTA_ONLY/fixtures/global_inclusion.json",
+      "sha256": "9918d2ab963d4484b6aebb2e41241f07f20c5edb9f2cf51c2560f280ca57097f"
+    },
+    {
+      "bytes": 586,
+      "path": "M13_DELTA_ONLY/fixtures/global_witness.json",
+      "sha256": "f28fbeae31b1462162c759185b0614ae9d278b787a1bc2663595c965c7b1daac"
+    },
+    {
+      "bytes": 614,
+      "path": "M13_DELTA_ONLY/fixtures/multistage_exclusion.json",
+      "sha256": "0808d6d9c7faa3e23f011b946de07050e96bb6fd4b5f49226cf5fc1a54e278a6"
+    },
+    {
+      "bytes": 18740,
+      "path": "M13_DELTA_ONLY/paper/AGPM_M13_全域幾何證書網關_正式UTF8.md",
+      "sha256": "69e4618a96455cf0b838772309c7105b8c98034f792b4b1ae447ef1d726f2230"
+    },
+    {
+      "bytes": 725,
+      "path": "M13_DELTA_ONLY/references/M12_UPSTREAM_PIN.json",
+      "sha256": "a730fb1d89536394155e0a95371c8552b08119544b176ff67846e64dc5f441fe"
+    },
+    {
+      "bytes": 1297,
+      "path": "M13_DELTA_ONLY/scripts/check_determinism.py",
+      "sha256": "f9219b1f8c70d26940c855fee62918d09961e707aee53a370e747e356ae96b2f"
+    },
+    {
+      "bytes": 757,
+      "path": "M13_DELTA_ONLY/scripts/check_independent.py",
+      "sha256": "1aecbd427b8c8a068506b76ceb4388642a298d0d412ddf874478668be7aa2e8c"
+    },
+    {
+      "bytes": 2579,
+      "path": "M13_DELTA_ONLY/scripts/generate_fixtures.py",
+      "sha256": "6332a855a40ab8a3b95dbbc6512c57d6fc48a67fa5f2782b236dbbf8b98dd256"
+    },
+    {
+      "bytes": 1148,
+      "path": "M13_DELTA_ONLY/scripts/run_local_validation.ps1",
+      "sha256": "10859cba0a1a016a98317086fe780d2c5815ecc1d2abe0bbe11f6e9f068ea605"
+    },
+    {
+      "bytes": 1366,
+      "path": "M13_DELTA_ONLY/scripts/verify_parent.py",
+      "sha256": "ccf6743ddaa49b4b0bc55050aa1c403a57712bcc43ce68ee749820730333faa2"
+    },
+    {
+      "bytes": 118,
+      "path": "M13_DELTA_ONLY/src/agpm_m13/__init__.py",
+      "sha256": "49b10a97bc1acaa1dc4574c82c27ddb8fecba88b90f0f512e531bc4c821111c8"
+    },
+    {
+      "bytes": 8772,
+      "path": "M13_DELTA_ONLY/src/agpm_m13/independent_checker.py",
+      "sha256": "cef48ada205981c7b157af232679665c786a46537a07a09f83c57459760b48e5"
+    },
+    {
+      "bytes": 3092,
+      "path": "M13_DELTA_ONLY/src/agpm_m13/producer.py",
+      "sha256": "1157dbf4134469a471b3b53431fc0377a684b696e1f96f95e6fa76afbc079c47"
+    },
+    {
+      "bytes": 9878,
+      "path": "M13_DELTA_ONLY/tests/test_m13_gateway.py",
+      "sha256": "6fbcd63bdf77538e14b1873ce6fa9aedfe2ac58a137cee0f2f6e817d5019eb27"
+    },
+    {
+      "bytes": 1968,
+      "path": "README.md",
+      "sha256": "4de10e48359b0457072d3f8f5585b1cbc068f06c0c85df2d29a03881f8305673"
+    },
+    {
+      "bytes": 2987,
+      "path": "verify_release.py",
+      "sha256": "3f5464d14bcd72e75292c736926e53aeb947e6839b6eb5d0f9975a4521d8f17e"
+    }
+  ],
+  "grh_proved": false,
+  "lean_checked": false,
+  "parent_commit": "6ff0ba20651b8aaa915a9b988ae0753df702f612",
+  "rh_proved": false,
+  "schema": "agpm-m13-release-v1"
+}
