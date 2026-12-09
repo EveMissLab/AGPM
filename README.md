@@ -34,4 +34,9 @@ See [PUBLIC_EDITION.md](PUBLIC_EDITION.md) for exactly how this public edition w
 
 ## License
 
-No license has been chosen yet. Until one is added, the usual copyright applies: you may read and run the code, but not redistribute or reuse it.
+Copyright 2026 EveMissLab.
+
+- **Code** — Python sources, tests, scripts, shell and PowerShell runners, Lean files and the website build: [Apache License 2.0](LICENSE).
+- **Documentation, evidence and figures** — Markdown documents, JSON evidence and certificate records, text logs and images: [Creative Commons Attribution 4.0 International](LICENSE-CC-BY-4.0).
+
+When you reuse AGPM results, please cite "AGPM — Algebraic-Geometric Proof Methodology, EveMissLab" with a link to this repository.
