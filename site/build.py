@@ -27,7 +27,9 @@ CASE = dict(id='moser-convex-cover', source_commit=PIN, source_url=SOURCE,
             continuous_geometry_bridge='LITERATURE_ARGUMENT_NOT_FORMALIZED_IN_LEAN',
             manuscript_status='NOT_RELEASED', certificate_package='NOT_RELEASED_UNTIL_INDEPENDENT_REPLAY',
             sigmas=['-198/17','-1','21/47','41/62'], offsets=['0','0','9653/18527','6156/13819'],
-            gzip_sha256='68f8f60a7932c7f460ee9190c9d2452f47f7e6cf192f2b987686367528f46e15')
+            certificate_file='cert_hyb50_024569_k45.json.gz',
+            certificate_gz_sha256='4e388c482e1f0d2709211b6eedee6d30660ba1e5871353648576480c7b0fab2a',
+            certificate_json_sha256='68f8f60a7932c7f460ee9190c9d2452f47f7e6cf192f2b987686367528f46e15')
 
 TEXT = {
 'en': dict(lang='en', nav=['Method','Case studies','Scientific computing','Evidence'],
@@ -292,7 +294,8 @@ def build():
                  f'<div><dt>area</dt><dd>{CASE["area_exact"]}</dd></div>'
                  f'<div><dt>σ</dt><dd>{", ".join(CASE["sigmas"])}</dd></div>'
                  f'<div><dt>h</dt><dd>{", ".join(CASE["offsets"])}</dd></div>'
-                 f'<div><dt>SHA-256 (gzip)</dt><dd>{CASE["gzip_sha256"]}</dd></div>'
+                 f'<div><dt>SHA-256 (.json.gz)</dt><dd>{CASE["certificate_gz_sha256"]}</dd></div>'
+                 f'<div><dt>SHA-256 (JSON)</dt><dd>{CASE["certificate_json_sha256"]}</dd></div>'
                  f'<div><dt>Open Problem 6.7</dt><dd>t* &gt; 6.85° — certificate package <code>{PIN[:7]}</code>, released after the independent replay.</dd></div>'
                  f'</dl></section><section><div class="sec-head"><h2>{t["references"]}</h2></div>{sources}</section>')
         write(f'{lang}/cases/moser/index.html',page(lang,f'{lang}/cases/moser/',t['case_title'],details))
