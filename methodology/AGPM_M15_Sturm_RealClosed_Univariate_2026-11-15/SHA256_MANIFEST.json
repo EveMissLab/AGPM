@@ -6,7 +6,7 @@
       "sha256": "b219adb196cf6bfadb08a7f78ac5cfe7bc8a39572e4411bcf8c0fcdca7e06ca6"
     },
     {
-      "bytes": 7174,
+      "bytes": 7166,
       "path": "M15_DELTA_ONLY/docs/M15_EXECUTABLE_CONTRACT.md",
       "sha256": "9700f70afd70ed0cb9eb7a6eaca92c0269c3b9ebdd9a0d3665348be12a3f6892"
     },
@@ -191,11 +191,6 @@
       "sha256": "77982c88a2f6a6dc5ce838e4110967fa2e957ae14aee05c15eb5eb0969dfaba8"
     },
     {
-      "bytes": 24709,
-      "path": "M15_DELTA_ONLY/paper/AGPM_M15_代數實根隔離與一維實閉域精確量詞證書_正式UTF8.md",
-      "sha256": "e6b94e50f2f52a73f1d6e551456f631936d28b69ba8e3dfd95124912d4d14925"
-    },
-    {
       "bytes": 3702,
       "path": "M15_DELTA_ONLY/references/M14_SOURCE_SNAPSHOTS.json",
       "sha256": "aa514f89ee039a8033d4c76b42b5d1d7bf7697ba579d0cc4b4febfb33e5158d0"
@@ -236,9 +231,9 @@
       "sha256": "4b2518c4ad2eb9751b3e0e11a87ef3cfd8a12ee3b9a6fd095ee2952e2678ece5"
     },
     {
-      "bytes": 3258,
+      "bytes": 3260,
       "path": "M15_DELTA_ONLY/scripts/run_local_validation.ps1",
-      "sha256": "4ac84ceb0b5b9fdafdbae79c1b985f288a8d33c64649eb50169205294ef53db1"
+      "sha256": "0b07d4fa8fb366603e2343b11876b37ff551c21867f2b3aa882fd34ef023eb7e"
     },
     {
       "bytes": 2047,
@@ -276,7 +271,7 @@
       "sha256": "c317b2b4b5c696e4dcdb7390078f3d831d0aa161507dcca2801b2e988a9a473f"
     },
     {
-      "bytes": 3113,
+      "bytes": 3089,
       "path": "README.md",
       "sha256": "3f534474c1e89f33268500611d6386be2797561d0077ca3cecd3783eb4bbcebb"
     },

@@ -1,0 +1,15 @@
+{
+  "schema": "agpm-demo-m1-pi-annulus-v1",
+  "pi_terms": 12,
+  "annulus": {"center": ["0", "0"], "shell": 1,
+              "meaning": "points p with pi <= |p - center| < 2*pi (M1 atom OuterPi(center, 1))"},
+  "boxes": [
+    {"id": "box_inside_annulus", "axes": [["4", "5"], ["0", "1"]], "expected_claim": "FULL_PROVED"},
+    {"id": "box_inside_hole",    "axes": [["0", "1"], ["0", "1"]], "expected_claim": "EMPTY_PROVED"},
+    {"id": "box_straddles_r_pi", "axes": [["3", "4"], ["0", "1"]], "expected_claim": "UNKNOWN"}
+  ],
+  "negative_control": {
+    "description": "Take the accepted FULL certificate for [4,5)x[0,1) and change only its box to [3,4)x[0,1), which straddles the circle r = pi.",
+    "tampered_axes": [["3", "4"], ["0", "1"]]
+  }
+}

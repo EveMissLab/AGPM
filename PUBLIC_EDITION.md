@@ -8,6 +8,7 @@ This repository is a public edition derived from EveMissLab's private AGPM resea
 |---|---|---|
 | `methodology/` | branch `feat/agpm-m28-formal-kernel-bridge` | `836d9ddc2db20120510aa6589c830686ccab7d99` |
 | `moser/` | branch `feat/agpm-moser-kt-r01-kakeya-transfer` | `3e0255dfdddf3a339442e392b9c2769964fa242d` |
+| `moser-record/` | `research/moser_world_record_2026/` and `tests/test_moser_world_record_smoke.py` on branch `feat/agpm-moser-sub0246-world-record` | `e9c5678265acd251a912361f12dc3c1dcef55882` |
 | `site/` | branch `feat/agpm-site`, then edited for the public links | `792f947c8f9a069bb621f23ba98c8bc7d79420b5` |
 
 ## Excluded
@@ -23,3 +24,23 @@ This repository is a public edition derived from EveMissLab's private AGPM resea
 3. **Website links** (`site/build.py`) point at this repository; the record's certificate commit is named but not linked.
 
 Some documents still name the private repository by its former name; they describe where the work was done and are kept as written.
+
+## Added after the 2026-12-10 independent audit
+
+See [audits/2026-12-10/](audits/2026-12-10/README.md).
+
+4. **`moser-record/`** was added once the independent replay was complete. The package files are byte-identical to the private commit and are pinned by the package's own `SHA256_MANIFEST.json`.
+   - The smoke test moved to `moser-record/tests/`, and only its package-root line changed.
+   - `AUDIT.md` was added next to the authors' README.
+5. **M13–M28 release checks** had been broken by this derivation, and are now fixed:
+   - The excluded papers were still listed in the 16 milestone manifests. Those entries are removed.
+   - The 26 digests rewritten in step 2 had kept their old byte sizes. The sizes are now corrected.
+   - Six scripts required a paper file on disk. The `verify_release.py` of M13, M18, M26 and M27 now skip that check when the paper is absent. M23's check, in `M23_DELTA_ONLY/scripts/validate_canonical_math.py`, is switched off. M22's `M22_DELTA_ONLY/scripts/validate_canonical_math.py` validates only the paper, so it now reports SKIPPED when the paper is absent. Each changed line is marked `# public edition: paper withheld`, and its manifest entry is updated.
+   - Result: all 16 `verify_release.py` pass, and so do all 16 `run_local_validation.ps1` one-click runs. They were run on Windows; M28's run also builds its Lean files.
+6. **Two bugs present in the private repository too** are fixed here:
+   - the M15 `run_local_validation.ps1` would not parse (`${LASTEXITCODE}`);
+   - `M28_DELTA_ONLY/tests/test_m28.py` read files without `encoding='utf-8'`, so it failed on non-UTF-8 Windows locales.
+7. **Still open:**
+   - The cross-milestone upstream pins in M14, M16, M17 and M18 still name the private manifests. They are used only by `verify_parent --repo-root` against the private repository.
+   - The count of 54 stale entries in step 2 is the total for `methodology/` and `moser/` together. The audit counted 29 in `methodology/` alone.
+

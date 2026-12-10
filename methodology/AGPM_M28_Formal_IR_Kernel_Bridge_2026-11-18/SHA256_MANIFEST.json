@@ -22,7 +22,7 @@
       "sha256": "a62525f74c806ffc4c63aa7422be7db82786ba0ee70cda5ef067eb2e81720373"
     },
     {
-      "bytes": 1480,
+      "bytes": 1456,
       "path": "M28_DELTA_ONLY/docs/WINDOWS_LOCAL_ACCEPTANCE.md",
       "sha256": "5746df3de8c41014ebcd016e0bd8bd660475df8efed66960dd212cc6a79f5caf"
     },
@@ -272,11 +272,6 @@
       "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
     },
     {
-      "bytes": 18251,
-      "path": "M28_DELTA_ONLY/paper/AGPM_M28_形式化證書中介表示與Lean條件推論橋接_正式UTF8.md",
-      "sha256": "0d20424f03540fb7d2cfd6dc52b5b6bdac0a58a78b8837a60adca2f31cfcaae7"
-    },
-    {
       "bytes": 9521,
       "path": "M28_DELTA_ONLY/references/M26_PARENT_SHA256_PIN.json",
       "sha256": "b04b8c2b3e5542a2a23b3a10011f1baa74254bf631bf95ac93a394d96475500a"
@@ -362,9 +357,9 @@
       "sha256": "92cb9761698ac599e139fd8e7e020d26abc6a6b8a765b99c0901ddd60206e93f"
     },
     {
-      "bytes": 7859,
+      "bytes": 7907,
       "path": "M28_DELTA_ONLY/tests/test_m28.py",
-      "sha256": "b6d7d95d7fbad7a001d2b670dc179af412158b4f2fbc2fe7a2ee40914de99783"
+      "sha256": "a15cf124676993671a56aac2c644b2b40ca05236a48f1437f0557ec3e7a81e44"
     },
     {
       "bytes": 118,

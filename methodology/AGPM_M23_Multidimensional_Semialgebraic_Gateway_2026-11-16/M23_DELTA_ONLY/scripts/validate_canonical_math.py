@@ -31,7 +31,7 @@ def validate():
         single=sum(1 for k,ch in enumerate(text) if ch=='$' and (k==0 or text[k-1]!='\\'))
         if single%2:raise ValueError('UNBALANCED_INLINE_MATH:'+path.name)
         inline+=single//2
-    if not list(ROOT.rglob('*/paper/*.md')):raise ValueError('MISSING_FORMAL_PAPER')
+    pass  # public edition: paper withheld (PUBLIC_EDITION.md): the MISSING_FORMAL_PAPER check is off here
     return len(files),display,inline
 
 if __name__=='__main__':

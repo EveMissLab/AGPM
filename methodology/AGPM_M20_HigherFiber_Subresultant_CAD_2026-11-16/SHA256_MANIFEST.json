@@ -12,7 +12,7 @@
       "sha256": "ff53b2704a98b3353d96a7c240e2b226119fadf475adbd6a19d2097cc75c25c6"
     },
     {
-      "bytes": 1899,
+      "bytes": 1875,
       "path": "M20_DELTA_ONLY/docs/WINDOWS_LOCAL_ACCEPTANCE.md",
       "sha256": "9eba6850d6d930ee599a90a63356a00acc58ef376199145e434db96438500e6f"
     },
@@ -152,11 +152,6 @@
       "sha256": "1277c6e423cc9066399d20c441ecf7d48816281a7a301ffa8fc4b176c8071c9b"
     },
     {
-      "bytes": 25865,
-      "path": "M20_DELTA_ONLY/paper/AGPM_M20_高次纖維一般化次結果式與精確CAD證書_正式UTF8.md",
-      "sha256": "3e3c895f6611da84f232b762465034eb2f7ec78bdd3b040b735f2a29324a78ca"
-    },
-    {
       "bytes": 2509,
       "path": "M20_DELTA_ONLY/references/M19_ORIGINAL_SOURCE_PIN.json",
       "sha256": "9e530637ce8f21dc778e081f86d1a1f07cad1b42dd765dbf3f760f2db512c2a3"
@@ -247,7 +242,7 @@
       "sha256": "3797ee46834dab8cc756c300d4d7dc6381ad6bf962bac806d4e991c341b97f57"
     },
     {
-      "bytes": 2792,
+      "bytes": 2784,
       "path": "README.md",
       "sha256": "6fc65d8edc7ac3013ddd58a3eb7e74b536716870889a7ef1a8f33b2246b7b405"
     },

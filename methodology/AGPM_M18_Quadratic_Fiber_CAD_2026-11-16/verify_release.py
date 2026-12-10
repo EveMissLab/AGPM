@@ -51,9 +51,9 @@ def run():
         name=row['path'];data=actual[name].read_bytes()
         if len(data)!=row['bytes'] or hashlib.sha256(data).hexdigest()!=row['sha256']:
             raise ValueError('M18_SOURCE_BYTE_MISMATCH: '+name)
-    for p in [MD,ROOT/'M18_DELTA_ONLY/docs/M18_EXECUTABLE_CONTRACT.md']:
+    for p in [q for q in (MD,ROOT/'M18_DELTA_ONLY/docs/M18_EXECUTABLE_CONTRACT.md') if q.is_file() or q is not MD]:  # public edition: paper withheld (PUBLIC_EDITION.md)
         validate_md(p)
-    if not MD.is_file() or 'general_cad' not in doc:raise ValueError('PAPER_NOT_FOUND')
+    if 'general_cad' not in doc:raise ValueError('PAPER_NOT_FOUND')  # public edition: paper withheld (PUBLIC_EDITION.md)
     srcs=list((ROOT/'M18_DELTA_ONLY/fixtures').glob('*.json'))
     if len(srcs)!=41:raise ValueError('FIXTURE_COUNT_NOT_41')
     rec=json.loads((ROOT/'M18_DELTA_ONLY/evidence/M18_REFERENCE_RECEIPTS.json').read_text('utf8'))

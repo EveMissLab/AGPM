@@ -37,7 +37,7 @@
       "sha256": "0d52eaeb99ed08f553bcc986b375e2842735e20a97b1abbb2002fc9d84aec4e6"
     },
     {
-      "bytes": 1065,
+      "bytes": 1041,
       "path": "M26_DELTA_ONLY/docs/WINDOWS_LOCAL_ACCEPTANCE.md",
       "sha256": "03b04ab277bf4c051f12bdbfa59fe334e17805e16002a074145b2b7afffc98d9"
     },
@@ -220,11 +220,6 @@
       "bytes": 22247,
       "path": "M26_DELTA_ONLY/fixtures/m25_native/M25_QUAD_LE_ZERO.json",
       "sha256": "bff5e169bf715aba29a031996dda80c6af11c7c15eb4f06bfcfa0d347c6899bf"
-    },
-    {
-      "bytes": 18596,
-      "path": "M26_DELTA_ONLY/paper/AGPM_M26_證明責任傳播假設解除完備性與跨域定理輸出契約_正式UTF8.md",
-      "sha256": "b4112ae387d9f763f87104a5e70cb3a54167a9a671df27414fc2fda18e8b819b"
     },
     {
       "bytes": 9070,
@@ -477,9 +472,9 @@
       "sha256": "81d3cff73462dbe218d6e7f870bd82e92597e19ac5fe9fd58bd2213f8e099f93"
     },
     {
-      "bytes": 3062,
+      "bytes": 3153,
       "path": "verify_release.py",
-      "sha256": "7e38bcebc66e946b1150491c69fe6a67948cac170bedd993de0bdd4d850e3a10"
+      "sha256": "d97f480e5e26e90783a50f5c6ccf0413568059e7bc413313a2813476e73923d9"
     }
   ],
   "guards": {

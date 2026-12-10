@@ -18,7 +18,7 @@
       "sha256": "508c5b8c6987a544b90f0af6fca72cdab88967a1de733ce4991d35983e7b87e0"
     },
     {
-      "bytes": 1822,
+      "bytes": 1790,
       "path": "M17_DELTA_ONLY/docs/WINDOWS_LOCAL_ACCEPTANCE.md",
       "sha256": "8fc553c7ca49a4367fe88033101569b498b51ccde97cbeb872b8d9587c26dab4"
     },
@@ -338,11 +338,6 @@
       "sha256": "1854bec83422bf66cf7a1097d45bc5d8b7dc96e8e43c480222768b8809d3b512"
     },
     {
-      "bytes": 19380,
-      "path": "M17_DELTA_ONLY/paper/AGPM_M17_實代數臨界截面與二維CAD精確提升_正式UTF8.md",
-      "sha256": "5ac096b25abedf9232969b85f68346da10aaeef6cbcc032a7602a07637c2c66e"
-    },
-    {
       "bytes": 2443,
       "path": "M17_DELTA_ONLY/references/M15_M16_UPSTREAM_PIN.json",
       "sha256": "03cdc8edd1be7cbbee2822413fc3231a47bf8ab14fd6ca0a73d45fac56a41ff1"
@@ -433,7 +428,7 @@
       "sha256": "124a27a3f509ba6b01df9fc9194bac860df15df9d74498244aa798bff8d9d06c"
     },
     {
-      "bytes": 2911,
+      "bytes": 2903,
       "path": "README.md",
       "sha256": "e369e709bf9e6e5ba39aecc8c419a8cf1f32d7931559fe91ff7a30e7372c7ffe"
     },

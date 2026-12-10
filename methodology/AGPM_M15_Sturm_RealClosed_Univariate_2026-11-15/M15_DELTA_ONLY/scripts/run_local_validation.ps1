@@ -11,7 +11,7 @@ function RunCheck {
     param([string[]]$CallArgs)
     & $PythonExe @CallArgs
     if ($LASTEXITCODE -ne 0) {
-        throw "M15_VALIDATION_FAILED: Python exit $LASTEXITCODE: $($CallArgs -join ' ')"
+        throw "M15_VALIDATION_FAILED: Python exit ${LASTEXITCODE}: $($CallArgs -join ' ')"
     }
 }
 try {

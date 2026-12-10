@@ -17,7 +17,7 @@
       "sha256": "56f2a772932ad4126e8a27dc8c65f10a4a6740a9b8e79b186dedd1164a951038"
     },
     {
-      "bytes": 3843,
+      "bytes": 3835,
       "path": "M27_DELTA_ONLY/docs/M27_EXECUTABLE_CONTRACT.md",
       "sha256": "0dc9b9ed40e690f7293f327103d25eb5fd9adb055c0db18d99b513e72cf17644"
     },
@@ -32,7 +32,7 @@
       "sha256": "b36cdfaff086481cf963c8a7188f7604308d0eae4c9cde42794112e2d38ce9c9"
     },
     {
-      "bytes": 1096,
+      "bytes": 1072,
       "path": "M27_DELTA_ONLY/docs/WINDOWS_LOCAL_ACCEPTANCE.md",
       "sha256": "a393b6b8089442855739119f10ce86b0be73f13e8be4d00c578bfd17c350ecb3"
     },
@@ -295,11 +295,6 @@
       "bytes": 14269,
       "path": "M27_DELTA_ONLY/fixtures/m26_native/M26_SCOPED_M25_QUAD_CONDITIONAL.json",
       "sha256": "971baa1c4ab2130c998cce0322fe405babf142964c79dda204b8cebd0c5d4c3c"
-    },
-    {
-      "bytes": 21470,
-      "path": "M27_DELTA_ONLY/paper/AGPM_M27_\u589e\u91cf\u8b49\u660e\u7dad\u8b77\u4f9d\u8cf4\u5dee\u5206\u8207\u8de8\u7248\u672c\u8b49\u66f8\u518d\u8a8d\u8b49_\u6b63\u5f0fUTF8.md",
-      "sha256": "531fbc13e8a64a1e9f44ecd32669a110c8b8fe63dc2837946eacf2e15527e60b"
     },
     {
       "bytes": 9521,
@@ -567,9 +562,9 @@
       "sha256": "7a767b218ab895fcc2147bacc7f76a2725c7beb67496776b0b4263dd5bfc155a"
     },
     {
-      "bytes": 3227,
+      "bytes": 3318,
       "path": "verify_release.py",
-      "sha256": "8b19d3837d1efb5e54e7a130d552453234c6c1933b93c7bcd633e8c3a9089b59"
+      "sha256": "d2bea2772b4f5ab22aefb0203243217a0395c31218978dc8aea0b46c41f45c01"
     }
   ],
   "guards": {

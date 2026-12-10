@@ -3,7 +3,7 @@
   "execution_status": "MODEL_CONTAINER_PRELOCAL_ONLY",
   "files": [
     {
-      "bytes": 5562,
+      "bytes": 5554,
       "path": "M22_DELTA_ONLY/docs/M22_EXECUTABLE_CONTRACT.md",
       "sha256": "6e7da10fba5fe546ca13e61a53a901b03a3df59bec5ba9fe8e2a0351f41cdd57"
     },
@@ -18,7 +18,7 @@
       "sha256": "1cd039fffd53421643162db56c136344dd81750b92b6178fce8b7af6bfdac073"
     },
     {
-      "bytes": 2191,
+      "bytes": 2167,
       "path": "M22_DELTA_ONLY/docs/WINDOWS_LOCAL_ACCEPTANCE.md",
       "sha256": "71e9d5d75742f12f39bc0bcf5a6084d6b41e65bdd1e2bd3075474d56cdeb72b3"
     },
@@ -323,11 +323,6 @@
       "sha256": "d015ec5069e8e67233607d74a7d442d235ca549ddcf9beff183210ff33f06ac3"
     },
     {
-      "bytes": 27009,
-      "path": "M22_DELTA_ONLY/paper/AGPM_M22_高次代數基底泛型共同因子與統一次結果式證書_正式UTF8.md",
-      "sha256": "45d165512306b260b639d91db19790ff828812aa8f4005ca4421524a1a01158d"
-    },
-    {
       "bytes": 2557,
       "path": "M22_DELTA_ONLY/references/M21_PARENT_PIN.json",
       "sha256": "ff1c8492dec5d7696efcf525a4f510b7f21b34c3969ad5ff9ec7555822e312a7"
@@ -378,9 +373,9 @@
       "sha256": "3ce204fd249dab8c3e0becd589023d200bd7973b76d0e00ac34a47d7946b4e58"
     },
     {
-      "bytes": 2107,
+      "bytes": 2287,
       "path": "M22_DELTA_ONLY/scripts/validate_canonical_math.py",
-      "sha256": "3982f9c14843ab8b7777041d94a765da480f1c5809f2a73895cba8b5afc873eb"
+      "sha256": "147a8c6c708bc64ab609e17cd9b512f25dbee1da5a857191132c519597f4b0c0"
     },
     {
       "bytes": 2033,
@@ -468,7 +463,7 @@
       "sha256": "373871d863af8be4864f9e07eb248ce03427626a1fc31368938267fe6f27bb8f"
     },
     {
-      "bytes": 3412,
+      "bytes": 3404,
       "path": "README.md",
       "sha256": "a2b2d3129c32d0dc0388de729a0b4c600bc1825bd75257788dcb90557c9de239"
     },

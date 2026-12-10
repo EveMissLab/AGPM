@@ -40,5 +40,7 @@ def validate(path=PAPER):
     if displays<5 or inlines<5:raise ValueError('UNEXPECTEDLY_LITTLE_MATH')
     return displays,inlines
 if __name__=='__main__':
+    if not PAPER.is_file():  # public edition: paper withheld (PUBLIC_EDITION.md)
+        print('M22_CANONICAL_MATH: SKIPPED | public edition: paper withheld');raise SystemExit(0)
     display,inline=validate()
     print(f'M22_CANONICAL_MATH: PASS | display_pairs={display} | inline_pairs={inline} | UTF8_LF_ONLY')

@@ -1,0 +1,40 @@
+{
+  "schema": "agpm-demo-m8-fm-v1",
+  "note": "Same source data as cases 11 and 21 of methodology/scripts/run_agpm_m8.py. Each constraint is coeffs . (x1, x2, y) + bias  REL  0, REL in {le, lt}.",
+  "common": {
+    "base_axes": [["1", "2"], ["1", "2"]],
+    "side_condition": {
+      "band": {"axis": 0, "lower": "0", "upper": "4"},
+      "pi_microcell": {"center": ["0", "0"], "shell": 0, "radial_level": 0, "radial_index": 0,
+                       "angular_level": 2, "angular_index": 0}
+    },
+    "pi_terms": 12
+  },
+  "cases": [
+    {"id": "all_some_x_dependent_interval",
+     "mode": "ALL_SOME",
+     "fiber_interval": ["0", "2"],
+     "depth": 1,
+     "constraints": [
+       {"coeffs": ["1", "0", "-1"], "bias": "-1", "relation": "le"},
+       {"coeffs": ["-1", "0", "1"], "bias": "1/2", "relation": "lt"}
+     ],
+     "expected_verdict": "ACCEPTED_M8_ALL_BASE_SOME_REAL_FIBER_PROVED"},
+    {"id": "no_pair_needs_split",
+     "mode": "NO_PAIR",
+     "fiber_interval": ["0", "2"],
+     "depth": 1,
+     "constraints": [
+       {"coeffs": ["1", "0", "-1"], "bias": "-1", "relation": "le"},
+       {"coeffs": ["-1", "0", "-1"], "bias": "2", "relation": "le"},
+       {"coeffs": ["0", "0", "1"], "bias": "-1/2", "relation": "lt"}
+     ],
+     "expected_verdict": "ACCEPTED_M8_ALL_BASE_NO_REAL_FIBER_PROVED"}
+  ],
+  "negative_control": {
+    "description": "Make the NO_PAIR statement false by relaxing y < 1/2 to y <= 1/2 (then x1 = 3/2, y = 1/2 is a pair), regenerate the projection honestly, and transplant the old NO_PAIR proof onto it.",
+    "case": "no_pair_needs_split",
+    "constraint_index": 2,
+    "new_relation": "le"
+  }
+}

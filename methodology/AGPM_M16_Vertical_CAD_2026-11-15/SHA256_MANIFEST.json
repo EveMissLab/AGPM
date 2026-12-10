@@ -6,7 +6,7 @@
       "sha256": "62881bb6164734b387fd8ab0a8007aecbc56a33b01b1992e76b64a01c46b86d2"
     },
     {
-      "bytes": 7269,
+      "bytes": 7261,
       "path": "M16_DELTA_ONLY/docs/M16_EXECUTABLE_CONTRACT.md",
       "sha256": "b99d7c2d430b6ef876819c44b338cc269e24224f0ee8de66f6650b2b883a287e"
     },
@@ -266,11 +266,6 @@
       "sha256": "1854bec83422bf66cf7a1097d45bc5d8b7dc96e8e43c480222768b8809d3b512"
     },
     {
-      "bytes": 20725,
-      "path": "M16_DELTA_ONLY/paper/AGPM_M16_二維垂直仿射胞分解與完整符號證書_正式UTF8.md",
-      "sha256": "b1d8ba5539524d0f0c5638489970a58cd1fc4b6dd0ce93fe2ab25199743bee40"
-    },
-    {
       "bytes": 1638,
       "path": "M16_DELTA_ONLY/references/M15_PARENT_PIN.json",
       "sha256": "25b5f7a0541401d720aebd74e57c5af3e05a80e5eaf39530d3081acb4a838ba7"
@@ -356,7 +351,7 @@
       "sha256": "5911cc049b9696dc8d54c04a7433d92d56a87c6e9e029221d0d589ea88cb69d7"
     },
     {
-      "bytes": 3389,
+      "bytes": 3365,
       "path": "README.md",
       "sha256": "b44c75335e5b01c69d4accef3b5253c294b8d56319b8427f675be339f177fd15"
     },

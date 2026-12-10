@@ -25,7 +25,7 @@
       "sha256": "c59d327562ad910a62f76725d0f4dff208df60104f11d11c7239849872c90219"
     },
     {
-      "bytes": 1644,
+      "bytes": 1636,
       "path": "M23_DELTA_ONLY/docs/WINDOWS_LOCAL_ACCEPTANCE.md",
       "sha256": "66a0043fa73ea8a1f931a357e0beff669d9d5d3b3b93d7c8a9c65aa57a1466f5"
     },
@@ -225,11 +225,6 @@
       "sha256": "734c017ea269ef71dcc1533c7d03cee35724c04dbdcdacbb32d54a1c72954b30"
     },
     {
-      "bytes": 20399,
-      "path": "M23_DELTA_ONLY/paper/AGPM_M23_多維半代數投影證書拼接與全域幾何回譯_正式UTF8.md",
-      "sha256": "1e86e2b45c57a95bf8f65fa1b28565edef93d84921c11c098241b8b41ed064d6"
-    },
-    {
       "bytes": 2411,
       "path": "M23_DELTA_ONLY/references/M22_PARENT_PIN.json",
       "sha256": "963225a291089356a312aae2536938a896fae75fa63552f69df2b4c1a9c3e109"
@@ -270,9 +265,9 @@
       "sha256": "c76d038f9547334d9225f3f177df404c14200f55f599095a6c6a38c6e8ab9e2a"
     },
     {
-      "bytes": 1748,
+      "bytes": 1770,
       "path": "M23_DELTA_ONLY/scripts/validate_canonical_math.py",
-      "sha256": "28b4d2c6538820bcaa192c6b62f4c15d7984816965fafd521038a6d2532d7c39"
+      "sha256": "6e3683b7a6c36852f9a14edf160b54210a2d4829a42f19fe19a64493feb5f74c"
     },
     {
       "bytes": 1937,
@@ -305,7 +300,7 @@
       "sha256": "98b290bb30bec1d8fc69072b4ac9e1ddc6c5456ec8cb13b2963b2b1b3606a32b"
     },
     {
-      "bytes": 2668,
+      "bytes": 2644,
       "path": "README.md",
       "sha256": "6759ebbec701b7b3404e2cdb6da171eac655bfb790933529b27d0af33fffa753"
     },

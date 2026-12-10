@@ -12,7 +12,7 @@
       "sha256": "ae102e7c9e8c57e6b902a16d664cd90abd32411e2929f6df2ba31ab745becaf2"
     },
     {
-      "bytes": 1300,
+      "bytes": 1276,
       "path": "M19_DELTA_ONLY/docs/WINDOWS_LOCAL_ACCEPTANCE.md",
       "sha256": "6c440d9dde6ecdaf20e42678f55f4e26cf9ccde7cc628522b8d3e187b81c3435"
     },
@@ -392,11 +392,6 @@
       "sha256": "457803a82b2885ef57eb4d4f7a9387b6044719443b1180bba1c9889948d7a857"
     },
     {
-      "bytes": 21154,
-      "path": "M19_DELTA_ONLY/paper/AGPM_M19_\u5171\u540c\u56e0\u5b50\u5206\u5c64\u96f6\u5316\u622a\u9762\u8207\u9000\u5316CAD\u8b49\u66f8_\u6b63\u5f0fUTF8.md",
-      "sha256": "2403fc48d8fab8c33832681b643f1e570a1536c33f2ac1fca46f4ddc1ffdf6e7"
-    },
-    {
       "bytes": 7308,
       "path": "M19_DELTA_ONLY/references/M18_PARENT_SHA256_PIN.json",
       "sha256": "988fc7c945fee372bab8bd2833bf2c4412bf6b253aa01e3c420b555828257a0d"
@@ -517,7 +512,7 @@
       "sha256": "b473ca10d05b0a70ad4006607eb7d55c43be56572d9deb3ac9021613e928ec44"
     },
     {
-      "bytes": 2865,
+      "bytes": 2857,
       "path": "README.md",
       "sha256": "86620c908759a5ea1366b40d935e75c45584d0d86b436ca70f4e1d9a0ac7826d"
     },

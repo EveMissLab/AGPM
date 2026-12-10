@@ -86,11 +86,6 @@
       "sha256": "3a14d94a7ce47251ba0b307873503746a11c7e985ef6d0c5123b74a70c236465"
     },
     {
-      "bytes": 18012,
-      "path": "M14_DELTA_ONLY/paper/AGPM_M14_半代數幾何與非線性全域證書_正式UTF8.md",
-      "sha256": "22dfc75e2ad24f4603debc8461ab5b3b1c81db202b551bb527da66b16651fd6d"
-    },
-    {
       "bytes": 1743,
       "path": "M14_DELTA_ONLY/references/M13_UPSTREAM_PIN.json",
       "sha256": "df92fb9a7628373edcd11db9aa7cef6e92327ba9d2d9a08e7bf998a81976454e"

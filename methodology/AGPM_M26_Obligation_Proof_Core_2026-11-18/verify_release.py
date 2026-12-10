@@ -42,7 +42,8 @@ def checked():
             text_files+=1
     docs=sorted(ROOT.rglob('*.md'),key=lambda p:p.relative_to(ROOT).as_posix())
     for p in docs:check_math(p)
-    if (D/'paper/AGPM_M26_證明責任傳播假設解除完備性與跨域定理輸出契約_正式UTF8.md').stat().st_size<10000:
+    _paper=D/'paper/AGPM_M26_證明責任傳播假設解除完備性與跨域定理輸出契約_正式UTF8.md'
+    if _paper.is_file() and _paper.stat().st_size<10000:  # public edition: paper withheld (PUBLIC_EDITION.md)
         raise ValueError('CANONICAL_PAPER_TOO_SHORT')
     return len(entries),text_files,len(docs)
 

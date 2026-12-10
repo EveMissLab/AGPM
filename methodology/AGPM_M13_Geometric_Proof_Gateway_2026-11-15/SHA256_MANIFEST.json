@@ -56,11 +56,6 @@
       "sha256": "0808d6d9c7faa3e23f011b946de07050e96bb6fd4b5f49226cf5fc1a54e278a6"
     },
     {
-      "bytes": 18740,
-      "path": "M13_DELTA_ONLY/paper/AGPM_M13_全域幾何證書網關_正式UTF8.md",
-      "sha256": "69e4618a96455cf0b838772309c7105b8c98034f792b4b1ae447ef1d726f2230"
-    },
-    {
       "bytes": 725,
       "path": "M13_DELTA_ONLY/references/M12_UPSTREAM_PIN.json",
       "sha256": "a730fb1d89536394155e0a95371c8552b08119544b176ff67846e64dc5f441fe"
@@ -111,14 +106,14 @@
       "sha256": "6fbcd63bdf77538e14b1873ce6fa9aedfe2ac58a137cee0f2f6e817d5019eb27"
     },
     {
-      "bytes": 1968,
+      "bytes": 1960,
       "path": "README.md",
       "sha256": "4de10e48359b0457072d3f8f5585b1cbc068f06c0c85df2d29a03881f8305673"
     },
     {
-      "bytes": 2987,
+      "bytes": 3060,
       "path": "verify_release.py",
-      "sha256": "3f5464d14bcd72e75292c736926e53aeb947e6839b6eb5d0f9975a4521d8f17e"
+      "sha256": "a6918f5e84aadeea918815cc3bf1bf5ea41a310f31652df2598c859c2f13343e"
     }
   ],
   "grh_proved": false,

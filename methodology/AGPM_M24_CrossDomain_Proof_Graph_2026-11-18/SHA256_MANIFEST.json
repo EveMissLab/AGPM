@@ -22,7 +22,7 @@
       "sha256": "7eb84235c6136bd06d20cb5a02e9db8144fab7c0c5d3d3406135e9854dfa5971"
     },
     {
-      "bytes": 1638,
+      "bytes": 1614,
       "path": "M24_DELTA_ONLY/docs/WINDOWS_LOCAL_ACCEPTANCE.md",
       "sha256": "f8e19afddef7bd8ffe3eb01cb80ca8af7eed201562245a0958fecc6fa3b9e92d"
     },
@@ -150,11 +150,6 @@
       "bytes": 1052,
       "path": "M24_DELTA_ONLY/fixtures/M24_UNIFORM_ZZERO.json",
       "sha256": "6bd6352b1caa40f5acbac2d9aa28cd7539eb18c6da3ef3e9ba4be4dcc9596735"
-    },
-    {
-      "bytes": 23004,
-      "path": "M24_DELTA_ONLY/paper/AGPM_M24_跨域證書組合來源語義轉譯與可信證明圖_正式UTF8.md",
-      "sha256": "f6ec40f845bbc91697bca91a046a8e196d942bd89b99929a7b2fa6501976957e"
     },
     {
       "bytes": 5808,
@@ -317,7 +312,7 @@
       "sha256": "c7f4a61ac3a2c1a25fb99e1dd48e25ecff45e25f3f0b4f93ef99be18776c9330"
     },
     {
-      "bytes": 2944,
+      "bytes": 2936,
       "path": "README.md",
       "sha256": "70e2d38175d55d7ff3665a4c7a5538a7f6479fa8e01681e30d55bbe26e03e5fd"
     },

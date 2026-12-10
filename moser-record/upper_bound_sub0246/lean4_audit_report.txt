@@ -1,0 +1,42 @@
+=== AGPM x Moser's Worm Problem — Full End-to-End Lean 4.36.0 Kernel Audit Report ===
+Certificate : cert_keller_09992x_SUB0246.json.gz
+Exact Area  : 11186145195985740116073689254337/45483549599250000000000000000000 (0.245938263274 < 0.246)
+SHA256 (gz) : f8a6f6fb55535027d63b9780384fec722ed835a6d7243755e4600c545d10ccc3
+SHA256 (raw): a9af4b78774b63437074bd29b43585629c8cd45f57346e9ba7957bf4ab3129f7
+Toolchain   : Lean 4.36.0 (pure core; ZERO mathlib, ZERO external deps, ZERO sorryAx, ZERO native_decide)
+Modules     : 158 .lean -> 158 .olean (Core, Geometry, 14 MatShards, Matrices, 140 Leaf Shards, Main)
+
+--- Captured Output (14-core parallel kernel audit) ---
+Prepared 11164 leaves & 493 O(2) matrices in 23.6s -> exporting full Lean 4.36.0 suite...
+  [BASE] Core.lean -> .olean PASS (1.77s)
+  [BASE] Geometry.lean -> .olean PASS (2.67s)
+Compiling 14 matrix shards across 14 cores...
+  [MAT 1/14] MatShard_13.lean PASS (46.7s)
+  [MAT 14/14] MatShard_03.lean PASS (56.0s)
+  [BASE] Matrices.lean -> .olean PASS (1.57s)
+Compiling 140 leaf shards across 14 cores...
+  [1/140] Shard_011.lean PASS (127.8s)
+  [14/140] Shard_001.lean PASS (183.7s)
+  [28/140] Shard_026.lean PASS (150.4s)
+  [42/140] Shard_033.lean PASS (228.7s)
+  [56/140] Shard_059.lean PASS (115.8s)
+  [70/140] Shard_073.lean PASS (124.9s)
+  [84/140] Shard_093.lean PASS (91.3s)
+  [98/140] Shard_098.lean PASS (90.0s)
+  [112/140] Shard_102.lean PASS (210.6s)
+  [126/140] Shard_121.lean PASS (142.4s)
+  [140/140] Shard_137.lean PASS (107.4s)
+Compiling Main.lean (unified master theorem + exhaustive tree coverage + axiom audit)...
+  [MAIN] Main.lean PASS (102.33s)
+    'MoserUBCore.cayleyUnit_norm_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'MoserUBCore.cayleyRot_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+    'MoserUBMain.world_record_certificate_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+FULL END-TO-END LEAN 4.36.0 KERNEL AUDIT: ALL_PASS=True, lean_time=1549.3s, total_time=1574.1s
+
+--- Pure-Stdlib Zero-Float Independent Verifier (verify_ub_certificate.py) ---
+VERIFIED 100% EXACT ZERO-FLOAT UNIVERSAL COVER: SUB-0.246 K4-keller_09992x (area=0.2459383 < 0.246)
+  Exact area      = 11186145195985740116073689254337/45483549599250000000000000000000 = 0.245938263274
+  Exact diam^2    = 1.02997848 > 1 (verts=4, wedge_triples=2)
+  Tree checked    = 11164 leaves, 22327 nodes, min B = 1.00000003 >= 1
+  SHA256 (raw)    = a9af4b78774b63437074bd29b43585629c8cd45f57346e9ba7957bf4ab3129f7
+  Verify time     = 371.72s (ZERO floats in proof checks!)

@@ -18,7 +18,7 @@
       "sha256": "375d020d0f4452ac2d8ccb1361bababa956c98df928315a0995a8573a439b02b"
     },
     {
-      "bytes": 3073,
+      "bytes": 3049,
       "path": "M21_DELTA_ONLY/docs/WINDOWS_LOCAL_ACCEPTANCE.md",
       "sha256": "cc05308c7d8dbe6db3cc28e760eba4d34fbf24e03e70a45727b23821ea2ca0d1"
     },
@@ -281,11 +281,6 @@
       "bytes": 447,
       "path": "M21_DELTA_ONLY/fixtures/m21_new/UNSUPPORTED_CUBIC_X_CRITICAL.json",
       "sha256": "3a8c3b5a508dbec8af075f8a35fac3b0c067d5d90a59cfeaa40f82b7d43d9061"
-    },
-    {
-      "bytes": 24598,
-      "path": "M21_DELTA_ONLY/paper/AGPM_M21_\u4e8c\u6b21\u4ee3\u6578\u57fa\u5e95\u9ad8\u6b21\u7e96\u7dad\u8207\u7cbe\u78ba\u7b26\u865f\u6c7a\u5b9a\u8b49\u66f8_\u6b63\u5f0fUTF8.md",
-      "sha256": "f6b984292e40333de6cbea63a0f086d21c7cd0414116f60891a09cd8070ddf24"
     },
     {
       "bytes": 6884,

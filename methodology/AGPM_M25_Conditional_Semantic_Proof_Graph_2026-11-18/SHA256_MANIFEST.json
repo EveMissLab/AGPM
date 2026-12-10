@@ -32,7 +32,7 @@
       "sha256": "abc9a164d1d2fd417615c1051a1d1586e3892e912301446d276341cb278140bb"
     },
     {
-      "bytes": 1244,
+      "bytes": 1236,
       "path": "M25_DELTA_ONLY/docs/WINDOWS_LOCAL_ACCEPTANCE.md",
       "sha256": "c88a1da8ba1e93a2b39cd94c3aa0158749b14410b9a2cbe3e840a8fdd1183ac2"
     },
@@ -215,11 +215,6 @@
       "bytes": 634,
       "path": "M25_DELTA_ONLY/fixtures/M25_UNBOUNDED_X.json",
       "sha256": "f6712b02850cd1c7eaf244f560c5d0f393b11a609e63d4b24ab755e5f0b5c198"
-    },
-    {
-      "bytes": 22370,
-      "path": "M25_DELTA_ONLY/paper/AGPM_M25_證書語義介面擴充條件化證明圖與跨模組可信組合_正式UTF8.md",
-      "sha256": "7f1577c19c98a216a1fb9911fd282fc171acae3f3b2b8fbfaceec02c61c63aab"
     },
     {
       "bytes": 10473,
@@ -452,7 +447,7 @@
       "sha256": "56557e79ae2651ff4b90c4d7aa156c7ef50566ea9fda7714b77bd8eacb99ca82"
     },
     {
-      "bytes": 3731,
+      "bytes": 3715,
       "path": "README.md",
       "sha256": "2e495ac3152c40e6dd2978d7361b544895b08121035271c08d067eda31d50cc2"
     },

@@ -4,3 +4,4 @@ __pycache__/
 site/dist/
 .wrangler/
 node_modules/
+.lake/

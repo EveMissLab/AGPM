@@ -1,0 +1,1 @@
+{"atoms":[{"coeffs":["-2","0","1"],"relation":"="}],"domain":{"lower":"0","lower_closed":true,"upper":"1","upper_closed":true},"formula":{"atom":0},"quantifier":"EXISTS","schema":"agpm-m15-univariate-source-v1","source_id":"SQRT2_IN_0_1","variable":"x"}

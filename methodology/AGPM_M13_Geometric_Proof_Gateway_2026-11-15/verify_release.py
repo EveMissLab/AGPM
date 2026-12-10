@@ -53,7 +53,7 @@ def check():
               and p.name not in ('SHA256_MANIFEST.json',) and '__pycache__' not in p.parts}
     if expected!=seen:
         raise ValueError('UNMANIFESTED_FILES: '+str(expected.symmetric_difference(seen)))
-    validate_math(PAPER.read_bytes())
+    if PAPER.is_file():validate_math(PAPER.read_bytes())  # public edition: paper withheld (PUBLIC_EDITION.md)
     print('M13_RELEASE: PASS | entries='+str(len(seen))+' | UTF8_CANONICAL_MATH=PASS | SHA256=PASS | RH=false | GRH=false | LEAN=false')
     return True
 

@@ -1,0 +1,24 @@
+{
+  "package": "moser_world_record_2026",
+  "champion_upper_bound": "291423475880985388473079503/1186143031396262074713588712",
+  "compact_sub0246_upper_bound": "11186145195985740116073689254337/45483549599250000000000000000000",
+  "open_problem_67_lower_bound_deg": "6.85",
+  "files": {
+    "open_problem_67_H685/MoserOpenProblem67.lean": "75f41ea661305b6a591c00d7d7b4b5d853a791d1030ded3da91dd652c63b3878",
+    "open_problem_67_H685/verify_H685_pure_rational.py": "9a9468ff5b98f6be252b08a3b19f9fdea89a6229b44f4f033f40e8ba571015c9",
+    "README.md": "434f8d3ac242d34903d2ff935bca179dafd91fb95dec0b100f02a0c18da7f94b",
+    "upper_bound_sub0246/cert_hyb50_024569_k45.json.gz": "4e388c482e1f0d2709211b6eedee6d30660ba1e5871353648576480c7b0fab2a",
+    "upper_bound_sub0246/cert_keller_09992x_SUB0246.json.gz": "f8a6f6fb55535027d63b9780384fec722ed835a6d7243755e4600c545d10ccc3",
+    "upper_bound_sub0246/cert_keller_09996x_WR.json.gz": "860989fcab27494ac50e93fc772d2c7b8fc75f8795a5b781dff82ee6bd05e4f3",
+    "upper_bound_sub0246/lean4_audit_report.txt": "4e1f726e86c9056ae81cd7b6a69eafdba5d3da6de904df6a463d80ec327c132d",
+    "upper_bound_sub0246/lean4_audit_report_024569.txt": "3d8235174620904fd2c605f25f4c1fe1c180aea7216cc695267bde905de4987e",
+    "upper_bound_sub0246/lean4_reference/Core.lean": "980596cc4cc17a8ff3c907bb73644e2834e8c044459e3c0c34282f05a068a415",
+    "upper_bound_sub0246/lean4_reference/Geometry.lean": "73c91765944a309bcf4db7b730bdcc660b9705744e0666d15086f3a195b8f3ce",
+    "upper_bound_sub0246/lean4_reference_024569/Core.lean": "980596cc4cc17a8ff3c907bb73644e2834e8c044459e3c0c34282f05a068a415",
+    "upper_bound_sub0246/lean4_reference_024569/Geometry.lean": "49584616dfbcf3cd08a47c9f509694984ff79e34c17d8a54a69e3801fd214e3e",
+    "upper_bound_sub0246/moser_ub_lean_full.py": "7239b74237cfbf9a8f4aa8f0676a993b68f8354591c07c652685e7d74703085b",
+    "upper_bound_sub0246/prover/moser_ub_turbo.py": "a60f7ea1c4e24edac0c7a1eaa212b8b53a9b9c6416c7a4e050131b6cc8244b4e",
+    "upper_bound_sub0246/prover/moser_ub_wr_engine.py": "326d2da5bf53d8eb7b36be0031c76015e5ea4c5bd8efafab055790702a617c87",
+    "upper_bound_sub0246/verify_ub_certificate.py": "9b6c3900146867a177950dfcd95e7ba0dff957f259d6076864f793a59fee6939"
+  }
+}

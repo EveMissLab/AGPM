@@ -45,7 +45,8 @@ def checked():
             text_count+=1
     markdown=sorted(ROOT.rglob('*.md'),key=lambda p:p.relative_to(ROOT).as_posix())
     for p in markdown:check_math(p)
-    if (DELTA/'paper/AGPM_M27_增量證明維護依賴差分與跨版本證書再認證_正式UTF8.md').stat().st_size<15000:
+    _paper=DELTA/'paper/AGPM_M27_增量證明維護依賴差分與跨版本證書再認證_正式UTF8.md'
+    if _paper.is_file() and _paper.stat().st_size<15000:  # public edition: paper withheld (PUBLIC_EDITION.md)
         raise ValueError('M27_INCOMPLETE_CANONICAL_PAPER')
     return len(entries),text_count,len(markdown)
 if __name__=='__main__':

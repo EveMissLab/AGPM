@@ -37,7 +37,7 @@ def tamper(ir,i):
 class CoreTests(unittest.TestCase):
     def test_expected_count(self):self.assertEqual(len(FIXTURES),13)
     def test_all_8_m26_rules_covered(self):
-        rules={x['rule'] for f in FIXTURES for x in json.loads(f.read_text())['nodes']}
+        rules={x['rule'] for f in FIXTURES for x in json.loads(f.read_text(encoding='utf-8'))['nodes']}
         self.assertEqual(rules,original_m26.RULES)
     def test_canonical_bytes_roundtrip(self):
         for f in FIXTURES:
@@ -61,8 +61,8 @@ class CoreTests(unittest.TestCase):
             for bad in (r'\bsorry\b',r'\baxiom\s+[A-Za-z]',r'\bnative_decide\b'):
                 self.assertNotRegex(code,bad)
     def test_source_type_is_opaque(self):
-        self.assertIn('SourceLiteral', (ROOT/'lean/AGPMFormalM28/Basic.lean').read_text())
-        self.assertNotIn('Mathlib', (ROOT/'lean/AGPMFormalM28/Basic.lean').read_text())
+        self.assertIn('SourceLiteral', (ROOT/'lean/AGPMFormalM28/Basic.lean').read_text(encoding='utf-8'))
+        self.assertNotIn('Mathlib', (ROOT/'lean/AGPMFormalM28/Basic.lean').read_text(encoding='utf-8'))
     def test_python_version_not_kernel_receipt(self):
         j=json.loads((ROOT/'evidence/M28_REFERENCE_INDEX.json').read_text('utf-8'))
         self.assertFalse(j['summary']['kernel_executed'])

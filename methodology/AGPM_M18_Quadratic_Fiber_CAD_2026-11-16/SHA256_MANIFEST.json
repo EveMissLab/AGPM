@@ -246,11 +246,6 @@
       "sha256": "83b50160e518af022e9ad20995c438aa3150f650d2ce741632c5ef228163220c"
     },
     {
-      "bytes": 20022,
-      "path": "M18_DELTA_ONLY/paper/AGPM_M18_二次纖維判別式分層與代數曲線CAD證書_正式UTF8.md",
-      "sha256": "e82daed98be5470562495750e51932aa7aedae6a5dfcb55af29f81ef29a78c44"
-    },
-    {
       "bytes": 76757,
       "path": "M18_DELTA_ONLY/references/M17_BRIDGE_SNAPSHOT.json",
       "sha256": "19ab966600756ff0c01cf115315560d5969cd7a9ee22faaf15c599724122c14c"
@@ -351,14 +346,14 @@
       "sha256": "4ce469157faffe9d2bf758345e54a4d19e89d2eba62d15f86d8ec80945f7a1bd"
     },
     {
-      "bytes": 3222,
+      "bytes": 3198,
       "path": "README.md",
       "sha256": "bb46b4b67ab75b613467398ee1be9ad575a8ab638bd910d2abb27beb886ed32d"
     },
     {
-      "bytes": 3913,
+      "bytes": 4044,
       "path": "verify_release.py",
-      "sha256": "6e6ccb0271735d3318abd047a3c2ea12be76842f810a4add2197904099f010df"
+      "sha256": "919879145b8ee6a26a5f17a10a25ea3f358b1c66a53bb42dfabf3c25296f046d"
     }
   ],
   "general_cad": false,
