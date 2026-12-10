@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use AGPM, please cite it as below."
+title: "AGPM — Algebraic-Geometric Proof Methodology"
+authors:
+  - family-names: "許"
+    given-names: "筌崴"
+    alias: "Neo.K"
+    affiliation: "EveMissLab"
+repository-code: "https://github.com/EveMissLab/AGPM"
+url: "https://agpm.evemisslab.com/"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+date-released: 2026-12-09

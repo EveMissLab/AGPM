@@ -252,7 +252,7 @@ def page(lang, path, title, body):
     t=TEXT[lang]; alt='zh' if lang=='en' else 'en'; suffix=path[len(lang)+1:]; canonical=f'{ORIGIN}/{path}'; other=f'/{alt}/{suffix}'
     nav=''.join(f'<a href="/{lang}/#{key}">{escape(label)}</a>' for key,label in zip(('method','cases','science','evidence'),t['nav']))
     return (f'<!doctype html><html lang="{t["lang"]}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<meta name="description" content="{escape(t["intro"],quote=True)}"><title>{escape(title)} | AGPM</title>'
+            f'<meta name="description" content="{escape(t["intro"],quote=True)}"><meta name="author" content="Neo.K（許筌崴）"><title>{escape(title)} | AGPM</title>'
             f'<link rel="canonical" href="{canonical}"><link rel="alternate" hreflang="{TEXT[alt]["lang"]}" href="{ORIGIN}{other}">'
             f'<link rel="alternate" hreflang="{t["lang"]}" href="{canonical}">'
             f'<meta name="theme-color" content="#f1f2ef" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0f1012" media="(prefers-color-scheme: dark)">'
@@ -260,7 +260,7 @@ def page(lang, path, title, body):
             f'<header class="plate"><div class="plate-in"><a class="mark" href="/{lang}/">AGPM<i>.</i></a><nav class="nav">{nav}</nav>'
             f'<a class="lang" href="{other}">{"繁體中文" if lang=="en" else "English"}</a></div></header>'
             f'<main class="shell">{body}</main>'
-            f'<footer><div class="shell"><p><a href="https://evemisslab.com/">{t["lab"]}</a><a href="https://amral.evemisslab.com/">{t["sister"]}</a></p><p>{t["pending"]}</p></div></footer>'
+            f'<footer><div class="shell"><p>Neo.K（許筌崴） · <a href="https://evemisslab.com/">{t["lab"]}</a><a href="https://amral.evemisslab.com/">{t["sister"]}</a></p><p>{t["pending"]}</p></div></footer>'
             f'</body></html>')
 
 

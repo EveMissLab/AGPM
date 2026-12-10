@@ -1,6 +1,6 @@
 # AGPM — Algebraic-Geometric Proof Methodology
 
-幾何代數證明方法論 · by [EveMissLab](https://evemisslab.com/) · website: <https://agpm.evemisslab.com/> (launching)
+幾何代數證明方法論 · by Neo.K（許筌崴）, [EveMissLab](https://evemisslab.com/) · website: <https://agpm.evemisslab.com/> (launching)
 
 AGPM is a research framework for translating mathematical statements into geometric and algebraic constraints, producing replayable certificates, and composing proof obligations across domains. Everything here is exact (rational arithmetic, `Fraction`) and checked by independent checkers.
 
@@ -34,9 +34,9 @@ See [PUBLIC_EDITION.md](PUBLIC_EDITION.md) for exactly how this public edition w
 
 ## License
 
-Copyright 2026 EveMissLab.
+Author: Neo.K（許筌崴）. Copyright 2026 EveMissLab.
 
 - **Code** — Python sources, tests, scripts, shell and PowerShell runners, Lean files and the website build: [Apache License 2.0](LICENSE).
 - **Documentation, evidence and figures** — Markdown documents, JSON evidence and certificate records, text logs and images: [Creative Commons Attribution 4.0 International](LICENSE-CC-BY-4.0).
 
-When you reuse AGPM results, please cite "AGPM — Algebraic-Geometric Proof Methodology, EveMissLab" with a link to this repository.
+When you reuse AGPM results, please cite Neo.K（許筌崴）, "AGPM — Algebraic-Geometric Proof Methodology", EveMissLab, 2026, with a link to this repository ([CITATION.cff](CITATION.cff)).
