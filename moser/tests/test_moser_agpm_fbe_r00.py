@@ -84,6 +84,29 @@ class TestMoserFbeR00(unittest.TestCase):
         tampered['exact_rationalized_snapshot']['snapped_placed_curves']['UnitSeg'][0] = ['-2/1', '0/1']
         self.assertFalse(checker.verify(tampered).accepted)
 
+    def test_reject_shrunk_curves_with_consistent_hull(self):
+        # Added 2026-12-10 after the independent audit: shrinking every curve by 19/20 and recomputing
+        # the hull consistently used to be accepted (area 0.2278, below the known lower bound).
+        from fractions import Fraction as F
+        tampered = copy.deepcopy(self.base_cert)
+        snap = tampered['exact_rationalized_snapshot']
+        k = F(19, 20)
+        fs = lambda q: f'{q.numerator}/{q.denominator}'
+        pts = []
+        for cid, vl in snap['snapped_placed_curves'].items():
+            nv = [[fs(F(x) * k), fs(F(y) * k)] for x, y in vl]
+            snap['snapped_placed_curves'][cid] = nv
+            pts += [(F(x), F(y)) for x, y in nv]
+        hull = checker._exact_hull(pts)
+        n = len(hull)
+        area = sum((hull[i][0] * hull[(i + 1) % n][1] - hull[i][1] * hull[(i + 1) % n][0] for i in range(n)), F(0)) / 2
+        snap['hull_vertices_exact'] = [[fs(x), fs(y)] for x, y in hull]
+        snap['hull_vertex_count'] = n
+        snap['hull_area_exact'] = fs(area)
+        res = checker.verify(tampered)
+        self.assertFalse(res.accepted)
+        self.assertIn('not unit length', res.detail)
+
     def test_reject_upgraded_evidence_level(self):
         tampered = copy.deepcopy(self.base_cert)
         tampered['converged_numerical_summary']['evidence_level'] = 'RIGOROUS_UPPER_BOUND'

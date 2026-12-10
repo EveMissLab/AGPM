@@ -45,7 +45,7 @@
 
 - **Reproduction.** All 31 rounds reproduce byte for byte.
 - **What the W-line is.** It demonstrates a certificate pipeline in a deliberately coarse model. Its best container has area ≈2.72, which is above the elementary radius-½ disk (≈0.785). It is **not** progress on the constant.
-- **FBE-R00 fails as a certificate.** Its checker never checks that the curves have unit length; shrunken curves were accepted, at an area below the known lower bound.
+- **FBE-R00 fails as a certificate.** Its checker never checked that the curves have unit length, so shrunken curves were accepted at an area below the known lower bound. The checker was fixed the same day, but FBE-R00 remains a floating-point exploration. Corrected wording for every round is in [moser/AUDIT_NOTES.md](../../moser/AUDIT_NOTES.md).
 - **Finite-suite areas need context.** Several rounds report areas for finite sets of curves (12 to 21 curves). These are not universal covers, and Keller's cover already does better for those curves.
 
 ## Recommended demonstrations (audited PASS)

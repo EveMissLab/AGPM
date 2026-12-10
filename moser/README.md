@@ -1,3 +1,5 @@
+> **Public edition note (2026-12-10).** This README is the original text from the private repository. The `paper/` folder it lists is withheld from this public edition. Several rounds in this folder describe their results more strongly than their evidence supports; read [AUDIT_NOTES.md](AUDIT_NOTES.md) first. The full audit is in [../audits/2026-12-10/moser-line-audit.md](../audits/2026-12-10/moser-line-audit.md).
+
 # AGPM (Algebraic-Geometric Proof Methodology)
 
 幾何代數證明方法論（AGPM）正典研究論文、演算法化契約與離線有限條件域證書驗證系統。

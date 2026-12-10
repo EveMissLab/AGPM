@@ -1,3 +1,5 @@
+> **Public edition note (2026-12-10).** This README is the original text from the private repository. The `paper/` folder it lists is withheld from this public edition. The "314 unit tests" figure is out of date: M0–M12 have 680 tests, and M0–M28 about 4,300. The independent audit of every milestone is in [../audits/2026-12-10/methodology-audit.md](../audits/2026-12-10/methodology-audit.md); runnable demonstrations are in [../demos/](../demos/README.md).
+
 # AGPM (Algebraic-Geometric Proof Methodology)
 
 幾何代數證明方法論（AGPM）正典研究論文、演算法化契約與離線有限條件域證書驗證系統。

@@ -139,7 +139,9 @@ class TestMoserAdsR02IntegrationAndAdversarial(unittest.TestCase):
         r01_root = ROOT / 'research/AGPM_Moser_Anchor_Depth_R01_20261123'
         self.assertTrue((r01_root / 'code/verify_package.py').is_file())
         self.assertTrue((r01_root / 'code/check_r01.py').is_file())
-        self.assertTrue((r01_root / 'paper/AGPM_Moser_Anchor_Depth_Critical_Sections_R01_20261123.md').is_file())
+        # The public edition withholds papers (see PUBLIC_EDITION.md at the repository root).
+        public_edition = (ROOT.parent / 'PUBLIC_EDITION.md').is_file()
+        self.assertTrue(public_edition or (r01_root / 'paper/AGPM_Moser_Anchor_Depth_Critical_Sections_R01_20261123.md').is_file())
 
 
 if __name__ == '__main__':

@@ -133,7 +133,9 @@ class TestMoserAdsR03IntegrationAndAdversarial(unittest.TestCase):
         self.assertTrue((r02_root / 'code/verify_package.py').is_file())
         self.assertTrue((r02_root / 'code/exact_geometry.py').is_file())
         self.assertTrue((r02_root / 'certificates/r02_exact_examples.json').is_file())
-        self.assertTrue((r02_root / 'parents/AGPM_Moser_Anchor_Depth_R01_20261123.zip').is_file())
+        # The public edition withholds release archives (see PUBLIC_EDITION.md at the repository root).
+        public_edition = (ROOT.parent / 'PUBLIC_EDITION.md').is_file()
+        self.assertTrue(public_edition or (r02_root / 'parents/AGPM_Moser_Anchor_Depth_R01_20261123.zip').is_file())
 
 
 if __name__ == '__main__':

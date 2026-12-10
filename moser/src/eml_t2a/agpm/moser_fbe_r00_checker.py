@@ -14,6 +14,9 @@ STRICT ISOLATION RULE:
      - Verifies exact rational hull area is strictly > 219/1000 (consistent with
        Route A) and < 29/50 (beating R_univ).
   3. Trajectory metadata consistency (monotonic curve additions, asymmetry > 0).
+  4. (Added 2026-12-10 after the independent audit.) Every snapped curve has length 1 up to the
+     rounding error of the snap grid. The checker still does NOT check that each snapped curve is
+     congruent to the curve it is named after; the snapshot remains a NUMERICAL_CANDIDATE.
 """
 from __future__ import annotations
 
@@ -96,6 +99,23 @@ def _exact_hull(points: list[tuple[F, F]]) -> list[tuple[F, F]]:
     return lo[:-1] + hi[:-1]
 
 
+def _sqrt_bounds(q: F, scale: int = 10 ** 12) -> tuple[F, F]:
+    """Exact rational bounds lo <= sqrt(q) <= hi for q >= 0 (integer square roots, no floats)."""
+    from math import isqrt
+    n = q.numerator * scale * scale // q.denominator          # floor(q * scale^2)
+    r = isqrt(n)
+    return F(r, scale), F(r + 2, scale)
+
+
+def _length_bounds(p_v: list[tuple[F, F]]) -> tuple[F, F]:
+    lo = hi = F(0)
+    for (x0, y0), (x1, y1) in zip(p_v, p_v[1:]):
+        a, b = _sqrt_bounds((x1 - x0) ** 2 + (y1 - y0) ** 2)
+        lo += a
+        hi += b
+    return lo, hi
+
+
 def verify(cert: dict) -> CheckResult:
     try:
         if not isinstance(cert, dict):
@@ -124,6 +144,16 @@ def verify(cert: dict) -> CheckResult:
             if not isinstance(vlist, list) or len(vlist) < 2:
                 return CheckResult(False, 'REJECTED', f'degenerate snapped curve {cid}')
             p_v = [(_q(p[0]), _q(p[1])) for p in vlist]
+            # Added 2026-12-10 after the independent audit: the snapshot must consist of unit-length
+            # curves up to rounding. Each vertex moves by at most sqrt(2)/(2D) when snapped to 1/D, so a
+            # polyline with s segments changes length by at most s*sqrt(2)/D < 3s/(2D).
+            den = snap.get('snap_denominator')
+            if type(den) is not int or den <= 0:
+                return CheckResult(False, 'REJECTED', 'missing snap_denominator')
+            tol = F(3 * (len(p_v) - 1), 2 * den)
+            lo, hi = _length_bounds(p_v)
+            if lo > 1 + tol or hi < 1 - tol:
+                return CheckResult(False, 'REJECTED', f'snapped curve {cid} is not unit length up to rounding')
             parsed_curves[cid] = p_v
             all_pts.extend(p_v)
 

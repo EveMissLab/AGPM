@@ -40,7 +40,12 @@ See [audits/2026-12-10/](audits/2026-12-10/README.md).
 6. **Two bugs present in the private repository too** are fixed here:
    - the M15 `run_local_validation.ps1` would not parse (`${LASTEXITCODE}`);
    - `M28_DELTA_ONLY/tests/test_m28.py` read files without `encoding='utf-8'`, so it failed on non-UTF-8 Windows locales.
-7. **Still open:**
-   - The cross-milestone upstream pins in M14, M16, M17 and M18 still name the private manifests. They are used only by `verify_parent --repo-root` against the private repository.
-   - The count of 54 stale entries in step 2 is the total for `methodology/` and `moser/` together. The audit counted 29 in `methodology/` alone.
+7. **Second round of fixes after the audit** (same day):
+   - **FBE-R00 checker.** It now requires every snapped curve to have length 1 up to the snap rounding, using exact integer square-root bounds. Curves shrunk by 19/20 are rejected, and a regression test covers this. The shipped FBE-R00 to R04 evidence still regenerates byte for byte.
+   - **Overclaiming wording.** [moser/AUDIT_NOTES.md](moser/AUDIT_NOTES.md) states what the evidence supports, round by round. The rounds' own documents are unchanged, because several are pinned by SHA-256 in their evidence ledgers. Both folder READMEs open with a public-edition note.
+   - **Tests.** A `tests/conftest.py` in both folders drops the stray module-level loop helpers (`test`, `test_poly`, `test_rotation`) that pytest collected as broken tests; unittest never saw them. The two ADS integration tests that asserted a withheld paper or archive now accept the public edition. The pinned test files are not edited.
+8. **Kept as is on purpose.** These record provenance in the private repository, which this repository cannot reproduce, so rewriting them would destroy what they record:
+   - the cross-milestone upstream pins in M14, M16, M17 and M18, and `verify_parent --repo-root`, which needs the private commits' Git ancestry and the original paper bytes;
+   - the parent gates of W13–W20.
+9. **Stale-entry count.** The 54 stale entries in step 2 are the total for `methodology/` and `moser/` together; the audit counted 29 in `methodology/` alone.
 

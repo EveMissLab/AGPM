@@ -2,7 +2,7 @@
 
 Independent audit by Claude (Anthropic), 2026-12-10, run on a copy of `methodology/` as first published. A delegated reviewer did the bulk of it; the lead reviewer re-checked the key findings directly (F1 reproduced; M28 Lean compiled, see the addendum).
 
-**Status in this repository:** F1, F3 and F4 are fixed in the commit that added this audit. After the fix, all 16 M13–M28 `verify_release.py` pass, and so do all 16 one-click `run_local_validation.ps1` runs. F2 (upstream pins used only with the private repository root) and F5–F9 are open.
+**Status in this repository:** F1, F3 and F4 are fixed in the commit that added this audit. After the fix, all 16 M13–M28 `verify_release.py` pass, and so do all 16 one-click `run_local_validation.ps1` runs. F9 (pytest helper artifact) is fixed by a `tests/conftest.py`. F2 is kept on purpose: the pins record provenance in the private repository. F5 (shared-kernel wording) and F7 (README) are addressed by notes in this audit and at the top of `methodology/README.md`; the milestone documents themselves are unchanged.
 
 ## Bottom line
 - **Mathematics.** No soundness error found.

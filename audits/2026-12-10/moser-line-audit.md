@@ -1,6 +1,12 @@
 # AGPM Moser search line — hostile audit (W0–W20, ADS R02–R04, FBE R00–R04, SNAIL R01, KT-R01)
 
-Independent audit by Claude (Anthropic), 2026-12-10, run on a copy of `moser/`. A delegated reviewer did the bulk of it. The lead reviewer re-ran the FBE-R00 tamper test and got the same result: the 19/20-shrunk curves were accepted, and the checker has no length or unit check.
+Independent audit by Claude (Anthropic), 2026-12-10, run on a copy of `moser/`. A delegated reviewer did the bulk of it. The lead reviewer re-ran the FBE-R00 tamper test and got the same result: the 19/20-shrunk curves were accepted, and the checker had no length or unit check.
+
+**Status in this repository (fixed the same day):**
+- The FBE-R00 checker now rejects curves that are not unit length up to rounding, with a regression test.
+- Corrected wording for every round below is in [moser/AUDIT_NOTES.md](../../moser/AUDIT_NOTES.md).
+- The two public-only test failures and the pytest collection artifacts are fixed.
+- W17–W20 stay conditional: their parent gates need the private Git history.
 
 ## Bottom line
 - **Exact reproduction.** All 31 rounds regenerate REFERENCE_REPLAY.json and LOCAL_SMOKE_SUMMARY.json byte-for-byte, and every shipped receipt is accepted by its verifier.
