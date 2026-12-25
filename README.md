@@ -11,6 +11,7 @@ AGPM is a research framework for translating mathematical statements into geomet
 | [`methodology/`](methodology/) | The methodology, milestones M0–M28: proof domains, symbolic bridges, micro-cell intersections, adaptive hyperbox search, fiber quantifiers, CAD (cylindrical algebraic decomposition) stages, cross-domain proof graphs, obligation proof core, incremental recertification and a formal IR kernel bridge. | M28 |
 | [`moser/`](moser/) | Application to Moser's worm problem (convex universal covers): exact finite placement, robust tubes, net exhaustion, Cayley-interval search (W0–W20), and the Kakeya-transfer research round KT-R01 with its cross-audits. | Moser KT-R01 |
 | [`moser-record/`](moser-record/) | The Moser convex-cover certificate package: three exact certificates (best area 0.2456899954…), their pure-rational verifier, the Lean 4 export, and Open Problem 6.7 (t* > 6.85°). Audit status: [AUDIT.md](moser-record/AUDIT.md). | Moser sub-0.2457 record (`e9c5678`) |
+| [`moser-q02452/`](moser-q02452/) | A Lean 4 proof, including the continuous reduction, that a quadrilateral of area 0.2452000020… is a convex universal cover. The reduction is adapted from Keller's Lean code; see its [README](moser-q02452/README.md) for scope and for lower claimed bounds. | Added 2026-12-25 |
 | [`audits/`](audits/) | Independent audit reports and checker scripts. | — |
 | [`site/`](site/) | Source of the website (static, Python standard library). `python build.py` builds it into `site/dist/`. | — |
 
