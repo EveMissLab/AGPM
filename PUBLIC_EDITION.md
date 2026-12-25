@@ -49,3 +49,6 @@ See [audits/2026-12-10/](audits/2026-12-10/README.md).
    - the parent gates of W13–W20.
 9. **Stale-entry count.** The 54 stale entries in step 2 are the total for `methodology/` and `moser/` together; the audit counted 29 in `methodology/` alone.
 
+## Added 2026-12-25
+
+10. **`moser-q02452/`** is new work and is not a snapshot of the private repository. It contains Lean files adapted from Ethan Keller's `moser-worm-improved-bounds` (Apache-2.0); its README lists which. No existing file under `moser/` or `moser-record/` was changed.

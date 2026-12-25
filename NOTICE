@@ -5,3 +5,7 @@ Copyright 2026 EveMissLab
 Code in this repository is licensed under the Apache License, Version 2.0 (see LICENSE).
 Documentation, evidence records and figures are licensed under the Creative Commons
 Attribution 4.0 International License (see LICENSE-CC-BY-4.0). README.md explains which is which.
+
+moser-q02452/ includes Lean files from "Improved bounds for universal convex covers of unit arcs"
+by Ethan Keller (https://github.com/ethan-keller/moser-worm-improved-bounds), used and modified
+under the Apache License, Version 2.0. See moser-q02452/README.md for the list of changes.
